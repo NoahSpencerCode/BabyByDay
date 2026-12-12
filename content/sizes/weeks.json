@@ -1,0 +1,1073 @@
+[
+  {
+    "week": 3,
+    "fruit": {
+      "name": "hibiscus pollen grain",
+      "article": "a",
+      "lengthCm": 0.015,
+      "widthCm": 0.015,
+      "weightG": null,
+      "why": "The embryo is a hollow ball of cells 0.1–0.2 mm across, the size of one hibiscus pollen grain.",
+      "look": "Perfectly round golden-yellow ball bristling with short spikes; show it in a magnifier beside a red hibiscus flower.",
+      "sources": [
+        "https://www.paldat.org/pub/Hibiscus_rosa-sinensis",
+        "https://jurnal.uns.ac.id/prosbi/article/download/7736/6902"
+      ]
+    },
+    "baby": {
+      "lengthCm": 0.015,
+      "measure": "greatest",
+      "weightG": null,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Embryonic_Development"
+      ]
+    }
+  },
+  {
+    "week": 4,
+    "fruit": {
+      "name": "poppy seed",
+      "article": "a",
+      "lengthCm": 0.1,
+      "widthCm": 0.085,
+      "weightG": 0.0003,
+      "why": "The embryo grows from about 0.2 mm to 2 mm this week; by mid-week it's the size of a poppy seed.",
+      "look": "Tiny kidney-shaped seed, slate blue-gray to black, with a fine honeycomb-pitted surface; show it in a magnifier.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255261/",
+        "https://ser-sid.org/species/27a56153-424b-4e3a-b5db-943bf252c58c"
+      ]
+    },
+    "baby": {
+      "lengthCm": 0.02,
+      "measure": "greatest",
+      "weightG": null,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Embryonic_Development"
+      ]
+    }
+  },
+  {
+    "week": 5,
+    "fruit": {
+      "name": "sesame seed",
+      "article": "a",
+      "lengthCm": 0.28,
+      "widthCm": 0.17,
+      "weightG": 0.0022,
+      "why": "About 2 mm long as the week starts, and sesame-seed sized by its end.",
+      "look": "Flat, cream-colored teardrop with a smooth surface and a faint rim along one edge.",
+      "sources": [
+        "https://manuscript.isc.ac/Inventory/10/1266514.htm",
+        "https://ser-sid.org/species/2de02dc3-3f45-45f9-a385-6dea670c5b96"
+      ]
+    },
+    "baby": {
+      "lengthCm": 0.2,
+      "measure": "greatest",
+      "weightG": null,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Embryonic_Development"
+      ]
+    }
+  },
+  {
+    "week": 6,
+    "fruit": {
+      "name": "papaya seed",
+      "article": "a",
+      "lengthCm": 0.55,
+      "widthCm": 0.38,
+      "weightG": 0.02,
+      "why": "About 5 mm from crown to rump, the length of a papaya seed.",
+      "look": "Small black oval seed with a wrinkled, ridged surface, inside a clear jelly coat.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/papaya_ars.html",
+        "https://p-atlas.app.rug.nl/item/Photo/81546",
+        "https://p-atlas.app.rug.nl/item/Photo/81545",
+        "https://ser-sid.org/species/4c90f01f-37eb-4047-9bdf-9e7e9b5a1bde"
+      ]
+    },
+    "baby": {
+      "lengthCm": 0.51,
+      "measure": "crown-rump",
+      "weightG": null,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements"
+      ]
+    }
+  },
+  {
+    "week": 7,
+    "fruit": {
+      "name": "coffee cherry",
+      "article": "a",
+      "variety": "Arabica",
+      "lengthCm": 1.5,
+      "widthCm": 1.3,
+      "weightG": 1.7,
+      "why": "About 1 cm from crown to rump, and coffee-cherry sized by the end of the week.",
+      "look": "Glossy round-oval cherry, bright crimson, with a small scar at the tip and a short green stalk.",
+      "sources": [
+        "https://dspace.uac.bj/handle/123456789/10981",
+        "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-128.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 0.98,
+      "measure": "crown-rump",
+      "weightG": null,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements"
+      ]
+    }
+  },
+  {
+    "week": 8,
+    "fruit": {
+      "name": "acerola cherry",
+      "article": "an",
+      "lengthCm": 2.2,
+      "widthCm": 2.0,
+      "weightG": 6,
+      "why": "About 1.6 cm from crown to rump, and acerola-cherry sized by the end of the week.",
+      "look": "Glossy bright-red cherry, slightly flattened and faintly three-lobed, with thin skin.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/barbados_cherry.html",
+        "https://www.mdpi.com/2311-7524/11/8/941"
+      ]
+    },
+    "baby": {
+      "lengthCm": 1.6,
+      "measure": "crown-rump",
+      "weightG": 1,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 9,
+    "fruit": {
+      "name": "calamansi",
+      "article": "a",
+      "lengthCm": 2.9,
+      "widthCm": 2.7,
+      "weightG": 11,
+      "why": "About 2.4 cm from crown to rump, like a calamansi.",
+      "look": "Small round citrus, slightly flattened, glossy green turning orange, dotted with tiny oil glands.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/calamondin.html",
+        "https://ideas.repec.org/a/ags/asagre/310159.html",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1434285"
+      ]
+    },
+    "baby": {
+      "lengthCm": 2.4,
+      "measure": "crown-rump",
+      "weightG": 2,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 10,
+    "fruit": {
+      "name": "lychee",
+      "article": "a",
+      "lengthCm": 3.3,
+      "widthCm": 3.0,
+      "weightG": 18,
+      "why": "About 3.3 cm from crown to rump, the length of a lychee.",
+      "look": "Round to slightly heart-shaped, strawberry-red, with a leathery, finely bumpy skin and a short stem.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/lychee.html",
+        "https://ask.ifas.ufl.edu/publication/MG051",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1613220",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1000399"
+      ]
+    },
+    "baby": {
+      "lengthCm": 3.3,
+      "measure": "crown-rump",
+      "weightG": 4,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 11,
+    "fruit": {
+      "name": "rambutan",
+      "article": "a",
+      "lengthCm": 4.5,
+      "widthCm": 3.8,
+      "weightG": 30,
+      "why": "About 4.4 cm from crown to rump, like a rambutan without its hairs.",
+      "look": "Oval red fruit covered in soft, curling hairs about 1 cm long with yellow-green tips (hairs not in the size).",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/rambutan.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 4.4,
+      "measure": "crown-rump",
+      "weightG": 7,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 12,
+    "fruit": {
+      "name": "passion fruit",
+      "article": "a",
+      "variety": "purple",
+      "lengthCm": 5.5,
+      "widthCm": 5.0,
+      "weightG": 40,
+      "why": "About 5.6 cm from crown to rump, like a passion fruit.",
+      "look": "Round-to-egg-shaped, deep purple, smooth and waxy with tiny pale freckles.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/passionfruit.html",
+        "https://ask.ifas.ufl.edu/publication/HS1527"
+      ]
+    },
+    "baby": {
+      "lengthCm": 5.6,
+      "measure": "crown-rump",
+      "weightG": 14,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 13,
+    "fruit": {
+      "name": "mangosteen",
+      "article": "a",
+      "lengthCm": 6.5,
+      "widthCm": 6.5,
+      "weightG": 130,
+      "why": "About 7 cm from crown to rump, like a large mangosteen.",
+      "look": "Round, smooth, dark purple fruit with a thick green four-sepal cap and a flower-shaped scar underneath.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/mangosteen.html",
+        "https://www.fao.org/input/download/standards/330/CXS_204e.pdf",
+        "https://prosea.prota4u.org/view.aspx?id=1509"
+      ]
+    },
+    "baby": {
+      "lengthCm": 7.0,
+      "measure": "crown-rump",
+      "weightG": 23,
+      "sources": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1182090&retmode=xml",
+        "https://www.bmus.org/policies-statements-guidelines/professional-guidance/fetal-measurements",
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 14,
+    "fruit": {
+      "name": "guava",
+      "article": "a",
+      "lengthCm": 7.5,
+      "widthCm": 6.5,
+      "weightG": 160,
+      "why": "About 8.7 cm from crown to rump, a little longer than a guava.",
+      "look": "Round to pear-shaped, light green ripening to yellow, sometimes pink-blushed, with dried sepals at the blossom end.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/guava.html",
+        "https://ask.ifas.ufl.edu/publication/MG045",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1894350"
+      ]
+    },
+    "baby": {
+      "lengthCm": 8.7,
+      "measure": "crown-rump",
+      "weightG": 43,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 15,
+    "fruit": {
+      "name": "starfruit",
+      "article": "a",
+      "lengthCm": 10.5,
+      "widthCm": 7.0,
+      "weightG": 130,
+      "why": "About 10 cm from crown to rump, the length of a starfruit.",
+      "look": "Long, waxy yellow fruit with five deep ribs, star-shaped in cross section; rib edges tinged brown.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/carambola.html",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1455951",
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1455953"
+      ]
+    },
+    "baby": {
+      "lengthCm": 10.1,
+      "measure": "crown-rump",
+      "weightG": 70,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 16,
+    "fruit": {
+      "name": "dragon fruit",
+      "article": "a",
+      "lengthCm": 11.5,
+      "widthCm": 8.5,
+      "weightG": 400,
+      "why": "About 11.6 cm from crown to rump, like a dragon fruit.",
+      "look": "Oval, hot-pink fruit with green-tipped, leaflike scales curling outward.",
+      "sources": [
+        "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-9.pdf",
+        "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1419",
+        "https://journals.flvc.org/edis/article/download/116119/114296"
+      ]
+    },
+    "baby": {
+      "lengthCm": 11.6,
+      "measure": "crown-rump",
+      "weightG": 100,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 17,
+    "fruit": {
+      "name": "avocado",
+      "article": "an",
+      "variety": "Lula",
+      "lengthCm": 12.0,
+      "widthCm": 8.3,
+      "weightG": 400,
+      "why": "About 13 cm from crown to rump, a little longer than a Florida avocado.",
+      "look": "Pear-shaped Florida avocado with a short neck and smooth, glossy green skin that stays green when ripe.",
+      "sources": [
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1041383",
+        "https://ask.ifas.ufl.edu/publication/MG213"
+      ]
+    },
+    "baby": {
+      "lengthCm": 13.0,
+      "measure": "crown-rump",
+      "weightG": 140,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 18,
+    "fruit": {
+      "name": "cherimoya",
+      "article": "a",
+      "lengthCm": 13.0,
+      "widthCm": 10.0,
+      "weightG": 450,
+      "why": "About 14 cm from crown to rump, a little longer than a cherimoya.",
+      "look": "Heart-shaped, pale green, with overlapping fingerprint-like scales and a short woody stem.",
+      "sources": [
+        "https://hort.purdue.edu/newcrop/morton/cherimoya.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 14.2,
+      "measure": "crown-rump",
+      "weightG": 190,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 19,
+    "fruit": {
+      "name": "mango",
+      "article": "a",
+      "variety": "Haden",
+      "lengthCm": 13.5,
+      "widthCm": 10.0,
+      "weightG": 550,
+      "why": "About 15 cm from crown to rump, a little longer than a Haden mango.",
+      "look": "Plump oval mango, golden yellow with a crimson blush and tiny pale dots; short stem.",
+      "sources": [
+        "https://chestofbooks.com/gardening-horticulture/fruit/Tropical-And-Subtropical-Fruits/Mango-Mulgoba-Group.html",
+        "https://ask.ifas.ufl.edu/publication/MG216",
+        "https://hort.purdue.edu/newcrop/morton/mango_ars.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 15.3,
+      "measure": "crown-rump",
+      "weightG": 240,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development"
+      ]
+    }
+  },
+  {
+    "week": 20,
+    "fruit": {
+      "name": "banana",
+      "article": "a",
+      "variety": "Cavendish",
+      "lengthCm": 20.0,
+      "widthCm": 3.6,
+      "weightG": 170,
+      "why": "Curled up, about 16 cm from crown to rump, close to a banana's length; head to heel it's 26 cm.",
+      "look": "Single curved yellow banana with soft ridges, a brown tip and a short green-brown stem (length along the curve).",
+      "sources": [
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1647349",
+        "https://tis-gdv.de/?p=10558"
+      ]
+    },
+    "baby": {
+      "lengthCm": 25.6,
+      "measure": "crown-heel",
+      "weightG": 330,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 21,
+    "fruit": {
+      "name": "cacao pod",
+      "article": "a",
+      "lengthCm": 17.0,
+      "widthCm": 8.5,
+      "weightG": 460,
+      "why": "About 400 g, a little lighter than a cacao pod.",
+      "look": "Elongated ribbed pod with ten shallow grooves and a pointed tip; yellow-orange to red.",
+      "sources": [
+        "https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=256006",
+        "https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=256007",
+        "https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=256008",
+        "https://ask.ifas.ufl.edu/publication/HS307"
+      ]
+    },
+    "baby": {
+      "lengthCm": 26.7,
+      "measure": "crown-heel",
+      "weightG": 398,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 22,
+    "fruit": {
+      "name": "papaya",
+      "article": "a",
+      "variety": "Solo (Kapoho)",
+      "lengthCm": 14.0,
+      "widthCm": 8.6,
+      "weightG": 490,
+      "why": "About 480 g, the weight of a Solo papaya.",
+      "look": "Pear-shaped papaya with smooth yellow-orange skin and green streaks near the stem.",
+      "sources": [
+        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1000956",
+        "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-34.pdf",
+        "https://hort.purdue.edu/newcrop/morton/papaya_ars.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 27.8,
+      "measure": "crown-heel",
+      "weightG": 476,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 23,
+    "fruit": {
+      "name": "atemoya",
+      "article": "an",
+      "lengthCm": 10.5,
+      "widthCm": 10.0,
+      "weightG": 550,
+      "why": "About 565 g, the weight of a typical atemoya.",
+      "look": "Heart-shaped, pale blue-green, covered in rounded, fused bumps that turn yellowish at the seams when ripe.",
+      "sources": [
+        "https://journals.flvc.org/edis/article/download/116069/114252/166999",
+        "https://hort.purdue.edu/newcrop/morton/atemoya.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 28.9,
+      "measure": "crown-heel",
+      "weightG": 565,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 24,
+    "fruit": {
+      "name": "mamey sapote",
+      "article": "a",
+      "lengthCm": 14.0,
+      "widthCm": 9.5,
+      "weightG": 650,
+      "why": "About 665 g, like a mamey sapote.",
+      "look": "Football-shaped, with rough, sandpapery russet-brown skin; salmon-orange flesh and a glossy dark seed inside.",
+      "sources": [
+        "https://journals.flvc.org/edis/article/download/116175/114344/167261",
+        "https://hort.purdue.edu/newcrop/morton/sapote_ars.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 30.0,
+      "measure": "crown-heel",
+      "weightG": 665,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 25,
+    "fruit": {
+      "name": "breadfruit",
+      "article": "a",
+      "variety": "Ma'afala",
+      "lengthCm": 14.0,
+      "widthCm": 11.0,
+      "weightG": 790,
+      "why": "About 780 g, the weight of a Ma'afala breadfruit.",
+      "look": "Oval green fruit with a sandpapery skin of small, flat, many-sided facets and a short stem.",
+      "sources": [
+        "https://ntbg.org/database/breadfruit/detail/ma-afala",
+        "https://ntbg.org/wp-content/uploads/2020/02/maafala_factsheet_aug2018-1.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 31.9,
+      "measure": "crown-heel",
+      "weightG": 778,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-girls_lt_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-boys_lt_table.pdf",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 26,
+    "fruit": {
+      "name": "soursop",
+      "article": "a",
+      "lengthCm": 17.0,
+      "widthCm": 10.5,
+      "weightG": 950,
+      "why": "About 900 g, a little lighter than a typical soursop.",
+      "look": "Lopsided heart shape, dark green, covered in soft, curved spines.",
+      "sources": [
+        "https://cienciasagricolas.inifap.gob.mx/index.php/agricolas/article/download/2023/2614/9935",
+        "https://plantuse.plantnet.org/en/Annona_muricata_(PROSEA)",
+        "https://hort.purdue.edu/newcrop/morton/soursop.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 33.8,
+      "measure": "crown-heel",
+      "weightG": 902,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-girls_lt_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-boys_lt_table.pdf",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 27,
+    "fruit": {
+      "name": "marang",
+      "article": "a",
+      "lengthCm": 16.0,
+      "widthCm": 13.0,
+      "weightG": 1000,
+      "why": "About 1 kg, like a marang.",
+      "look": "Roundish 'football' studded with short, soft, greenish-yellow spines.",
+      "sources": [
+        "https://ntbg.org/database/plants/detail/artocarpus-odoratissimus",
+        "https://growables.org/information/TropicalFruit/MarangPROSEA.htm"
+      ]
+    },
+    "baby": {
+      "lengthCm": 35.7,
+      "measure": "crown-heel",
+      "weightG": 1039,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-girls_lt_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-01/grow_verypreterm-ct-boys_lt_table.pdf",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 28,
+    "fruit": {
+      "name": "pomelo",
+      "article": "a",
+      "lengthCm": 15.0,
+      "widthCm": 14.0,
+      "weightG": 1200,
+      "why": "About 1.2 kg, the weight of a mid-size pomelo.",
+      "look": "Big round citrus, slightly pear-shaped, with a thick pale yellow-green peel dotted with oil glands.",
+      "sources": [
+        "https://www.fao.org/input/download/standards/340/CXS_214e.pdf",
+        "https://www.mdpi.com/2073-4395/11/12/2393",
+        "https://hort.purdue.edu/newcrop/morton/pummelo.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 37.6,
+      "measure": "crown-heel",
+      "weightG": 1189,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 29,
+    "fruit": {
+      "name": "cantaloupe",
+      "article": "a",
+      "lengthCm": 14.5,
+      "widthCm": 14.0,
+      "weightG": 1350,
+      "why": "About 1.35 kg, the weight of a 3 lb cantaloupe.",
+      "look": "Round melon with raised tan netting over a pale green-gold skin and shallow grooves.",
+      "sources": [
+        "https://extension.msstate.edu/agriculture/crops/commercial-horticulture/watermelon-cantaloupe-and-cucumber/what-are-eastern-and-western-cantaloupe",
+        "https://extension.arizona.edu/sites/default/files/2024-10/Cantaloupe-Syngenta-Talete.pdf",
+        "https://www.extension.arizona.edu/sites/default/files/2025-01/az2100-2025.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 38.6,
+      "measure": "crown-heel",
+      "weightG": 1350,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 30,
+    "fruit": {
+      "name": "giant granadilla",
+      "article": "a",
+      "lengthCm": 21.0,
+      "widthCm": 12.5,
+      "weightG": 1500,
+      "why": "About 1.5 kg, like a giant granadilla, the biggest passion fruit.",
+      "look": "Long oval, melon-like fruit, faintly ribbed, with thin greenish-yellow skin and a pink blush.",
+      "sources": [
+        "https://revistas.unitru.edu.pe/index.php/agroindscience/article/download/1056/984/2845",
+        "https://biblat.unam.mx/hevila/RevistabiologicoagropecuariaTuxpan/2014/no3/10.pdf",
+        "https://hort.purdue.edu/newcrop/morton/giant_granadilla.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 39.9,
+      "measure": "crown-heel",
+      "weightG": 1523,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 31,
+    "fruit": {
+      "name": "green coconut",
+      "article": "a",
+      "lengthCm": 20.0,
+      "widthCm": 17.0,
+      "weightG": 1750,
+      "why": "About 1.7 kg, the weight of a young green coconut, husk and all.",
+      "look": "Smooth, bright green, slightly three-sided oval with a short stalk and a dry brown cap at the top.",
+      "sources": [
+        "https://www.updatepublishing.com/journal/index.php/JPC/article/download/9621/6593",
+        "https://asean.org/wp-content/uploads/images/archive/AMAF%2031%20asean%20standard%20young%20coconut.pdf",
+        "https://atr.vsu.edu.ph/article/download/881/828/1947"
+      ]
+    },
+    "baby": {
+      "lengthCm": 41.1,
+      "measure": "crown-heel",
+      "weightG": 1707,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 32,
+    "fruit": {
+      "name": "cempedak",
+      "article": "a",
+      "lengthCm": 27.0,
+      "widthCm": 12.5,
+      "weightG": 2000,
+      "why": "About 1.9 kg, a little lighter than a typical cempedak.",
+      "look": "Long cylindrical fruit, mustard-yellow to orange-brown, covered in small, blunt, many-sided bumps.",
+      "sources": [
+        "https://growables.com/information/TropicalFruit/ChempPROSEA.htm",
+        "https://hort.purdue.edu/newcrop/morton/jackfruit_ars.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 42.4,
+      "measure": "crown-heel",
+      "weightG": 1901,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 33,
+    "fruit": {
+      "name": "Maradol papaya",
+      "article": "a",
+      "variety": "Maradol Roja",
+      "lengthCm": 30.0,
+      "widthCm": 14.0,
+      "weightG": 2080,
+      "why": "About 2.1 kg, the weight of a Maradol papaya.",
+      "look": "Long oval papaya, smooth green skin ripening yellow-orange; salmon-red flesh.",
+      "sources": [
+        "http://www.scielo.org.mx/pdf/agritm/v34n3/v34n3a8.pdf",
+        "https://dialnet.unirioja.es/descarga/articulo/7942568.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 43.7,
+      "measure": "crown-heel",
+      "weightG": 2103,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 34,
+    "fruit": {
+      "name": "winter melon",
+      "article": "a",
+      "variety": "Co 2 (small-fruited)",
+      "lengthCm": 25.0,
+      "widthCm": 15.0,
+      "weightG": 2300,
+      "why": "About 2.3 kg, like a small winter melon.",
+      "look": "Oblong dark green melon dusted with a chalky white wax, with a short stalk.",
+      "sources": [
+        "https://agritech.tnau.ac.in/horticulture/horti_vegetables_ashgourd.html",
+        "https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/Checklist-of-Commercial-Varieties-of-Vegetables.pdf",
+        "https://plantuse.plantnet.org/en/Benincasa_hispida_(PROTA)",
+        "https://www.pref.kanagawa.jp/documents/119490/04tougan.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 45.0,
+      "measure": "crown-heel",
+      "weightG": 2312,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 35,
+    "fruit": {
+      "name": "pineapple",
+      "article": "a",
+      "variety": "Smooth Cayenne",
+      "lengthCm": 20.0,
+      "widthCm": 13.5,
+      "weightG": 2500,
+      "why": "About 2.5 kg, the weight of a Smooth Cayenne pineapple.",
+      "look": "Tall cylindrical pineapple, golden-orange with shallow eyes and a leafy gray-green crown (crown not in the size).",
+      "sources": [
+        "https://ask.ifas.ufl.edu/publication/MG055",
+        "https://hort.purdue.edu/newcrop/morton/pineapple.html",
+        "https://www.redalyc.org/pdf/610/61029108.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 46.2,
+      "measure": "crown-heel",
+      "weightG": 2527,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 36,
+    "fruit": {
+      "name": "honeydew melon",
+      "article": "a",
+      "lengthCm": 19.0,
+      "widthCm": 18.0,
+      "weightG": 2750,
+      "why": "About 2.75 kg, like a honeydew melon.",
+      "look": "Smooth, slightly oval melon with a creamy pale green-white, waxy rind.",
+      "sources": [
+        "https://www.udel.edu/content/dam/udelImages/canr/pdfs/extension/sustainable-agriculture/vegetable-trials/specialtymelon2010.pdf",
+        "https://cms.agr.wa.gov/WSDAKentico/farm-to-school/7-2_WA-grown_Fruit_Pack_Size_Table_1.pdf",
+        "https://sarep.ucdavis.edu/sites/g/files/dgvnsk5751/files/inline-files/INFOSHEET_ProducePackGuide.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 47.4,
+      "measure": "crown-heel",
+      "weightG": 2745,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 37,
+    "fruit": {
+      "name": "hand of bananas",
+      "article": "a",
+      "variety": "Cavendish",
+      "lengthCm": 28.0,
+      "widthCm": 22.0,
+      "weightG": 3000,
+      "why": "About 3 kg, the weight of a whole hand of bananas.",
+      "look": "A whole hand of 16–18 curved yellow bananas in two rows, joined at a cut green crown.",
+      "sources": [
+        "https://tis-gdv.de/?p=10558",
+        "https://epubs.icar.org.in/index.php/IJAgS/article/download/165193/64883/513262",
+        "https://www.ams.usda.gov/sites/default/files/media/Bananas_Inspection_Instructions%5B1%5D.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 48.6,
+      "measure": "crown-heel",
+      "weightG": 2966,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 38,
+    "fruit": {
+      "name": "small jackfruit",
+      "article": "a",
+      "variety": "Golden Nugget",
+      "lengthCm": 24.0,
+      "widthCm": 19.0,
+      "weightG": 3200,
+      "why": "About 3.2 kg, like a Golden Nugget, a small kind of jackfruit.",
+      "look": "Round fruit, green ripening to golden-yellow, covered in small pointed bumps that flatten when ripe.",
+      "sources": [
+        "https://growables.org/information/TropicalFruit/JackfruitFTBGVH3.htm",
+        "https://journals.flvc.org/edis/article/download/116072/114255/167005"
+      ]
+    },
+    "baby": {
+      "lengthCm": 49.8,
+      "measure": "crown-heel",
+      "weightG": 3186,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 39,
+    "fruit": {
+      "name": "durian",
+      "article": "a",
+      "variety": "Monthong",
+      "lengthCm": 26.0,
+      "widthCm": 19.0,
+      "weightG": 3400,
+      "why": "About 3.4 kg, the weight of a Monthong durian.",
+      "look": "Large, elongated durian with rounded shoulders and a pointed tip; green-brown husk of tall, sharp spines.",
+      "sources": [
+        "https://doaplant.doa.go.th/GardFront/PlantDetailPdf/88",
+        "https://www.mdpi.com/2311-7524/11/4/432",
+        "https://hort.purdue.edu/newcrop/morton/durian_ars.html"
+      ]
+    },
+    "baby": {
+      "lengthCm": 50.7,
+      "measure": "crown-heel",
+      "weightG": 3403,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 40,
+    "fruit": {
+      "name": "Sugar Baby watermelon",
+      "article": "a",
+      "variety": "Sugar Baby",
+      "lengthCm": 19.2,
+      "widthCm": 19.2,
+      "weightG": 3600,
+      "why": "About 3.6 kg, the weight of a Sugar Baby watermelon.",
+      "look": "Round little watermelon with a smooth, very dark green, almost black rind and a short stem.",
+      "sources": [
+        "https://www.johnnyseeds.com/fruits/watermelons/diploid-watermelons/sugar-baby-watermelon-seed-476.html",
+        "https://udel.edu/content/dam/udelImages/canr/pdfs/extension/factsheets/Watermelon.pdf",
+        "https://wpcdn.web.wsu.edu/extension/uploads/sites/25/Watermelon2004.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 51.2,
+      "measure": "crown-heel",
+      "weightG": 3617,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011"
+      ]
+    }
+  },
+  {
+    "week": 41,
+    "fruit": {
+      "name": "Sugar Baby watermelon",
+      "article": "a",
+      "variety": "Sugar Baby",
+      "lengthCm": 19.4,
+      "widthCm": 19.4,
+      "weightG": 3700,
+      "why": "About 3.7 kg, a slightly bigger Sugar Baby watermelon.",
+      "look": "Round little watermelon with a smooth, very dark green, almost black rind and a short stem.",
+      "sources": [
+        "https://www.johnnyseeds.com/fruits/watermelons/diploid-watermelons/sugar-baby-watermelon-seed-476.html",
+        "https://udel.edu/content/dam/udelImages/canr/pdfs/extension/factsheets/Watermelon.pdf",
+        "https://wpcdn.web.wsu.edu/extension/uploads/sites/25/Watermelon2004.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 51.7,
+      "measure": "crown-heel",
+      "weightG": 3737,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-girls_bw_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-boys_bw_table.pdf"
+      ]
+    }
+  },
+  {
+    "week": 42,
+    "fruit": {
+      "name": "Sugar Baby watermelon",
+      "article": "a",
+      "variety": "Sugar Baby",
+      "lengthCm": 19.6,
+      "widthCm": 19.6,
+      "weightG": 3800,
+      "why": "About 3.8 kg, still inside a Sugar Baby's usual 8–10 lb.",
+      "look": "Round little watermelon with a smooth, very dark green, almost black rind and a short stem.",
+      "sources": [
+        "https://www.johnnyseeds.com/fruits/watermelons/diploid-watermelons/sugar-baby-watermelon-seed-476.html",
+        "https://udel.edu/content/dam/udelImages/canr/pdfs/extension/factsheets/Watermelon.pdf",
+        "https://wpcdn.web.wsu.edu/extension/uploads/sites/25/Watermelon2004.pdf"
+      ]
+    },
+    "baby": {
+      "lengthCm": 52.2,
+      "measure": "crown-heel",
+      "weightG": 3837,
+      "sources": [
+        "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-girls_lt_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-boys_lt_table.pdf",
+        "https://journals.plos.org/plosmedicine/article/figure/image?download&size=large&id=10.1371/journal.pmed.1002220.t011",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-girls_bw_table.pdf",
+        "https://intergrowth21.com/sites/default/files/2023-02/grow_newborn-ct-boys_bw_table.pdf"
+      ]
+    }
+  }
+]

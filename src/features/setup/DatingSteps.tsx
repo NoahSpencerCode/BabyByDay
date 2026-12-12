@@ -19,7 +19,7 @@ import {
   validateDatingInput,
   type DatingMethod,
 } from '@/features/pregnancy/dating';
-import { FruitInHand } from '@/features/sizes/FruitInHand';
+import { FruitArt } from '@/features/sizes/FruitArt';
 import { babySize, withArticle } from '@/features/sizes/sizes';
 import { addDays, formatDay, type ISODate } from '@/lib/dates';
 import { enterFade, glide, spacing } from '@/theme';
@@ -213,7 +213,7 @@ export function DatePreview({ dueDate, today }: { dueDate: ISODate; today: ISODa
               </Text>
             ) : null}
           </View>
-          {size ? <FruitInHand fruit={size.fruit} width={110} /> : null}
+          {size ? <FruitArt week={size.week} width={120} ruler={false} label={`${size.fruit.name} resting on adult hands`} /> : null}
         </View>
       </Card>
     </Reveal>

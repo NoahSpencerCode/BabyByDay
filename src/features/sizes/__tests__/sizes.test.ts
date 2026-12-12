@@ -1,59 +1,119 @@
+/// <reference types="jest" />
+import art from '../art.generated.json';
+import data from '../../../../content/sizes/weeks.json';
 import { FIRST_FRUIT_WEEK, LAST_FRUIT_WEEK, babySize, crownRumpCm, formatLength, formatWeight, withArticle } from '../sizes';
 
-describe('babySize', () => {
-  it('has nothing to compare before week 4', () => {
-    expect(babySize(0)).toBeNull();
-    expect(babySize(27)).toBeNull();
+type Row = {
+  week: number;
+  fruit: { name: string; article: string; lengthCm: number; widthCm: number; weightG: number | null; sources: string[] };
+  baby: { lengthCm: number; measure: string; weightG: number | null; sources: string[] };
+};
+const rows = data as Row[];
+
+describe('the weekly size table', () => {
+  it('covers every week from the first fruit to week 42, once each', () => {
+    const weeks = rows.map((r) => r.week).sort((a, b) => a - b);
+    expect(weeks[0]).toBe(FIRST_FRUIT_WEEK);
+    expect(weeks[weeks.length - 1]).toBe(42);
+    expect(new Set(weeks).size).toBe(weeks.length);
+    expect(weeks.length).toBe(42 - FIRST_FRUIT_WEEK + 1);
   });
 
-  it('gives every week from 4 to 40 a fruit, with sizes that never shrink', () => {
-    let lastLength = 0;
-    let lastWeight = 0;
-    for (let week = FIRST_FRUIT_WEEK; week <= LAST_FRUIT_WEEK; week++) {
-      const size = babySize(week * 7);
-      expect(size).not.toBeNull();
-      expect(size!.week).toBe(week);
-      expect(size!.fruit.name.length).toBeGreaterThan(0);
-      expect(size!.lengthCm).toBeGreaterThan(lastLength * 0.98);
-      if (size!.weightG !== null) {
-        expect(size!.weightG).toBeGreaterThanOrEqual(lastWeight);
-        lastWeight = size!.weightG;
-      }
-      lastLength = size!.lengthCm;
+  it('gives every fruit a real size, an article and at least one source', () => {
+    for (const row of rows) {
+      expect(row.fruit.name.trim().length).toBeGreaterThan(0);
+      expect(['a', 'an']).toContain(row.fruit.article);
+      expect(row.fruit.lengthCm).toBeGreaterThan(0);
+      expect(row.fruit.widthCm).toBeGreaterThan(0);
+      expect(row.fruit.widthCm).toBeLessThanOrEqual(row.fruit.lengthCm * 1.25);
+      expect(row.fruit.sources.length).toBeGreaterThan(0);
+      expect(row.baby.sources.length).toBeGreaterThan(0);
+      for (const url of [...row.fruit.sources, ...row.baby.sources]) expect(url).toMatch(/^https?:\/\//);
     }
   });
 
-  it('uses the Robinson & Fleming formula between weeks 6 and 13', () => {
-    // 12w0d = 84 days: ((84 - 23.73) / 8.052)² ≈ 56.0 mm.
+  it('uses "an" before vowel sounds', () => {
+    for (const row of rows) {
+      const vowel = /^[aeiou]/i.test(row.fruit.name);
+      if (vowel) expect(row.fruit.article).toBe('an');
+    }
+  });
+
+  it('never has the baby shrink: length within one way of measuring, and weight', () => {
+    let lastWeight = 0;
+    for (let i = 1; i < rows.length; i++) {
+      const [a, b] = [rows[i - 1], rows[i]];
+      if (a.baby.measure === b.baby.measure) expect(b.baby.lengthCm).toBeGreaterThanOrEqual(a.baby.lengthCm);
+      if (b.baby.weightG !== null) {
+        expect(b.baby.weightG).toBeGreaterThanOrEqual(lastWeight);
+        lastWeight = b.baby.weightG;
+      }
+    }
+  });
+
+  it('matches the baby by length early on (weeks 5–22) and by weight from week 23', () => {
+    for (const row of rows) {
+      if (row.week >= 5 && row.week <= 22) {
+        const ratio = row.fruit.lengthCm / row.baby.lengthCm;
+        expect(ratio).toBeGreaterThan(0.45);
+        expect(ratio).toBeLessThan(2.2);
+      }
+      if (row.week >= 23 && row.fruit.weightG && row.baby.weightG) {
+        const ratio = row.fruit.weightG / row.baby.weightG;
+        expect(ratio).toBeGreaterThan(0.85);
+        expect(ratio).toBeLessThan(1.2);
+      }
+    }
+  });
+});
+
+describe('babySize', () => {
+  it('has nothing to compare before the first fruit week', () => {
+    expect(babySize(0)).toBeNull();
+    expect(babySize(FIRST_FRUIT_WEEK * 7 - 1)).toBeNull();
+  });
+
+  it('follows the Robinson & Fleming formula between weeks 6 and 13', () => {
+    // 12w0d = 84 days: ((84 − 23.73) / 8.052)² ≈ 56.0 mm.
     expect(crownRumpCm(84)).toBeCloseTo(5.6, 1);
     expect(babySize(84)!.lengthCm).toBeCloseTo(5.6, 1);
-    expect(babySize(84)!.fruit.name).toBe('passion fruit');
   });
 
-  it('switches to head-to-heel length at week 20', () => {
-    expect(babySize(19 * 7)!.measure).toBe('crown-rump');
+  it('eases between weeks within a week', () => {
+    const start = babySize(28 * 7)!;
+    const mid = babySize(28 * 7 + 3)!;
+    const next = babySize(29 * 7)!;
+    expect(mid.weightG!).toBeGreaterThan(start.weightG!);
+    expect(mid.weightG!).toBeLessThan(next.weightG!);
+  });
+
+  it('measures head to heel from week 20', () => {
     expect(babySize(20 * 7)!.measure).toBe('crown-heel');
-    expect(babySize(20 * 7)!.lengthCm).toBeCloseTo(25.6, 1);
+    expect(babySize(30 * 7)!.measure).toBe('crown-heel');
   });
 
-  it('eases weight through the week (WHO 50th percentile from week 20)', () => {
-    const start = babySize(28 * 7)!.weightG!;
-    const mid = babySize(28 * 7 + 3)!.weightG!;
-    const next = babySize(29 * 7)!.weightG!;
-    expect(start).toBe(1189);
-    expect(mid).toBeGreaterThan(start);
-    expect(mid).toBeLessThan(next);
+  it('keeps the last fruit after week 42', () => {
+    expect(babySize(44 * 7)!.week).toBe(LAST_FRUIT_WEEK);
   });
+});
 
-  it('stays at the week-40 fruit after the due date', () => {
-    expect(babySize(41 * 7 + 2)!.week).toBe(40);
-    expect(babySize(41 * 7 + 2)!.fruit.name).toBe('small jackfruit');
+describe('the art', () => {
+  it('has a picture for every week with a fruit', () => {
+    for (const row of rows) {
+      const entry = (art.weeks as Record<string, { framing: string; fruit: string; thumb: string }>)[String(row.week)];
+      expect(entry).toBeDefined();
+      expect(entry.fruit).toMatch(/^\/art\/fruit\/week-\d+\.[0-9a-f]{10}\.png$/);
+      expect((art.framings as Record<string, unknown>)[entry.framing]).toBeDefined();
+    }
   });
 });
 
 describe('formatting', () => {
   it('formats lengths', () => {
     expect(formatLength(0.25, 'metric')).toBe('2.5 mm');
+    expect(formatLength(0.015, 'metric')).toBe('0.15 mm');
+    expect(formatLength(0.02, 'metric')).toBe('0.2 mm');
+    expect(formatLength(0.015, 'imperial')).toBe('0.15 mm');
     expect(formatLength(5.4, 'metric')).toBe('5.4 cm');
     expect(formatLength(51.2, 'metric')).toBe('51 cm');
     expect(formatLength(10.1, 'imperial')).toBe('4.0 in');
@@ -69,8 +129,7 @@ describe('formatting', () => {
     expect(formatWeight(1189, 'imperial')).toBe('2 lb 10 oz');
   });
 
-  it('picks the right article', () => {
-    expect(withArticle(babySize(17 * 7)!.fruit)).toBe('an avocado');
-    expect(withArticle(babySize(12 * 7)!.fruit)).toBe('a passion fruit');
+  it('puts an article before a fruit', () => {
+    expect(withArticle({ name: 'avocado', article: 'an' } as never)).toBe('an avocado');
   });
 });

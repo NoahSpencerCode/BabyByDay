@@ -49,3 +49,10 @@ Docs: https://docs.expo.dev/eas/index.md
 - **Predictors** say how sure they are: a confidence meter from "real genetics" to "just for fun", with sources. Never present folklore as science, and never call a genetic result "impossible".
 - **Art direction:** hand-drawn island paradise. Use the tokens in `src/theme` and the drawn components; illustrations are SVG in the repo, rendered at build time.
 - **Spelling:** American English in all user-facing text.
+
+## Fruit art
+
+- Each week's fruit is drawn in code (`art/`): `kit.mjs` holds the drawing helpers (sketchy ink, hatched shadows, highlights, paper grain, pencil wobble), `hands.mjs` the true-size adult hands in four skin tones, `compose.mjs` the framing, and `art/fruits/*.mjs` one drawing per fruit, keyed by the fruit's name in `content/sizes/weeks.json`. `exemplars.mjs` sets the house style.
+- Everything is drawn in millimetres at true size. Give line widths and detail sizes in display pixels with `art.u(px)`, keep every random choice seeded, and never put text in a fruit.
+- `npm run art:preview -- "fruit name"` renders previews to `art/.preview/` (look at them before calling a drawing done). `npm run art` renders the real images into `public/art/` (not committed; Netlify runs it before each build) and rewrites `src/features/sizes/art.generated.json` (committed).
+- Sizes and fruit choices come from `content/sizes/weeks.json`, with a source for every number (see `docs/fruit-sizes.md`).

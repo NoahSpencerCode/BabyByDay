@@ -2,7 +2,7 @@
 # EXPO_PUBLIC_SUPABASE_URL, EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY and
 # EXPO_PUBLIC_SITE_URL are set in Site settings → Environment variables.
 [build]
-  command = "npx expo export --platform web"
+  command = "npm run art && npx expo export --platform web"
   publish = "dist"
 
 [build.environment]

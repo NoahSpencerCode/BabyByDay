@@ -1,0 +1,274 @@
+{
+  "card": {
+    "w": 300,
+    "h": 320
+  },
+  "framings": {
+    "one": {
+      "k": 1.4096916299559472,
+      "viewBox": [
+        -77.40625,
+        -139,
+        212.8125,
+        227
+      ],
+      "mode": "one",
+      "hands": {
+        "light": "/art/hands/one-light.8e6dda3049.png",
+        "medium": "/art/hands/one-medium.72b293b940.png",
+        "tan": "/art/hands/one-tan.74c14b150e.png",
+        "deep": "/art/hands/one-deep.7925c51108.png"
+      }
+    },
+    "near": {
+      "k": 1.1194029850746268,
+      "viewBox": [
+        -134,
+        -161.43333333333334,
+        268,
+        285.8666666666667
+      ],
+      "mode": "two",
+      "hands": {
+        "light": "/art/hands/near-light.d56c40d98e.png",
+        "medium": "/art/hands/near-medium.5b60355d29.png",
+        "tan": "/art/hands/near-tan.9cfed17abb.png",
+        "deep": "/art/hands/near-deep.97819e6ddb.png"
+      }
+    },
+    "far": {
+      "k": 0.9375,
+      "viewBox": [
+        -160,
+        -170.66666666666666,
+        320,
+        341.3333333333333
+      ],
+      "mode": "two",
+      "hands": {
+        "light": "/art/hands/far-light.8d960ee513.png",
+        "medium": "/art/hands/far-medium.3e42809df0.png",
+        "tan": "/art/hands/far-tan.a5106f470b.png",
+        "deep": "/art/hands/far-deep.7eaf01e178.png"
+      }
+    },
+    "farthest": {
+      "k": 0.7142857142857143,
+      "viewBox": [
+        -210,
+        -224,
+        420,
+        448
+      ],
+      "mode": "two",
+      "hands": {
+        "light": "/art/hands/farthest-light.6ed9906150.png",
+        "medium": "/art/hands/farthest-medium.b84a72ee46.png",
+        "tan": "/art/hands/farthest-tan.5c6e15d46e.png",
+        "deep": "/art/hands/farthest-deep.cfab09e2e8.png"
+      }
+    }
+  },
+  "weeks": {
+    "3": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-3.de6ce06520.png",
+      "thumb": "/art/thumb/week-3.551ac426a8.png"
+    },
+    "4": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-4.02be2f6638.png",
+      "thumb": "/art/thumb/week-4.eb2f50bac2.png"
+    },
+    "5": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-5.f6275e867b.png",
+      "thumb": "/art/thumb/week-5.ab7990ff37.png"
+    },
+    "6": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-6.11617bc513.png",
+      "thumb": "/art/thumb/week-6.e295d5ceb6.png"
+    },
+    "7": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-7.b433226f73.png",
+      "thumb": "/art/thumb/week-7.cb49c65717.png"
+    },
+    "8": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-8.95f9d2095b.png",
+      "thumb": "/art/thumb/week-8.4c73c5fe97.png"
+    },
+    "9": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-9.459c958f17.png",
+      "thumb": "/art/thumb/week-9.cc777f0a3e.png"
+    },
+    "10": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-10.3d7e68c16e.png",
+      "thumb": "/art/thumb/week-10.9bb14f16f7.png"
+    },
+    "11": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-11.a04d59b733.png",
+      "thumb": "/art/thumb/week-11.cfdc73562c.png"
+    },
+    "12": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-12.765d070fae.png",
+      "thumb": "/art/thumb/week-12.9db2d9d759.png"
+    },
+    "13": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-13.b87795d625.png",
+      "thumb": "/art/thumb/week-13.618433cb35.png"
+    },
+    "14": {
+      "framing": "one",
+      "fruit": "/art/fruit/week-14.45080193e7.png",
+      "thumb": "/art/thumb/week-14.5f161d0d61.png"
+    },
+    "15": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-15.6bf7a41e48.png",
+      "thumb": "/art/thumb/week-15.ff5b3e135c.png"
+    },
+    "16": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-16.bd573c8788.png",
+      "thumb": "/art/thumb/week-16.07b3a8d680.png"
+    },
+    "17": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-17.fb86ab20c3.png",
+      "thumb": "/art/thumb/week-17.b778ae7b9d.png"
+    },
+    "18": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-18.bf3cce35ce.png",
+      "thumb": "/art/thumb/week-18.6919d10fe2.png"
+    },
+    "19": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-19.ad6d38a488.png",
+      "thumb": "/art/thumb/week-19.0a7b1aee2d.png"
+    },
+    "20": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-20.daadedf19f.png",
+      "thumb": "/art/thumb/week-20.78e4a082ab.png"
+    },
+    "21": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-21.316705c831.png",
+      "thumb": "/art/thumb/week-21.7e1d030521.png"
+    },
+    "22": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-22.8d86c1c326.png",
+      "thumb": "/art/thumb/week-22.5751d20df3.png"
+    },
+    "23": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-23.619a95a428.png",
+      "thumb": "/art/thumb/week-23.f38aef7fc4.png"
+    },
+    "24": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-24.f21a56a974.png",
+      "thumb": "/art/thumb/week-24.194ef0d3c9.png"
+    },
+    "25": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-25.9c89702896.png",
+      "thumb": "/art/thumb/week-25.c81e237045.png"
+    },
+    "26": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-26.643b3ec413.png",
+      "thumb": "/art/thumb/week-26.ec12e9e41d.png"
+    },
+    "27": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-27.7aaca4fc4f.png",
+      "thumb": "/art/thumb/week-27.3d8c237251.png"
+    },
+    "28": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-28.856711c44a.png",
+      "thumb": "/art/thumb/week-28.03653061fb.png"
+    },
+    "29": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-29.b4a2e1aa51.png",
+      "thumb": "/art/thumb/week-29.a8a58b6e05.png"
+    },
+    "30": {
+      "framing": "far",
+      "fruit": "/art/fruit/week-30.ce06288744.png",
+      "thumb": "/art/thumb/week-30.6be83afd85.png"
+    },
+    "31": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-31.c13d7518e9.png",
+      "thumb": "/art/thumb/week-31.611f33478d.png"
+    },
+    "32": {
+      "framing": "farthest",
+      "fruit": "/art/fruit/week-32.64fa9efcc2.png",
+      "thumb": "/art/thumb/week-32.ff8bebea31.png"
+    },
+    "33": {
+      "framing": "farthest",
+      "fruit": "/art/fruit/week-33.a854fa3b92.png",
+      "thumb": "/art/thumb/week-33.4dc065f079.png"
+    },
+    "34": {
+      "framing": "far",
+      "fruit": "/art/fruit/week-34.1a8c104966.png",
+      "thumb": "/art/thumb/week-34.9a651b4567.png"
+    },
+    "35": {
+      "framing": "farthest",
+      "fruit": "/art/fruit/week-35.87ea8ced78.png",
+      "thumb": "/art/thumb/week-35.4ab551f38c.png"
+    },
+    "36": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-36.a0cbdad595.png",
+      "thumb": "/art/thumb/week-36.9631ab9964.png"
+    },
+    "37": {
+      "framing": "far",
+      "fruit": "/art/fruit/week-37.eeccf048cf.png",
+      "thumb": "/art/thumb/week-37.0eb4ad2daf.png"
+    },
+    "38": {
+      "framing": "far",
+      "fruit": "/art/fruit/week-38.e286939e6e.png",
+      "thumb": "/art/thumb/week-38.3c8c048411.png"
+    },
+    "39": {
+      "framing": "far",
+      "fruit": "/art/fruit/week-39.b8b62d3dde.png",
+      "thumb": "/art/thumb/week-39.c0b2fd52e8.png"
+    },
+    "40": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-40.e12f30e23c.png",
+      "thumb": "/art/thumb/week-40.37a00cb3e1.png"
+    },
+    "41": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-41.b442b36316.png",
+      "thumb": "/art/thumb/week-41.f82cf70ccc.png"
+    },
+    "42": {
+      "framing": "near",
+      "fruit": "/art/fruit/week-42.aa63ea793a.png",
+      "thumb": "/art/thumb/week-42.10ce6e575f.png"
+    }
+  }
+}

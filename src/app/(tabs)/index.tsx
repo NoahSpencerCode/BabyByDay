@@ -13,8 +13,8 @@ import { Text } from '@/components/Text';
 import { useAuth } from '@/features/auth/AuthProvider';
 import { useActivePregnancy } from '@/features/pregnancy/api';
 import { formatGestationalAge, pregnancyClock, type PregnancyClock } from '@/features/pregnancy/dating';
-import { FruitInHand } from '@/features/sizes/FruitInHand';
-import { babySize, formatLength, formatWeight, withArticle, type Units } from '@/features/sizes/sizes';
+import { FruitArt } from '@/features/sizes/FruitArt';
+import { babySize, formatLength, formatWeight, measureLabel, withArticle, type Units } from '@/features/sizes/sizes';
 import { SunProgress } from '@/features/today/SunProgress';
 import { formatDay } from '@/lib/dates';
 import { useToday } from '@/lib/useToday';
@@ -171,14 +171,14 @@ function SizeCard({ clock, units, name }: { clock: PregnancyClock; units: Units;
       </Text>
       <Text variant="title">{withArticle(size.fruit)}</Text>
       <View style={styles.hand}>
-        <FruitInHand fruit={size.fruit} width={220} />
+        <FruitArt week={size.week} width={280} units={units} label={`${size.fruit.name} resting on adult hands, drawn at true size`} />
       </View>
       <View style={styles.facts}>
-        <Fact icon="ruler" label={size.measure === 'crown-heel' ? 'Head to heel' : 'Head to bottom'} value={formatLength(size.lengthCm, units)} />
+        <Fact icon="ruler" label={measureLabel(size.measure)} value={formatLength(size.lengthCm, units)} />
         {size.weightG ? <Fact icon="weight" label="Weight" value={formatWeight(size.weightG, units)} /> : null}
       </View>
       <Text variant="caption" tone="faint" align="center">
-        Drawn at true size on an adult hand. Every baby grows at their own pace.
+        Drawn at true size on adult hands. Every baby grows at their own pace.
       </Text>
     </Card>
   );

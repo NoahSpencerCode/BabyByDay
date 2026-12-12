@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 
 import { Button } from '@/components/Button';
@@ -12,7 +12,9 @@ import { PageHeader } from '@/components/PageHeader';
 import { Screen } from '@/components/Screen';
 import { Text } from '@/components/Text';
 import { TextField } from '@/components/TextField';
+import { DrawnBox } from '@/components/drawn/DrawnBox';
 import { deleteAccount, linkEmail, signOut, useAuth } from '@/features/auth/AuthProvider';
+import { HAND_TONE_SWATCH, HAND_TONES, setHandTone, useHandTone, type HandTone } from '@/features/preferences/handTone';
 import { useActivePregnancy, useUpdatePregnancy, type Region, type Units } from '@/features/pregnancy/api';
 import { DATING_METHODS, type DatingMethod } from '@/features/pregnancy/dating';
 import { DateStep, datingResult, type DatingDraft } from '@/features/setup/DatingSteps';
@@ -109,14 +111,21 @@ export default function Settings() {
       </Reveal>
 
       <Reveal index={3}>
-        <KeepMyData />
+        <Section icon="person" title="Hands in the pictures">
+          <Text variant="body">Pick the skin tone for the hands that hold each week’s fruit.</Text>
+          <HandTones />
+        </Section>
       </Reveal>
 
       <Reveal index={4}>
-        <DeleteEverything />
+        <KeepMyData />
       </Reveal>
 
       <Reveal index={5}>
+        <DeleteEverything />
+      </Reveal>
+
+      <Reveal index={6}>
         <Text variant="caption" tone="faint" align="center">
           BabyByDay has no ads, no trackers and no pop-ups. Your details are only used to run the app.
         </Text>
@@ -159,6 +168,38 @@ function SavedTick({ token }: { token: number }) {
           <Text variant="smallStrong">Saved</Text>
         </Animated.View>
       ) : null}
+    </View>
+  );
+}
+
+const TONE_LABEL: Record<HandTone, string> = { light: 'Light', medium: 'Medium', tan: 'Tan', deep: 'Deep' };
+
+/** Four drawn swatches; the chosen one gets a thicker ring and a check. */
+function HandTones() {
+  const tone = useHandTone();
+  const { colors } = useTheme();
+  return (
+    <View style={styles.tones} accessibilityRole="radiogroup">
+      {HAND_TONES.map((t) => (
+        <Pressable
+          key={t}
+          onPress={() => setHandTone(t)}
+          accessibilityRole="radio"
+          accessibilityLabel={`${TONE_LABEL[t]} skin tone`}
+          accessibilityState={{ selected: tone === t, checked: tone === t }}
+          style={styles.tone}>
+          <DrawnBox seed={`tone-${t}`} fill={HAND_TONE_SWATCH[t]} radius={999} strokeWidth={tone === t ? 3 : 1.8} shadow style={styles.swatch}>
+            {tone === t ? (
+              <Animated.View entering={enterPop()}>
+                <Icon name="check" size={22} color={t === 'deep' || t === 'tan' ? '#FFFFFF' : colors.ink} wash={false} />
+              </Animated.View>
+            ) : null}
+          </DrawnBox>
+          <Text variant="caption" tone={tone === t ? 'default' : 'soft'}>
+            {TONE_LABEL[t]}
+          </Text>
+        </Pressable>
+      ))}
     </View>
   );
 }
@@ -376,5 +417,8 @@ const styles = StyleSheet.create({
   fieldRow: { flexDirection: 'row', alignItems: 'flex-end', gap: spacing.md },
   buttons: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
   saved: { minWidth: 80, alignItems: 'flex-end', paddingTop: spacing.sm },
+  tones: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.lg },
+  tone: { alignItems: 'center', gap: spacing.xs },
+  swatch: { width: 48, height: 48, alignItems: 'center', justifyContent: 'center' },
   savedRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xxs },
 });
