@@ -1,5 +1,6 @@
 import Svg, { Circle, Ellipse, G, Path } from 'react-native-svg';
 
+import { isDaytime } from '@/lib/daylight';
 import { palette, useTheme } from '@/theme';
 
 /**
@@ -9,18 +10,21 @@ import { palette, useTheme } from '@/theme';
 export function IslandScene({ width = 340 }: { width?: number }) {
   const { colors, scheme } = useTheme();
   const night = scheme === 'dark';
+  // The sky follows the clock (like the background); the colors follow light or dark mode.
+  const moonUp = !isDaytime();
+  const starColor = night ? '#F4E9D3' : '#E0B65A';
   const ink = colors.ink;
   const height = (width * 220) / 360;
 
   return (
     <Svg width={width} height={height} viewBox="0 0 360 220" accessibilityLabel="A small drawn island with a palm tree">
       {/* Sun by day, moon by night */}
-      {night ? (
+      {moonUp ? (
         <G>
-          <Circle cx="272" cy="58" r="24" fill="#F4E9D3" stroke={ink} strokeWidth="2.5" />
+          <Circle cx="272" cy="58" r="24" fill={night ? '#F4E9D3' : '#FFF3D6'} stroke={ink} strokeWidth="2.5" />
           <Circle cx="282" cy="52" r="22" fill={colors.paper} />
-          <Path d="M58 40 l3 7 7 1 -6 4 2 7 -6 -4 -6 4 2 -7 -6 -4 7 -1z" fill="#F4E9D3" />
-          <Path d="M120 22 l2 4 4 1 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -1z" fill="#F4E9D3" />
+          <Path d="M58 40 l3 7 7 1 -6 4 2 7 -6 -4 -6 4 2 -7 -6 -4 7 -1z" fill={starColor} />
+          <Path d="M120 22 l2 4 4 1 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -1z" fill={starColor} />
         </G>
       ) : (
         <G>

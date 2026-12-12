@@ -1,0 +1,87 @@
+# Local Supabase for BabyByDay (`npm run db:start`). Ports start at 55320 so this
+# stack can run next to RecallMate's (5432x). Anything not set here uses the
+# Supabase CLI defaults.
+project_id = "BabyByDay"
+
+[api]
+enabled = true
+port = 55321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 55322
+shadow_port = 55320
+major_version = 17
+
+[db.pooler]
+enabled = false
+port = 55329
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[realtime]
+enabled = false
+
+[studio]
+enabled = false
+port = 55323
+
+# Local email (magic links, email change) lands in Mailpit: http://127.0.0.1:55324
+[local_smtp]
+enabled = true
+port = 55324
+
+[storage]
+enabled = false
+
+[analytics]
+enabled = false
+port = 55327
+
+[edge_runtime]
+enabled = false
+
+[auth]
+enabled = true
+site_url = "http://localhost:8082"
+additional_redirect_urls = ["http://localhost:8082/**", "http://127.0.0.1:8082/**", "babybyday://**", "https://babybyday.netlify.app/**"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+# The app starts with an anonymous session; no sign-up wall.
+enable_anonymous_sign_ins = true
+# Lets an anonymous user add an email later and keep their data.
+enable_manual_linking = true
+minimum_password_length = 8
+
+[auth.rate_limit]
+email_sent = 10
+anonymous_users = 30
+token_refresh = 150
+sign_in_sign_ups = 30
+token_verifications = 30
+
+[auth.email]
+enabled = true
+double_confirm_changes = true
+enable_confirmations = true
+secure_password_change = false
+max_frequency = "1s"
+otp_length = 6
+otp_expiry = 3600
+
+# Email links open the app's /confirm page, where a tap spends the one-time token, instead of
+# going straight to Supabase: mail scanners that open links can't use them up (src/app/confirm.tsx).
+# Production uses the same templates, pasted into Authentication → Emails in the dashboard.
+[auth.email.template.magic_link]
+subject = "Your BabyByDay sign-in link"
+content_path = "./supabase/templates/magic_link.html"
+
+[auth.email.template.email_change]
+subject = "Confirm your email for BabyByDay"
+content_path = "./supabase/templates/email_change.html"

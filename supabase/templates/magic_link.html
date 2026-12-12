@@ -1,0 +1,30 @@
+<!--
+  "Magic link" email. The link opens the app's /confirm page, where a tap spends
+  the one-time token, so mail scanners that open links can't use it up.
+  Production: paste into Supabase → Authentication → Emails → Magic link.
+-->
+<!doctype html>
+<html lang="en">
+  <body style="margin:0;padding:24px 12px;background:#FBF3E4;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#3B2A20;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:480px;background:#FFFAF0;border:2px solid #3B2A20;border-radius:20px;">
+            <tr>
+              <td style="padding:32px 28px;">
+                <p style="margin:0 0 8px;font-size:14px;font-weight:700;color:#12807C;">BabyByDay</p>
+                <h1 style="margin:0 0 12px;font-size:24px;line-height:30px;">Open your saved details</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:24px;color:#6E5646;">Tap the button to open BabyByDay with your saved details. It takes you to BabyByDay, where one more tap signs you in.</p>
+                <a href="{{ .SiteURL }}/confirm?token_hash={{ .TokenHash }}&type=magiclink"
+                   style="display:inline-block;padding:14px 24px;border-radius:14px;border:2px solid #3B2A20;background:#1FA8A0;color:#FFFFFF;font-size:16px;font-weight:700;text-decoration:none;">
+                  Open BabyByDay
+                </a>
+                <p style="margin:24px 0 0;font-size:13px;line-height:20px;color:#A08A76;">Didn’t ask to sign in? You can ignore this email.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
