@@ -70,7 +70,9 @@ export default function Weeks() {
       <Reveal index={1}>
         <WeekStrip week={week} currentWeek={clock ? currentWeek : null} onPick={go} />
       </Reveal>
-      <GestureDetector gesture={swipe}>
+      {/* On the web, the swipe would otherwise claim every touch on the card (touch-action: none),
+          and a phone could no longer scroll the page; vertical drags stay with the browser. */}
+      <GestureDetector gesture={swipe} touchAction="pan-y">
         <Animated.View key={week} entering={stepEnter(direction)}>
           <WeekCard
             week={week}
