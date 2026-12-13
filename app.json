@@ -15,7 +15,7 @@
       "package": "com.noahspencercode.babybyday",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundColor": "#1FA8A0",
+        "backgroundColor": "#25CFC0",
         "monochromeImage": "./assets/images/android-icon-monochrome.png",
         "backgroundImage": "./assets/images/android-icon-background.png"
       },
@@ -28,7 +28,7 @@
       "name": "BabyByDay",
       "shortName": "BabyByDay",
       "description": "A calm, hand-drawn pregnancy companion: your baby day by day, with no pop-ups.",
-      "backgroundColor": "#FBF3E4"
+      "backgroundColor": "#FFF9EA"
     },
     "plugins": [
       "expo-router",
@@ -37,9 +37,9 @@
         {
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 140,
-          "backgroundColor": "#FBF3E4",
+          "backgroundColor": "#FFF9EA",
           "dark": {
-            "backgroundColor": "#0E2A33"
+            "backgroundColor": "#0F3240"
           }
         }
       ]

@@ -1,274 +1,670 @@
 {
   "card": {
-    "w": 300,
-    "h": 320
+    "w": 320,
+    "h": 256
   },
   "framings": {
-    "one": {
-      "k": 1.4096916299559472,
+    "close": {
+      "k": 1.3559322033898304,
       "viewBox": [
-        -77.40625,
-        -139,
-        212.8125,
-        227
+        -160.91951691127525,
+        -140.61440390528418,
+        236,
+        188.8
       ],
-      "mode": "one",
       "hands": {
-        "light": "/art/hands/one-light.8e6dda3049.png",
-        "medium": "/art/hands/one-medium.72b293b940.png",
-        "tan": "/art/hands/one-tan.74c14b150e.png",
-        "deep": "/art/hands/one-deep.7925c51108.png"
-      }
-    },
-    "near": {
-      "k": 1.1194029850746268,
-      "viewBox": [
-        -134,
-        -161.43333333333334,
-        268,
-        285.8666666666667
-      ],
-      "mode": "two",
-      "hands": {
-        "light": "/art/hands/near-light.d56c40d98e.png",
-        "medium": "/art/hands/near-medium.5b60355d29.png",
-        "tan": "/art/hands/near-tan.9cfed17abb.png",
-        "deep": "/art/hands/near-deep.97819e6ddb.png"
+        "light": "/art/hands/close-light.c74b03db84.webp",
+        "medium": "/art/hands/close-medium.23613c3cb9.webp",
+        "tan": "/art/hands/close-tan.785d08231c.webp",
+        "deep": "/art/hands/close-deep.f955da2dd1.webp"
       }
     },
     "far": {
-      "k": 0.9375,
+      "k": 0.8333333333333334,
       "viewBox": [
-        -160,
-        -170.66666666666666,
-        320,
-        341.3333333333333
+        -222,
+        -259.01440390528415,
+        384,
+        307.2
       ],
-      "mode": "two",
       "hands": {
-        "light": "/art/hands/far-light.8d960ee513.png",
-        "medium": "/art/hands/far-medium.3e42809df0.png",
-        "tan": "/art/hands/far-tan.a5106f470b.png",
-        "deep": "/art/hands/far-deep.7eaf01e178.png"
+        "light": "/art/hands/far-light.45bfe9f0da.webp",
+        "medium": "/art/hands/far-medium.d61e0789ec.webp",
+        "tan": "/art/hands/far-tan.8e0ed92369.webp",
+        "deep": "/art/hands/far-deep.34e9124df8.webp"
+      }
+    },
+    "arm": {
+      "k": 0.8333333333333334,
+      "viewBox": [
+        -292,
+        -259.01440390528415,
+        384,
+        307.2
+      ],
+      "hands": {
+        "light": "/art/hands/arm-light.4bed91dc56.webp",
+        "medium": "/art/hands/arm-medium.017de23872.webp",
+        "tan": "/art/hands/arm-tan.752d9c237a.webp",
+        "deep": "/art/hands/arm-deep.4b8392e535.webp"
       }
     },
     "farthest": {
-      "k": 0.7142857142857143,
+      "k": 0.6666666666666666,
       "viewBox": [
-        -210,
-        -224,
-        420,
-        448
+        -298,
+        -335.81440390528417,
+        480,
+        384
       ],
-      "mode": "two",
       "hands": {
-        "light": "/art/hands/farthest-light.6ed9906150.png",
-        "medium": "/art/hands/farthest-medium.b84a72ee46.png",
-        "tan": "/art/hands/farthest-tan.5c6e15d46e.png",
-        "deep": "/art/hands/farthest-deep.cfab09e2e8.png"
+        "light": "/art/hands/farthest-light.dcc0c9b893.webp",
+        "medium": "/art/hands/farthest-medium.68b7c9e9fe.webp",
+        "tan": "/art/hands/farthest-tan.c8038712b0.webp",
+        "deep": "/art/hands/farthest-deep.2b4d7a6d54.webp"
       }
     }
   },
   "weeks": {
     "3": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-3.de6ce06520.png",
-      "thumb": "/art/thumb/week-3.551ac426a8.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-3.ca1309a189.webp",
+      "thumb": "/art/thumb/week-3.2365b31542.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-3.85c20aa84c.webp",
+          "medium": "/art/baby/week-3.85c20aa84c.webp",
+          "tan": "/art/baby/week-3.85c20aa84c.webp",
+          "deep": "/art/baby/week-3.85c20aa84c.webp"
+        },
+        "thumb": "/art/thumb/baby-3.21b3a33bcc.webp"
+      }
     },
     "4": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-4.02be2f6638.png",
-      "thumb": "/art/thumb/week-4.eb2f50bac2.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-4.3039d5d2e8.webp",
+      "thumb": "/art/thumb/week-4.47d9558534.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-4.a57fa13ee1.webp",
+          "medium": "/art/baby/week-4.a57fa13ee1.webp",
+          "tan": "/art/baby/week-4.a57fa13ee1.webp",
+          "deep": "/art/baby/week-4.a57fa13ee1.webp"
+        },
+        "thumb": "/art/thumb/baby-4.5c6b843b7c.webp"
+      }
     },
     "5": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-5.f6275e867b.png",
-      "thumb": "/art/thumb/week-5.ab7990ff37.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-5.0b961cae38.webp",
+      "thumb": "/art/thumb/week-5.10107c5c0a.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-5.62126a09fd.webp",
+          "medium": "/art/baby/week-5.62126a09fd.webp",
+          "tan": "/art/baby/week-5.62126a09fd.webp",
+          "deep": "/art/baby/week-5.62126a09fd.webp"
+        },
+        "thumb": "/art/thumb/baby-5.72dd1b06a4.webp"
+      }
     },
     "6": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-6.11617bc513.png",
-      "thumb": "/art/thumb/week-6.e295d5ceb6.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-6.f212d6c30f.webp",
+      "thumb": "/art/thumb/week-6.395468cd8f.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-6.a621f5bc45.webp",
+          "medium": "/art/baby/week-6.a621f5bc45.webp",
+          "tan": "/art/baby/week-6.a621f5bc45.webp",
+          "deep": "/art/baby/week-6.a621f5bc45.webp"
+        },
+        "thumb": "/art/thumb/baby-6.4dc54e210d.webp"
+      }
     },
     "7": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-7.b433226f73.png",
-      "thumb": "/art/thumb/week-7.cb49c65717.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-7.1b0185b9d0.webp",
+      "thumb": "/art/thumb/week-7.dfdb679885.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-7.a78396c40e.webp",
+          "medium": "/art/baby/week-7.a78396c40e.webp",
+          "tan": "/art/baby/week-7.a78396c40e.webp",
+          "deep": "/art/baby/week-7.a78396c40e.webp"
+        },
+        "thumb": "/art/thumb/baby-7.1978405c03.webp"
+      }
     },
     "8": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-8.95f9d2095b.png",
-      "thumb": "/art/thumb/week-8.4c73c5fe97.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-8.2a1940b181.webp",
+      "thumb": "/art/thumb/week-8.adc4bfb5d7.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-8.83245d3f9d.webp",
+          "medium": "/art/baby/week-8.83245d3f9d.webp",
+          "tan": "/art/baby/week-8.83245d3f9d.webp",
+          "deep": "/art/baby/week-8.83245d3f9d.webp"
+        },
+        "thumb": "/art/thumb/baby-8.e307931287.webp"
+      }
     },
     "9": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-9.459c958f17.png",
-      "thumb": "/art/thumb/week-9.cc777f0a3e.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-9.3cf3610174.webp",
+      "thumb": "/art/thumb/week-9.d9c5ea0c4d.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-9.c86cb34a7e.webp",
+          "medium": "/art/baby/week-9.c86cb34a7e.webp",
+          "tan": "/art/baby/week-9.c86cb34a7e.webp",
+          "deep": "/art/baby/week-9.c86cb34a7e.webp"
+        },
+        "thumb": "/art/thumb/baby-9.d49aa6de0e.webp"
+      }
     },
     "10": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-10.3d7e68c16e.png",
-      "thumb": "/art/thumb/week-10.9bb14f16f7.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-10.057f696cbc.webp",
+      "thumb": "/art/thumb/week-10.2751450816.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-10.59e50161e2.webp",
+          "medium": "/art/baby/week-10.59e50161e2.webp",
+          "tan": "/art/baby/week-10.59e50161e2.webp",
+          "deep": "/art/baby/week-10.59e50161e2.webp"
+        },
+        "thumb": "/art/thumb/baby-10.df5fa1733e.webp"
+      }
     },
     "11": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-11.a04d59b733.png",
-      "thumb": "/art/thumb/week-11.cfdc73562c.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-11.acb625ef9b.webp",
+      "thumb": "/art/thumb/week-11.d34c13f359.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-11.67390d7e58.webp",
+          "medium": "/art/baby/week-11.67390d7e58.webp",
+          "tan": "/art/baby/week-11.67390d7e58.webp",
+          "deep": "/art/baby/week-11.67390d7e58.webp"
+        },
+        "thumb": "/art/thumb/baby-11.f847122651.webp"
+      }
     },
     "12": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-12.765d070fae.png",
-      "thumb": "/art/thumb/week-12.9db2d9d759.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-12.60c85bac04.webp",
+      "thumb": "/art/thumb/week-12.92c6e01bf5.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-12.90bd0e6143.webp",
+          "medium": "/art/baby/week-12.90bd0e6143.webp",
+          "tan": "/art/baby/week-12.90bd0e6143.webp",
+          "deep": "/art/baby/week-12.90bd0e6143.webp"
+        },
+        "thumb": "/art/thumb/baby-12.5b13a06fc2.webp"
+      }
     },
     "13": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-13.b87795d625.png",
-      "thumb": "/art/thumb/week-13.618433cb35.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-13.277519a3e3.webp",
+      "thumb": "/art/thumb/week-13.347dfe2cdb.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-13-light.7914236ba5.webp",
+          "medium": "/art/baby/week-13-medium.2c34fac24a.webp",
+          "tan": "/art/baby/week-13-tan.8271f01748.webp",
+          "deep": "/art/baby/week-13-deep.2107b5059e.webp"
+        },
+        "thumb": "/art/thumb/baby-13.7e56275c52.webp"
+      }
     },
     "14": {
-      "framing": "one",
-      "fruit": "/art/fruit/week-14.45080193e7.png",
-      "thumb": "/art/thumb/week-14.5f161d0d61.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-14.83625a9ca7.webp",
+      "thumb": "/art/thumb/week-14.97586e66c2.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-14-light.ca31059f02.webp",
+          "medium": "/art/baby/week-14-medium.02d9955a19.webp",
+          "tan": "/art/baby/week-14-tan.6fd6bfb10b.webp",
+          "deep": "/art/baby/week-14-deep.0cca0fef0c.webp"
+        },
+        "thumb": "/art/thumb/baby-14.97348239a5.webp"
+      }
     },
     "15": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-15.6bf7a41e48.png",
-      "thumb": "/art/thumb/week-15.ff5b3e135c.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-15.e05f475d03.webp",
+      "thumb": "/art/thumb/week-15.3215a96fea.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-15-light.d5f18bd0d2.webp",
+          "medium": "/art/baby/week-15-medium.1d7da49e85.webp",
+          "tan": "/art/baby/week-15-tan.0fb04d2f51.webp",
+          "deep": "/art/baby/week-15-deep.856ea39649.webp"
+        },
+        "thumb": "/art/thumb/baby-15.b46e87080f.webp"
+      }
     },
     "16": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-16.bd573c8788.png",
-      "thumb": "/art/thumb/week-16.07b3a8d680.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-16.77158e7878.webp",
+      "thumb": "/art/thumb/week-16.50e0746fef.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-16-light.25f3d506a0.webp",
+          "medium": "/art/baby/week-16-medium.b1cb408e57.webp",
+          "tan": "/art/baby/week-16-tan.f391c3051f.webp",
+          "deep": "/art/baby/week-16-deep.35234c158f.webp"
+        },
+        "thumb": "/art/thumb/baby-16.3540e7562d.webp"
+      }
     },
     "17": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-17.fb86ab20c3.png",
-      "thumb": "/art/thumb/week-17.b778ae7b9d.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-17.82d75f2033.webp",
+      "thumb": "/art/thumb/week-17.ecdb18eeb2.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-17-light.a4497019d9.webp",
+          "medium": "/art/baby/week-17-medium.8c087afe7b.webp",
+          "tan": "/art/baby/week-17-tan.0eb4459976.webp",
+          "deep": "/art/baby/week-17-deep.bf311bf10f.webp"
+        },
+        "thumb": "/art/thumb/baby-17.762632f680.webp"
+      }
     },
     "18": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-18.bf3cce35ce.png",
-      "thumb": "/art/thumb/week-18.6919d10fe2.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-18.93846f44be.webp",
+      "thumb": "/art/thumb/week-18.4d42d5daab.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-18-light.a0b058edd8.webp",
+          "medium": "/art/baby/week-18-medium.66a08d1a05.webp",
+          "tan": "/art/baby/week-18-tan.0bb8ca85fc.webp",
+          "deep": "/art/baby/week-18-deep.cb704d51a3.webp"
+        },
+        "thumb": "/art/thumb/baby-18.0fe456010d.webp"
+      }
     },
     "19": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-19.ad6d38a488.png",
-      "thumb": "/art/thumb/week-19.0a7b1aee2d.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-19.c0cc6f347c.webp",
+      "thumb": "/art/thumb/week-19.3d7663fd9f.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-19-light.561f30e508.webp",
+          "medium": "/art/baby/week-19-medium.8dbfccfb20.webp",
+          "tan": "/art/baby/week-19-tan.3f2e8371db.webp",
+          "deep": "/art/baby/week-19-deep.1c242a8262.webp"
+        },
+        "thumb": "/art/thumb/baby-19.0b98a4d39a.webp"
+      }
     },
     "20": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-20.daadedf19f.png",
-      "thumb": "/art/thumb/week-20.78e4a082ab.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-20.47da9aff5e.webp",
+      "thumb": "/art/thumb/week-20.390637b0b0.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-20-light.fb004524a1.webp",
+          "medium": "/art/baby/week-20-medium.4f2d18313f.webp",
+          "tan": "/art/baby/week-20-tan.23c56b4f24.webp",
+          "deep": "/art/baby/week-20-deep.5208e11e1a.webp"
+        },
+        "thumb": "/art/thumb/baby-20.b80fe9a129.webp"
+      }
     },
     "21": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-21.316705c831.png",
-      "thumb": "/art/thumb/week-21.7e1d030521.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-21.f5ceb4e483.webp",
+      "thumb": "/art/thumb/week-21.f0be549c3c.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-21-light.1100c83d59.webp",
+          "medium": "/art/baby/week-21-medium.98128550fd.webp",
+          "tan": "/art/baby/week-21-tan.3caa1ef1a1.webp",
+          "deep": "/art/baby/week-21-deep.61ece5c3df.webp"
+        },
+        "thumb": "/art/thumb/baby-21.7eea096c6b.webp"
+      }
     },
     "22": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-22.8d86c1c326.png",
-      "thumb": "/art/thumb/week-22.5751d20df3.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-22.e77620870e.webp",
+      "thumb": "/art/thumb/week-22.cd59d1afd1.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-22-light.1a83eea401.webp",
+          "medium": "/art/baby/week-22-medium.f5e536e3a6.webp",
+          "tan": "/art/baby/week-22-tan.29e0833954.webp",
+          "deep": "/art/baby/week-22-deep.fdd4140951.webp"
+        },
+        "thumb": "/art/thumb/baby-22.4c06c98dcd.webp"
+      }
     },
     "23": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-23.619a95a428.png",
-      "thumb": "/art/thumb/week-23.f38aef7fc4.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-23.390345feba.webp",
+      "thumb": "/art/thumb/week-23.61103774b2.webp",
+      "baby": {
+        "framing": "close",
+        "art": {
+          "light": "/art/baby/week-23-light.070ea5f6f1.webp",
+          "medium": "/art/baby/week-23-medium.ae802d675f.webp",
+          "tan": "/art/baby/week-23-tan.709b823ed1.webp",
+          "deep": "/art/baby/week-23-deep.71dba77566.webp"
+        },
+        "thumb": "/art/thumb/baby-23.b7cc18fdc7.webp"
+      }
     },
     "24": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-24.f21a56a974.png",
-      "thumb": "/art/thumb/week-24.194ef0d3c9.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-24.ae3e98c8fd.webp",
+      "thumb": "/art/thumb/week-24.672980cd26.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-24-light.b4ecdf6251.webp",
+          "medium": "/art/baby/week-24-medium.cb72298894.webp",
+          "tan": "/art/baby/week-24-tan.b4f20027a4.webp",
+          "deep": "/art/baby/week-24-deep.a9a37285c4.webp"
+        },
+        "thumb": "/art/thumb/baby-24.98489e74dc.webp"
+      }
     },
     "25": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-25.9c89702896.png",
-      "thumb": "/art/thumb/week-25.c81e237045.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-25.1bf2912629.webp",
+      "thumb": "/art/thumb/week-25.8929c72c60.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-25-light.e05f6937df.webp",
+          "medium": "/art/baby/week-25-medium.49ad4bbb2a.webp",
+          "tan": "/art/baby/week-25-tan.b19b43d550.webp",
+          "deep": "/art/baby/week-25-deep.1b85c377d9.webp"
+        },
+        "thumb": "/art/thumb/baby-25.c26849dbb0.webp"
+      }
     },
     "26": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-26.643b3ec413.png",
-      "thumb": "/art/thumb/week-26.ec12e9e41d.png"
+      "framing": "close",
+      "fruit": "/art/fruit/week-26.ebeb581868.webp",
+      "thumb": "/art/thumb/week-26.8c11d3e97f.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-26-light.408b27ac8c.webp",
+          "medium": "/art/baby/week-26-medium.24eaac938a.webp",
+          "tan": "/art/baby/week-26-tan.f4ab07153f.webp",
+          "deep": "/art/baby/week-26-deep.7015b2ac7b.webp"
+        },
+        "thumb": "/art/thumb/baby-26.7802a8b777.webp"
+      }
     },
     "27": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-27.7aaca4fc4f.png",
-      "thumb": "/art/thumb/week-27.3d8c237251.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-27.afffa1baf5.webp",
+      "thumb": "/art/thumb/week-27.3069199163.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-27-light.bc7043ebf3.webp",
+          "medium": "/art/baby/week-27-medium.d3afacd37f.webp",
+          "tan": "/art/baby/week-27-tan.e0883300f5.webp",
+          "deep": "/art/baby/week-27-deep.c98c4399cb.webp"
+        },
+        "thumb": "/art/thumb/baby-27.4c85a48d3c.webp"
+      }
     },
     "28": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-28.856711c44a.png",
-      "thumb": "/art/thumb/week-28.03653061fb.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-28.38c916270a.webp",
+      "thumb": "/art/thumb/week-28.f07e80ea4d.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-28-light.1f8094d99d.webp",
+          "medium": "/art/baby/week-28-medium.55d84526f4.webp",
+          "tan": "/art/baby/week-28-tan.5c8da3e75e.webp",
+          "deep": "/art/baby/week-28-deep.bc1c6a8182.webp"
+        },
+        "thumb": "/art/thumb/baby-28.494a85def5.webp"
+      }
     },
     "29": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-29.b4a2e1aa51.png",
-      "thumb": "/art/thumb/week-29.a8a58b6e05.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-29.edce4a179c.webp",
+      "thumb": "/art/thumb/week-29.8f80cab7e3.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-29-light.c4706e49a4.webp",
+          "medium": "/art/baby/week-29-medium.1ad2e47c68.webp",
+          "tan": "/art/baby/week-29-tan.21dda9008c.webp",
+          "deep": "/art/baby/week-29-deep.0c886790b6.webp"
+        },
+        "thumb": "/art/thumb/baby-29.a804f2409c.webp"
+      }
     },
     "30": {
       "framing": "far",
-      "fruit": "/art/fruit/week-30.ce06288744.png",
-      "thumb": "/art/thumb/week-30.6be83afd85.png"
+      "fruit": "/art/fruit/week-30.97cb701f76.webp",
+      "thumb": "/art/thumb/week-30.0c6979159e.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-30-light.29452752e7.webp",
+          "medium": "/art/baby/week-30-medium.32e49a272a.webp",
+          "tan": "/art/baby/week-30-tan.10a66577af.webp",
+          "deep": "/art/baby/week-30-deep.16d7967dbc.webp"
+        },
+        "thumb": "/art/thumb/baby-30.de702dbbc5.webp"
+      }
     },
     "31": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-31.c13d7518e9.png",
-      "thumb": "/art/thumb/week-31.611f33478d.png"
+      "framing": "farthest",
+      "fruit": "/art/fruit/week-31.2d1067219b.webp",
+      "thumb": "/art/thumb/week-31.6765b6a832.webp",
+      "baby": {
+        "framing": "far",
+        "art": {
+          "light": "/art/baby/week-31-light.b70a834f87.webp",
+          "medium": "/art/baby/week-31-medium.58cdbf9c36.webp",
+          "tan": "/art/baby/week-31-tan.aa76133e5e.webp",
+          "deep": "/art/baby/week-31-deep.1da1e5d0e3.webp"
+        },
+        "thumb": "/art/thumb/baby-31.9880e58a67.webp"
+      }
     },
     "32": {
       "framing": "farthest",
-      "fruit": "/art/fruit/week-32.64fa9efcc2.png",
-      "thumb": "/art/thumb/week-32.ff8bebea31.png"
+      "fruit": "/art/fruit/week-32.013cd12459.webp",
+      "thumb": "/art/thumb/week-32.a542f130d1.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-32-light.35c4cffdaf.webp",
+          "medium": "/art/baby/week-32-medium.3c246a86f3.webp",
+          "tan": "/art/baby/week-32-tan.fad16d94e1.webp",
+          "deep": "/art/baby/week-32-deep.5ed4c32aa6.webp"
+        },
+        "thumb": "/art/thumb/baby-32.ea0c731c8a.webp"
+      }
     },
     "33": {
-      "framing": "farthest",
-      "fruit": "/art/fruit/week-33.a854fa3b92.png",
-      "thumb": "/art/thumb/week-33.4dc065f079.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-33.9328ec98ec.webp",
+      "thumb": "/art/thumb/week-33.4c50a988ce.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-33-light.03be062468.webp",
+          "medium": "/art/baby/week-33-medium.15020fdf66.webp",
+          "tan": "/art/baby/week-33-tan.44b7778252.webp",
+          "deep": "/art/baby/week-33-deep.541f0e7352.webp"
+        },
+        "thumb": "/art/thumb/baby-33.cdd6cef3ab.webp"
+      }
     },
     "34": {
       "framing": "far",
-      "fruit": "/art/fruit/week-34.1a8c104966.png",
-      "thumb": "/art/thumb/week-34.9a651b4567.png"
+      "fruit": "/art/fruit/week-34.2d90ee773e.webp",
+      "thumb": "/art/thumb/week-34.6b7ff09aec.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-34-light.4c0c8f5ca8.webp",
+          "medium": "/art/baby/week-34-medium.30f3977226.webp",
+          "tan": "/art/baby/week-34-tan.db14b8b817.webp",
+          "deep": "/art/baby/week-34-deep.e00187889d.webp"
+        },
+        "thumb": "/art/thumb/baby-34.569c1da60d.webp"
+      }
     },
     "35": {
       "framing": "farthest",
-      "fruit": "/art/fruit/week-35.87ea8ced78.png",
-      "thumb": "/art/thumb/week-35.4ab551f38c.png"
+      "fruit": "/art/fruit/week-35.2f37277920.webp",
+      "thumb": "/art/thumb/week-35.f6cd802f72.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-35-light.0a4767a9e2.webp",
+          "medium": "/art/baby/week-35-medium.d12f7ca712.webp",
+          "tan": "/art/baby/week-35-tan.aa18d27d39.webp",
+          "deep": "/art/baby/week-35-deep.556ecc024e.webp"
+        },
+        "thumb": "/art/thumb/baby-35.5a6c9fef8d.webp"
+      }
     },
     "36": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-36.a0cbdad595.png",
-      "thumb": "/art/thumb/week-36.9631ab9964.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-36.4b42212d5f.webp",
+      "thumb": "/art/thumb/week-36.ae625552b4.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-36-light.284f4edf63.webp",
+          "medium": "/art/baby/week-36-medium.33d79e6d5b.webp",
+          "tan": "/art/baby/week-36-tan.3e01812c4c.webp",
+          "deep": "/art/baby/week-36-deep.23e503addf.webp"
+        },
+        "thumb": "/art/thumb/baby-36.b25f74bc9b.webp"
+      }
     },
     "37": {
       "framing": "far",
-      "fruit": "/art/fruit/week-37.eeccf048cf.png",
-      "thumb": "/art/thumb/week-37.0eb4ad2daf.png"
+      "fruit": "/art/fruit/week-37.1cd58f7aa1.webp",
+      "thumb": "/art/thumb/week-37.acf082fc9b.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-37-light.f82333812a.webp",
+          "medium": "/art/baby/week-37-medium.38d1f8b8cd.webp",
+          "tan": "/art/baby/week-37-tan.58e2ee450e.webp",
+          "deep": "/art/baby/week-37-deep.3ae31a2b98.webp"
+        },
+        "thumb": "/art/thumb/baby-37.d106f594d5.webp"
+      }
     },
     "38": {
       "framing": "far",
-      "fruit": "/art/fruit/week-38.e286939e6e.png",
-      "thumb": "/art/thumb/week-38.3c8c048411.png"
+      "fruit": "/art/fruit/week-38.e7bde04e57.webp",
+      "thumb": "/art/thumb/week-38.a60bc08be5.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-38-light.d825b6296c.webp",
+          "medium": "/art/baby/week-38-medium.66c562d85c.webp",
+          "tan": "/art/baby/week-38-tan.bff26555f9.webp",
+          "deep": "/art/baby/week-38-deep.56743864d2.webp"
+        },
+        "thumb": "/art/thumb/baby-38.c3a226e997.webp"
+      }
     },
     "39": {
       "framing": "far",
-      "fruit": "/art/fruit/week-39.b8b62d3dde.png",
-      "thumb": "/art/thumb/week-39.c0b2fd52e8.png"
+      "fruit": "/art/fruit/week-39.b25eb57d01.webp",
+      "thumb": "/art/thumb/week-39.86b6cad7d0.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-39-light.6ca2bc0933.webp",
+          "medium": "/art/baby/week-39-medium.8d76bcd448.webp",
+          "tan": "/art/baby/week-39-tan.7fd1169e63.webp",
+          "deep": "/art/baby/week-39-deep.9baafd1711.webp"
+        },
+        "thumb": "/art/thumb/baby-39.31ba98fd67.webp"
+      }
     },
     "40": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-40.e12f30e23c.png",
-      "thumb": "/art/thumb/week-40.37a00cb3e1.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-40.b85b91a70c.webp",
+      "thumb": "/art/thumb/week-40.b1f1c6ae70.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-40-light.a2ee76ce56.webp",
+          "medium": "/art/baby/week-40-medium.8e7f9c04ae.webp",
+          "tan": "/art/baby/week-40-tan.676735ce95.webp",
+          "deep": "/art/baby/week-40-deep.ba3fdce5f7.webp"
+        },
+        "thumb": "/art/thumb/baby-40.bb4f6911ba.webp"
+      }
     },
     "41": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-41.b442b36316.png",
-      "thumb": "/art/thumb/week-41.f82cf70ccc.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-41.b85b91a70c.webp",
+      "thumb": "/art/thumb/week-41.b1f1c6ae70.webp",
+      "baby": {
+        "framing": "arm",
+        "art": {
+          "light": "/art/baby/week-41-light.2aac004f28.webp",
+          "medium": "/art/baby/week-41-medium.a5eb04f79d.webp",
+          "tan": "/art/baby/week-41-tan.471f7e2554.webp",
+          "deep": "/art/baby/week-41-deep.919af856af.webp"
+        },
+        "thumb": "/art/thumb/baby-41.feb25dfd6a.webp"
+      }
     },
     "42": {
-      "framing": "near",
-      "fruit": "/art/fruit/week-42.aa63ea793a.png",
-      "thumb": "/art/thumb/week-42.10ce6e575f.png"
+      "framing": "far",
+      "fruit": "/art/fruit/week-42.b85b91a70c.webp",
+      "thumb": "/art/thumb/week-42.b1f1c6ae70.webp",
+      "baby": {
+        "framing": "farthest",
+        "art": {
+          "light": "/art/baby/week-42-light.35b06d7568.webp",
+          "medium": "/art/baby/week-42-medium.7f0a317e9b.webp",
+          "tan": "/art/baby/week-42-tan.1180ee19e9.webp",
+          "deep": "/art/baby/week-42-deep.d1805e4c03.webp"
+        },
+        "thumb": "/art/thumb/baby-42.14b61a37ce.webp"
+      }
     }
   }
 }

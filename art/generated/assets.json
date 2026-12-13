@@ -1,0 +1,1916 @@
+{
+ "note": "Made by art/grok/prepare.py from Grok Build pictures; see art/grok/README.md.",
+ "hand": {
+  "tones": {
+   "light": "hand/light.webp",
+   "medium": "hand/medium.webp",
+   "tan": "hand/tan.webp",
+   "deep": "hand/deep.webp"
+  },
+  "size": [
+   1136,
+   318
+  ],
+  "pxPerMm": 3.1547,
+  "rest": [
+   930,
+   92
+  ],
+  "wrist": 558,
+  "tip": 1129,
+  "top": 1,
+  "bottom": 203,
+  "upper": [
+   [
+    0,
+    306
+   ],
+   [
+    6,
+    264
+   ],
+   [
+    12,
+    221
+   ],
+   [
+    18,
+    178
+   ],
+   [
+    24,
+    136
+   ],
+   [
+    30,
+    93
+   ],
+   [
+    36,
+    73
+   ],
+   [
+    42,
+    73
+   ],
+   [
+    48,
+    73
+   ],
+   [
+    54,
+    72
+   ],
+   [
+    60,
+    72
+   ],
+   [
+    66,
+    72
+   ],
+   [
+    72,
+    72
+   ],
+   [
+    78,
+    72
+   ],
+   [
+    84,
+    72
+   ],
+   [
+    90,
+    71
+   ],
+   [
+    96,
+    71
+   ],
+   [
+    102,
+    71
+   ],
+   [
+    108,
+    70
+   ],
+   [
+    114,
+    71
+   ],
+   [
+    120,
+    71
+   ],
+   [
+    126,
+    70
+   ],
+   [
+    132,
+    70
+   ],
+   [
+    138,
+    70
+   ],
+   [
+    144,
+    69
+   ],
+   [
+    150,
+    70
+   ],
+   [
+    156,
+    69
+   ],
+   [
+    162,
+    69
+   ],
+   [
+    168,
+    69
+   ],
+   [
+    174,
+    68
+   ],
+   [
+    180,
+    68
+   ],
+   [
+    186,
+    68
+   ],
+   [
+    192,
+    68
+   ],
+   [
+    198,
+    67
+   ],
+   [
+    204,
+    67
+   ],
+   [
+    210,
+    67
+   ],
+   [
+    216,
+    67
+   ],
+   [
+    222,
+    67
+   ],
+   [
+    228,
+    67
+   ],
+   [
+    234,
+    66
+   ],
+   [
+    240,
+    65
+   ],
+   [
+    246,
+    65
+   ],
+   [
+    252,
+    65
+   ],
+   [
+    258,
+    65
+   ],
+   [
+    264,
+    64
+   ],
+   [
+    270,
+    64
+   ],
+   [
+    276,
+    63
+   ],
+   [
+    282,
+    63
+   ],
+   [
+    288,
+    62
+   ],
+   [
+    294,
+    62
+   ],
+   [
+    300,
+    62
+   ],
+   [
+    306,
+    61
+   ],
+   [
+    312,
+    60
+   ],
+   [
+    318,
+    60
+   ],
+   [
+    324,
+    60
+   ],
+   [
+    330,
+    59
+   ],
+   [
+    336,
+    59
+   ],
+   [
+    342,
+    58
+   ],
+   [
+    348,
+    57
+   ],
+   [
+    354,
+    56
+   ],
+   [
+    360,
+    56
+   ],
+   [
+    366,
+    56
+   ],
+   [
+    372,
+    55
+   ],
+   [
+    378,
+    54
+   ],
+   [
+    384,
+    53
+   ],
+   [
+    390,
+    53
+   ],
+   [
+    396,
+    52
+   ],
+   [
+    402,
+    51
+   ],
+   [
+    408,
+    51
+   ],
+   [
+    414,
+    50
+   ],
+   [
+    420,
+    49
+   ],
+   [
+    426,
+    48
+   ],
+   [
+    432,
+    47
+   ],
+   [
+    438,
+    46
+   ],
+   [
+    444,
+    45
+   ],
+   [
+    450,
+    45
+   ],
+   [
+    456,
+    43
+   ],
+   [
+    462,
+    43
+   ],
+   [
+    468,
+    42
+   ],
+   [
+    474,
+    41
+   ],
+   [
+    480,
+    40
+   ],
+   [
+    486,
+    39
+   ],
+   [
+    492,
+    38
+   ],
+   [
+    498,
+    37
+   ],
+   [
+    504,
+    36
+   ],
+   [
+    510,
+    35
+   ],
+   [
+    516,
+    34
+   ],
+   [
+    522,
+    33
+   ],
+   [
+    528,
+    32
+   ],
+   [
+    534,
+    31
+   ],
+   [
+    540,
+    30
+   ],
+   [
+    546,
+    28
+   ],
+   [
+    552,
+    26
+   ],
+   [
+    558,
+    26
+   ],
+   [
+    564,
+    24
+   ],
+   [
+    570,
+    23
+   ],
+   [
+    576,
+    22
+   ],
+   [
+    582,
+    20
+   ],
+   [
+    588,
+    19
+   ],
+   [
+    594,
+    17
+   ],
+   [
+    600,
+    16
+   ],
+   [
+    606,
+    14
+   ],
+   [
+    612,
+    12
+   ],
+   [
+    618,
+    10
+   ],
+   [
+    624,
+    8
+   ],
+   [
+    630,
+    6
+   ],
+   [
+    636,
+    4
+   ],
+   [
+    642,
+    3
+   ],
+   [
+    648,
+    2
+   ],
+   [
+    654,
+    1
+   ],
+   [
+    660,
+    1
+   ],
+   [
+    666,
+    1
+   ],
+   [
+    672,
+    2
+   ],
+   [
+    678,
+    2
+   ],
+   [
+    684,
+    2
+   ],
+   [
+    690,
+    4
+   ],
+   [
+    696,
+    5
+   ],
+   [
+    702,
+    6
+   ],
+   [
+    708,
+    8
+   ],
+   [
+    714,
+    10
+   ],
+   [
+    720,
+    12
+   ],
+   [
+    726,
+    13
+   ],
+   [
+    732,
+    15
+   ],
+   [
+    738,
+    18
+   ],
+   [
+    744,
+    20
+   ],
+   [
+    750,
+    24
+   ],
+   [
+    756,
+    26
+   ],
+   [
+    762,
+    29
+   ],
+   [
+    768,
+    32
+   ],
+   [
+    774,
+    36
+   ],
+   [
+    780,
+    40
+   ],
+   [
+    786,
+    43
+   ],
+   [
+    792,
+    46
+   ],
+   [
+    798,
+    50
+   ],
+   [
+    804,
+    53
+   ],
+   [
+    810,
+    55
+   ],
+   [
+    816,
+    57
+   ],
+   [
+    822,
+    59
+   ],
+   [
+    828,
+    61
+   ],
+   [
+    834,
+    63
+   ],
+   [
+    840,
+    65
+   ],
+   [
+    846,
+    66
+   ],
+   [
+    852,
+    66
+   ],
+   [
+    858,
+    67
+   ],
+   [
+    864,
+    68
+   ],
+   [
+    870,
+    69
+   ],
+   [
+    876,
+    70
+   ],
+   [
+    882,
+    72
+   ],
+   [
+    888,
+    73
+   ],
+   [
+    894,
+    74
+   ],
+   [
+    900,
+    76
+   ],
+   [
+    906,
+    79
+   ],
+   [
+    912,
+    82
+   ],
+   [
+    918,
+    84
+   ],
+   [
+    924,
+    88
+   ],
+   [
+    930,
+    92
+   ],
+   [
+    936,
+    92
+   ],
+   [
+    942,
+    91
+   ],
+   [
+    948,
+    90
+   ],
+   [
+    954,
+    88
+   ],
+   [
+    960,
+    87
+   ],
+   [
+    966,
+    87
+   ],
+   [
+    972,
+    84
+   ],
+   [
+    978,
+    82
+   ],
+   [
+    984,
+    78
+   ],
+   [
+    990,
+    75
+   ],
+   [
+    996,
+    73
+   ],
+   [
+    1002,
+    71
+   ],
+   [
+    1008,
+    70
+   ],
+   [
+    1014,
+    69
+   ],
+   [
+    1020,
+    69
+   ],
+   [
+    1026,
+    71
+   ],
+   [
+    1032,
+    74
+   ],
+   [
+    1038,
+    72
+   ],
+   [
+    1044,
+    69
+   ],
+   [
+    1050,
+    65
+   ],
+   [
+    1056,
+    64
+   ],
+   [
+    1062,
+    63
+   ],
+   [
+    1068,
+    62
+   ],
+   [
+    1074,
+    62
+   ],
+   [
+    1080,
+    65
+   ],
+   [
+    1086,
+    68
+   ],
+   [
+    1092,
+    67
+   ],
+   [
+    1098,
+    67
+   ],
+   [
+    1104,
+    67
+   ],
+   [
+    1110,
+    68
+   ],
+   [
+    1116,
+    71
+   ],
+   [
+    1122,
+    77
+   ],
+   [
+    1128,
+    85
+   ]
+  ]
+ },
+ "fruit": {
+  "hibiscus pollen grain": {
+   "file": "fruit/hibiscus-pollen-grain.webp",
+   "pose": "tiny",
+   "size": [
+    854,
+    844
+   ],
+   "pxPerMm": 5520.0,
+   "anchor": [
+    427,
+    830
+   ],
+   "color": "#DAA61A",
+   "lengthCheck": 1.0
+  },
+  "poppy seed": {
+   "file": "fruit/poppy-seed.webp",
+   "pose": "tiny",
+   "size": [
+    644,
+    485
+   ],
+   "pxPerMm": 618.0,
+   "anchor": [
+    293,
+    471
+   ],
+   "color": "#6B727B",
+   "lengthCheck": 1.0
+  },
+  "sesame seed": {
+   "file": "fruit/sesame-seed.webp",
+   "pose": "tiny",
+   "size": [
+    624,
+    633
+   ],
+   "pxPerMm": 216.7857,
+   "anchor": [
+    305,
+    619
+   ],
+   "color": "#ECDEC3",
+   "lengthCheck": 1.0
+  },
+  "papaya seed": {
+   "file": "fruit/papaya-seed.webp",
+   "pose": "tiny",
+   "size": [
+    628,
+    654
+   ],
+   "pxPerMm": 114.1818,
+   "anchor": [
+    326,
+    640
+   ],
+   "color": "#968B76",
+   "lengthCheck": 1.0
+  },
+  "coffee cherry": {
+   "file": "fruit/coffee-cherry.webp",
+   "pose": "upright",
+   "size": [
+    452,
+    705
+   ],
+   "pxPerMm": 32.7692,
+   "anchor": [
+    226,
+    691
+   ],
+   "color": "#C03037",
+   "lengthCheck": 1.38
+  },
+  "acerola cherry": {
+   "file": "fruit/acerola-cherry.webp",
+   "pose": "upright",
+   "size": [
+    640,
+    596
+   ],
+   "pxPerMm": 30.7,
+   "anchor": [
+    319,
+    582
+   ],
+   "color": "#D12725",
+   "lengthCheck": 0.84
+  },
+  "calamansi": {
+   "file": "fruit/calamansi.webp",
+   "pose": "upright",
+   "size": [
+    600,
+    654
+   ],
+   "pxPerMm": 21.2593,
+   "anchor": [
+    299,
+    640
+   ],
+   "color": "#969422",
+   "lengthCheck": 1.02
+  },
+  "lychee": {
+   "file": "fruit/lychee.webp",
+   "pose": "upright",
+   "size": [
+    590,
+    719
+   ],
+   "pxPerMm": 18.7,
+   "anchor": [
+    294,
+    705
+   ],
+   "color": "#D3433F",
+   "lengthCheck": 1.12
+  },
+  "rambutan": {
+   "file": "fruit/rambutan.webp",
+   "pose": "upright",
+   "size": [
+    668,
+    749
+   ],
+   "pxPerMm": 16.8947,
+   "anchor": [
+    331,
+    735
+   ],
+   "color": "#B33730",
+   "lengthCheck": 0.95
+  },
+  "passion fruit": {
+   "file": "fruit/passion-fruit.webp",
+   "pose": "upright",
+   "size": [
+    475,
+    685
+   ],
+   "pxPerMm": 8.98,
+   "anchor": [
+    237,
+    671
+   ],
+   "color": "#6E4A70",
+   "lengthCheck": 1.33
+  },
+  "mangosteen": {
+   "file": "fruit/mangosteen.webp",
+   "pose": "upright",
+   "size": [
+    522,
+    629
+   ],
+   "pxPerMm": 7.6308,
+   "anchor": [
+    260,
+    615
+   ],
+   "color": "#65494D",
+   "lengthCheck": 1.21
+  },
+  "guava": {
+   "file": "fruit/guava.webp",
+   "pose": "upright",
+   "size": [
+    540,
+    815
+   ],
+   "pxPerMm": 7.9077,
+   "anchor": [
+    268,
+    801
+   ],
+   "color": "#E4C574",
+   "lengthCheck": 1.33
+  },
+  "starfruit": {
+   "file": "fruit/starfruit.webp",
+   "pose": "lying",
+   "size": [
+    838,
+    562
+   ],
+   "pxPerMm": 7.6,
+   "anchor": [
+    428,
+    546
+   ],
+   "color": "#E1BB39",
+   "lengthCheck": 1.01
+  },
+  "dragon fruit": {
+   "file": "fruit/dragon-fruit.webp",
+   "pose": "lying",
+   "size": [
+    853,
+    573
+   ],
+   "pxPerMm": 6.2588,
+   "anchor": [
+    458,
+    557
+   ],
+   "color": "#D05D70",
+   "lengthCheck": 1.14
+  },
+  "avocado": {
+   "file": "fruit/avocado.webp",
+   "pose": "lying",
+   "size": [
+    803,
+    521
+   ],
+   "pxPerMm": 5.9036,
+   "anchor": [
+    439,
+    505
+   ],
+   "color": "#79A32D",
+   "lengthCheck": 1.09
+  },
+  "cherimoya": {
+   "file": "fruit/cherimoya.webp",
+   "pose": "upright",
+   "size": [
+    631,
+    762
+   ],
+   "pxPerMm": 6.04,
+   "anchor": [
+    315,
+    748
+   ],
+   "color": "#A3A757",
+   "lengthCheck": 0.94
+  },
+  "mango": {
+   "file": "fruit/mango.webp",
+   "pose": "lying",
+   "size": [
+    751,
+    566
+   ],
+   "pxPerMm": 5.36,
+   "anchor": [
+    396,
+    550
+   ],
+   "color": "#E97A2D",
+   "lengthCheck": 1.0
+  },
+  "pomegranate": {
+   "file": "fruit/pomegranate.webp",
+   "pose": "wide",
+   "size": [
+    628,
+    685
+   ],
+   "pxPerMm": 6.7955,
+   "anchor": [
+    313,
+    669
+   ],
+   "color": "#B9322E",
+   "lengthCheck": 1.0
+  },
+  "cacao pod": {
+   "file": "fruit/cacao-pod.webp",
+   "pose": "lying",
+   "size": [
+    811,
+    431
+   ],
+   "pxPerMm": 4.6941,
+   "anchor": [
+    415,
+    414
+   ],
+   "color": "#D4631F",
+   "lengthCheck": 0.97
+  },
+  "papaya": {
+   "file": "fruit/papaya.webp",
+   "pose": "lying",
+   "size": [
+    865,
+    612
+   ],
+   "pxPerMm": 6.7674,
+   "anchor": [
+    470,
+    596
+   ],
+   "color": "#E99F1B",
+   "lengthCheck": 0.88
+  },
+  "atemoya": {
+   "file": "fruit/atemoya.webp",
+   "pose": "upright",
+   "size": [
+    633,
+    734
+   ],
+   "pxPerMm": 6.06,
+   "anchor": [
+    319,
+    720
+   ],
+   "color": "#A8AE8A",
+   "lengthCheck": 1.11
+  },
+  "mamey sapote": {
+   "file": "fruit/mamey-sapote.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    534
+   ],
+   "pxPerMm": 5.3263,
+   "anchor": [
+    483,
+    520
+   ],
+   "color": "#87472B",
+   "lengthCheck": 1.17
+  },
+  "breadfruit": {
+   "file": "fruit/breadfruit.webp",
+   "pose": "upright",
+   "size": [
+    546,
+    803
+   ],
+   "pxPerMm": 4.7273,
+   "anchor": [
+    271,
+    789
+   ],
+   "color": "#737D2F",
+   "lengthCheck": 1.17
+  },
+  "soursop": {
+   "file": "fruit/soursop.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    588
+   ],
+   "pxPerMm": 5.3333,
+   "anchor": [
+    467,
+    573
+   ],
+   "color": "#556636",
+   "lengthCheck": 0.96
+  },
+  "marang": {
+   "file": "fruit/marang.webp",
+   "pose": "upright",
+   "size": [
+    555,
+    725
+   ],
+   "pxPerMm": 4.0462,
+   "anchor": [
+    276,
+    711
+   ],
+   "color": "#959937",
+   "lengthCheck": 1.08
+  },
+  "pomelo": {
+   "file": "fruit/pomelo.webp",
+   "pose": "upright",
+   "size": [
+    663,
+    854
+   ],
+   "pxPerMm": 4.55,
+   "anchor": [
+    329,
+    840
+   ],
+   "color": "#B3BB46",
+   "lengthCheck": 1.21
+  },
+  "cantaloupe": {
+   "file": "fruit/cantaloupe.webp",
+   "pose": "upright",
+   "size": [
+    690,
+    731
+   ],
+   "pxPerMm": 4.7429,
+   "anchor": [
+    344,
+    717
+   ],
+   "color": "#BAAC74",
+   "lengthCheck": 1.02
+  },
+  "giant granadilla": {
+   "file": "fruit/giant-granadilla.webp",
+   "pose": "lying",
+   "size": [
+    839,
+    470
+   ],
+   "pxPerMm": 3.52,
+   "anchor": [
+    443,
+    454
+   ],
+   "color": "#D0B175",
+   "lengthCheck": 1.09
+  },
+  "green coconut": {
+   "file": "fruit/green-coconut.webp",
+   "pose": "upright",
+   "size": [
+    519,
+    806
+   ],
+   "pxPerMm": 2.9,
+   "anchor": [
+    257,
+    792
+   ],
+   "color": "#87AF41",
+   "lengthCheck": 1.34
+  },
+  "cempedak": {
+   "file": "fruit/cempedak.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    334
+   ],
+   "pxPerMm": 2.44,
+   "anchor": [
+    472,
+    319
+   ],
+   "color": "#BE801B",
+   "lengthCheck": 1.32
+  },
+  "Maradol papaya": {
+   "file": "fruit/maradol-papaya.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    524
+   ],
+   "pxPerMm": 3.5143,
+   "anchor": [
+    474,
+    507
+   ],
+   "color": "#CD9E1D",
+   "lengthCheck": 0.82
+  },
+  "winter melon": {
+   "file": "fruit/winter-melon.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    458
+   ],
+   "pxPerMm": 2.8533,
+   "anchor": [
+    500,
+    443
+   ],
+   "color": "#657561",
+   "lengthCheck": 1.22
+  },
+  "pineapple": {
+   "file": "fruit/pineapple.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    407
+   ],
+   "pxPerMm": 2.6222,
+   "anchor": [
+    498,
+    392
+   ],
+   "color": "#AA8940",
+   "lengthCheck": 1.66
+  },
+  "honeydew melon": {
+   "file": "fruit/honeydew-melon.webp",
+   "pose": "upright",
+   "size": [
+    578,
+    714
+   ],
+   "pxPerMm": 3.0667,
+   "anchor": [
+    288,
+    700
+   ],
+   "color": "#D5D5A3",
+   "lengthCheck": 1.18
+  },
+  "sugar pumpkin": {
+   "file": "fruit/sugar-pumpkin.webp",
+   "pose": "wide",
+   "size": [
+    720,
+    671
+   ],
+   "pxPerMm": 3.3659,
+   "anchor": [
+    357,
+    655
+   ],
+   "color": "#D97319",
+   "lengthCheck": 1.0
+  },
+  "small jackfruit": {
+   "file": "fruit/small-jackfruit.webp",
+   "pose": "lying",
+   "size": [
+    757,
+    521
+   ],
+   "pxPerMm": 2.5684,
+   "anchor": [
+    403,
+    505
+   ],
+   "color": "#B19924",
+   "lengthCheck": 1.18
+  },
+  "durian": {
+   "file": "fruit/durian.webp",
+   "pose": "lying",
+   "size": [
+    900,
+    536
+   ],
+   "pxPerMm": 2.6579,
+   "anchor": [
+    445,
+    522
+   ],
+   "color": "#847235",
+   "lengthCheck": 1.26
+  },
+  "Sugar Baby watermelon": {
+   "file": "fruit/sugar-baby-watermelon.webp",
+   "pose": "upright",
+   "size": [
+    730,
+    845
+   ],
+   "pxPerMm": 3.6667,
+   "anchor": [
+    364,
+    831
+   ],
+   "color": "#2C3328",
+   "lengthCheck": 1.16
+  }
+ },
+ "baby": {
+  "3": {
+   "file": "baby/week-3.webp",
+   "size": [
+    569,
+    571
+   ],
+   "pxPerMm": 3238.0154,
+   "anchor": [
+    284,
+    558
+   ],
+   "color": "#EFDAD2",
+   "heightCheck": 1.11
+  },
+  "4": {
+   "file": "baby/week-4.webp",
+   "size": [
+    554,
+    864
+   ],
+   "pxPerMm": 1726.7933,
+   "anchor": [
+    277,
+    851
+   ],
+   "color": "#EECDB8",
+   "heightCheck": 1.63
+  },
+  "5": {
+   "file": "baby/week-5.webp",
+   "size": [
+    879,
+    872
+   ],
+   "pxPerMm": 427.2964,
+   "anchor": [
+    439,
+    859
+   ],
+   "color": "#F5CBBB",
+   "heightCheck": 1.0
+  },
+  "6": {
+   "file": "baby/week-6.webp",
+   "size": [
+    1000,
+    759
+   ],
+   "pxPerMm": 204.1114,
+   "anchor": [
+    507,
+    757
+   ],
+   "color": "#F2C1B5",
+   "heightCheck": 1.05
+  },
+  "7": {
+   "file": "baby/week-7.webp",
+   "size": [
+    950,
+    780
+   ],
+   "pxPerMm": 96.8537,
+   "anchor": [
+    475,
+    766
+   ],
+   "color": "#F6CAC0",
+   "heightCheck": 1.0
+  },
+  "8": {
+   "file": "baby/week-8.webp",
+   "size": [
+    939,
+    779
+   ],
+   "pxPerMm": 57.2571,
+   "anchor": [
+    469,
+    765
+   ],
+   "color": "#E7A99B",
+   "heightCheck": 1.02
+  },
+  "9": {
+   "file": "baby/week-9.webp",
+   "size": [
+    1000,
+    633
+   ],
+   "pxPerMm": 41.3698,
+   "anchor": [
+    500,
+    619
+   ],
+   "color": "#E8B09E",
+   "heightCheck": 0.95
+  },
+  "10": {
+   "file": "baby/week-10.webp",
+   "size": [
+    1000,
+    639
+   ],
+   "pxPerMm": 30.0007,
+   "anchor": [
+    500,
+    625
+   ],
+   "color": "#F0BCAA",
+   "heightCheck": 0.95
+  },
+  "11": {
+   "file": "baby/week-11.webp",
+   "size": [
+    1000,
+    475
+   ],
+   "pxPerMm": 22.0995,
+   "anchor": [
+    500,
+    461
+   ],
+   "color": "#F4D1CA",
+   "heightCheck": 1.0
+  },
+  "12": {
+   "file": "baby/week-12.webp",
+   "size": [
+    1000,
+    461
+   ],
+   "pxPerMm": 17.3639,
+   "anchor": [
+    500,
+    447
+   ],
+   "color": "#EEC7BD",
+   "heightCheck": 1.01
+  },
+  "13": {
+   "file": "baby/week-13.webp",
+   "size": [
+    1000,
+    455
+   ],
+   "pxPerMm": 13.8749,
+   "anchor": [
+    500,
+    441
+   ],
+   "color": "#E4BBAD",
+   "heightCheck": 1.03
+  },
+  "14": {
+   "file": "baby/week-14.webp",
+   "size": [
+    1000,
+    438
+   ],
+   "pxPerMm": 11.1637,
+   "anchor": [
+    500,
+    424
+   ],
+   "color": "#E5BCAF",
+   "heightCheck": 1.0
+  },
+  "15": {
+   "file": "baby/week-15.webp",
+   "size": [
+    1000,
+    451
+   ],
+   "pxPerMm": 9.6162,
+   "anchor": [
+    500,
+    437
+   ],
+   "color": "#EDC7BC",
+   "heightCheck": 1.02
+  },
+  "16": {
+   "file": "baby/week-16.webp",
+   "size": [
+    1000,
+    440
+   ],
+   "pxPerMm": 8.3728,
+   "anchor": [
+    500,
+    426
+   ],
+   "color": "#E7BCAD",
+   "heightCheck": 1.0
+  },
+  "17": {
+   "file": "baby/week-17.webp",
+   "size": [
+    1000,
+    443
+   ],
+   "pxPerMm": 7.4711,
+   "anchor": [
+    500,
+    429
+   ],
+   "color": "#EAC0B3",
+   "heightCheck": 1.0
+  },
+  "18": {
+   "file": "baby/week-18.webp",
+   "size": [
+    1000,
+    452
+   ],
+   "pxPerMm": 6.8397,
+   "anchor": [
+    500,
+    438
+   ],
+   "color": "#E8BDAD",
+   "heightCheck": 1.01
+  },
+  "19": {
+   "file": "baby/week-19.webp",
+   "size": [
+    1000,
+    461
+   ],
+   "pxPerMm": 6.348,
+   "anchor": [
+    500,
+    447
+   ],
+   "color": "#EBBBA9",
+   "heightCheck": 1.02
+  },
+  "20": {
+   "file": "baby/week-20.webp",
+   "size": [
+    1000,
+    458
+   ],
+   "pxPerMm": 5.9291,
+   "anchor": [
+    500,
+    444
+   ],
+   "color": "#E6BBAB",
+   "heightCheck": 1.01
+  },
+  "21": {
+   "file": "baby/week-21.webp",
+   "size": [
+    1000,
+    459
+   ],
+   "pxPerMm": 5.5565,
+   "anchor": [
+    500,
+    445
+   ],
+   "color": "#E4B6A3",
+   "heightCheck": 1.0
+  },
+  "22": {
+   "file": "baby/week-22.webp",
+   "size": [
+    1000,
+    474
+   ],
+   "pxPerMm": 5.2217,
+   "anchor": [
+    500,
+    460
+   ],
+   "color": "#DCA592",
+   "heightCheck": 1.02
+  },
+  "23": {
+   "file": "baby/week-23.webp",
+   "size": [
+    1000,
+    468
+   ],
+   "pxPerMm": 4.9251,
+   "anchor": [
+    500,
+    454
+   ],
+   "color": "#DC9A8A",
+   "heightCheck": 1.0
+  },
+  "24": {
+   "file": "baby/week-24.webp",
+   "size": [
+    1000,
+    477
+   ],
+   "pxPerMm": 4.6749,
+   "anchor": [
+    500,
+    463
+   ],
+   "color": "#D39F92",
+   "heightCheck": 1.02
+  },
+  "25": {
+   "file": "baby/week-25.webp",
+   "size": [
+    1000,
+    474
+   ],
+   "pxPerMm": 4.4552,
+   "anchor": [
+    500,
+    460
+   ],
+   "color": "#D2A090",
+   "heightCheck": 1.0
+  },
+  "26": {
+   "file": "baby/week-26.webp",
+   "size": [
+    1000,
+    486
+   ],
+   "pxPerMm": 4.2598,
+   "anchor": [
+    500,
+    472
+   ],
+   "color": "#E6B6A0",
+   "heightCheck": 1.02
+  },
+  "27": {
+   "file": "baby/week-27.webp",
+   "size": [
+    1000,
+    480
+   ],
+   "pxPerMm": 4.0856,
+   "anchor": [
+    500,
+    466
+   ],
+   "color": "#D6A291",
+   "heightCheck": 1.0
+  },
+  "28": {
+   "file": "baby/week-28.webp",
+   "size": [
+    1000,
+    493
+   ],
+   "pxPerMm": 3.9322,
+   "anchor": [
+    500,
+    479
+   ],
+   "color": "#E2B49E",
+   "heightCheck": 1.02
+  },
+  "29": {
+   "file": "baby/week-29.webp",
+   "size": [
+    1000,
+    486
+   ],
+   "pxPerMm": 3.79,
+   "anchor": [
+    499,
+    472
+   ],
+   "color": "#DEAB93",
+   "heightCheck": 1.0
+  },
+  "30": {
+   "file": "baby/week-30.webp",
+   "size": [
+    1000,
+    486
+   ],
+   "pxPerMm": 3.6613,
+   "anchor": [
+    499,
+    472
+   ],
+   "color": "#E5B59F",
+   "heightCheck": 1.0
+  },
+  "31": {
+   "file": "baby/week-31.webp",
+   "size": [
+    1000,
+    505
+   ],
+   "pxPerMm": 3.5503,
+   "anchor": [
+    500,
+    490
+   ],
+   "color": "#DCAB94",
+   "heightCheck": 1.03
+  },
+  "32": {
+   "file": "baby/week-32.webp",
+   "size": [
+    1000,
+    500
+   ],
+   "pxPerMm": 3.4441,
+   "anchor": [
+    500,
+    486
+   ],
+   "color": "#E2B49E",
+   "heightCheck": 1.02
+  },
+  "33": {
+   "file": "baby/week-33.webp",
+   "size": [
+    1000,
+    529
+   ],
+   "pxPerMm": 3.3307,
+   "anchor": [
+    500,
+    514
+   ],
+   "color": "#E4B5A0",
+   "heightCheck": 1.08
+  },
+  "34": {
+   "file": "baby/week-34.webp",
+   "size": [
+    1000,
+    497
+   ],
+   "pxPerMm": 3.2375,
+   "anchor": [
+    500,
+    483
+   ],
+   "color": "#E2B19B",
+   "heightCheck": 1.01
+  },
+  "35": {
+   "file": "baby/week-35.webp",
+   "size": [
+    1000,
+    515
+   ],
+   "pxPerMm": 3.1469,
+   "anchor": [
+    500,
+    500
+   ],
+   "color": "#DBAA93",
+   "heightCheck": 1.04
+  },
+  "36": {
+   "file": "baby/week-36.webp",
+   "size": [
+    1000,
+    497
+   ],
+   "pxPerMm": 3.0639,
+   "anchor": [
+    500,
+    483
+   ],
+   "color": "#E4B6A0",
+   "heightCheck": 1.0
+  },
+  "37": {
+   "file": "baby/week-37.webp",
+   "size": [
+    1000,
+    502
+   ],
+   "pxPerMm": 2.9793,
+   "anchor": [
+    500,
+    488
+   ],
+   "color": "#E0B29C",
+   "heightCheck": 1.01
+  },
+  "38": {
+   "file": "baby/week-38.webp",
+   "size": [
+    1000,
+    512
+   ],
+   "pxPerMm": 2.8933,
+   "anchor": [
+    500,
+    497
+   ],
+   "color": "#D7A892",
+   "heightCheck": 1.04
+  },
+  "39": {
+   "file": "baby/week-39.webp",
+   "size": [
+    1000,
+    509
+   ],
+   "pxPerMm": 2.8424,
+   "anchor": [
+    500,
+    494
+   ],
+   "color": "#E0B19B",
+   "heightCheck": 1.02
+  },
+  "40": {
+   "file": "baby/week-40.webp",
+   "size": [
+    1000,
+    503
+   ],
+   "pxPerMm": 2.8094,
+   "anchor": [
+    500,
+    488
+   ],
+   "color": "#E3B49F",
+   "heightCheck": 1.0
+  },
+  "41": {
+   "file": "baby/week-41.webp",
+   "size": [
+    1000,
+    502
+   ],
+   "pxPerMm": 2.7884,
+   "anchor": [
+    500,
+    487
+   ],
+   "color": "#E1B39C",
+   "heightCheck": 1.0
+  },
+  "42": {
+   "file": "baby/week-42.webp",
+   "size": [
+    1000,
+    505
+   ],
+   "pxPerMm": 2.7614,
+   "anchor": [
+    500,
+    490
+   ],
+   "color": "#E8B9A3",
+   "heightCheck": 1.0
+  }
+ }
+}

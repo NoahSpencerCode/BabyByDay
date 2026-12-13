@@ -1,0 +1,417 @@
+{
+ "baby/3": {
+  "tool": "image_gen",
+  "prompt": "A single human blastocyst about five days after fertilization, shown greatly magnified: a hollow, slightly translucent ball whose thin wall is one layer of small flattened cells, with a clear fluid-filled cavity inside and a compact cluster of rounder cells, the inner cell mass, nestled against the inside of the wall on the right. Painted as a delicate, realistic storybook medical illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline, soft rosy and pearly colors and a calm, tender feel. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "baby/4": {
+  "tool": "image_gen",
+  "prompt": "A human embryo at four weeks of pregnancy, shown greatly magnified in a gentle cutaway side view: a flat oval disc of cells two layers thick, with a faint narrow groove, the primitive streak, beginning along it; above the disc a small dome-shaped fluid sac, the amniotic sac, and below it a larger round yolk sac, the three stacked together. Painted as a delicate, realistic storybook medical illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline, soft rosy and pearly colors and a calm, tender feel. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "baby/5": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 5 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. Draw a slipper-shaped embryo about 2 mm long (1.5–2.5 mm) lying on top of the round yolk sac, with the amnion arching over its back. Two raised neural folds run along the back with an open groove between them, widest at the head end; the first one to three pairs of somites (small blocks) sit beside the groove near the middle, and the primitive streak still marks the tail end. Under the head end, in front of the opening to the yolk sac, add a small heart bulge. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-5.png"
+ },
+ "baby/6": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 6 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a tightly curled, C-shaped embryo about 5 mm long (4–6 mm) that does not look like a baby yet: a rounded head end bent onto the chest, three arch ridges below it, a large heart bulge and a liver bulge inside the curve, about 30 somite blocks along the back, and a tapering tail. Add the upper limb buds as low ridges beside the heart and the lower limb buds as the faintest swellings near the tail; show the eye only as a pale bump. A short, thick stalk leaves the lower belly toward the yolk sac. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-6.png"
+ },
+ "baby/7": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 7 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a C-shaped embryo about 1 cm long whose head end is roughly two fifths of it, with a pale-ringed, lidless eye, a nasal dimple, big first and second arches under the head, and large heart and liver bulges. The arm is a small paddle with a round hand plate; the leg is a shorter, blunter bud; the tail is long, pointed and curled forward; somite blocks still mark the back. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-7.png"
+ },
+ "baby/8": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 8 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 16 mm embryo whose head and neck take up about as much of the side view as the rest of the body, with a dark, lidless eye, a forehead-to-nose notch and six tiny ear bumps low on the neck. The hand is a paddle with five finger rays; the foot is a plain rounded paddle; the trunk shows a heart bulge and a larger liver bulge, and the cord is thick at its base. The tail has shrunk to a short stub. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-8.png"
+ },
+ "baby/9": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 9 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 24 mm embryo that is starting to look human: a large rounded head that fills nearly half of the side view and is starting to lift off the chest, an open dark eye between short lid folds, a small nose tip, a small ear low by the jaw, and a straighter back. The arms bend a little at the elbow and end in stubby, still-webbed fingers held near the face; the legs are shorter, with paddle feet whose toes are only rays and shallow notches. Keep the cord thick with a bulge of gut at its base, and add a tiny tail stub. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-9.png"
+ },
+ "baby/10": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human embryo at 10 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a miniature but clearly human figure 33 mm long: a large round head that fills nearly half of the side view, a short neck, eyelids closing over the eyes, a small low ear, bent arms with separate fingers held near the face, and bent legs with separate toes. The cord is thick at its base because loops of gut still sit inside it, and there is no tail. This is the last day of the embryonic period. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, translucent rosy skin with a soft inner glow, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-10.png"
+ },
+ "baby/11": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 11 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a small fetus 44 mm from crown to rump whose head is a little over two fifths of that length, with eyes closed behind fused lids, ears low near the jaw, and thin arms and legs bent in front. The bulge of gut at the base of the cord is shrinking and may already be gone: show at most a slight thickening. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-11.png"
+ },
+ "baby/12": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 12 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Its face is clearly drawn in profile, with a small nose, lips and chin. Draw a slim fetus 56 mm long with a large round head, a high forehead, closed eyes, a small nose and chin, low-set ears and a short neck. The cord is a plain cord joining a closed belly, with no bulge at its base. Fingers and toes are fully formed and nails are only just beginning. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-12.png"
+ },
+ "baby/13": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 13 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 70 mm fetus with a small, finished-looking face (nose and lips formed), closed eyes set wide apart and ears still low on the head. The limbs are long and thin, and the hands can close into a fist. From about this week the sex can be told from the outside, so pose a thigh, an arm or the cord across the groin. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-13.png"
+ },
+ "baby/14": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 14 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw an 87 mm fetus whose head is now a little under two fifths of the crown–rump length, with a short neck and small chin, closed eyes and low ears. The arms have reached about their final proportion to the body; arms and legs are both thin, with no fat. Keep the groin covered by the pose. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-14.png"
+ },
+ "baby/15": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 15 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 10 cm fetus whose head is held more upright on a clear neck, with closed eyes on the front of the face but still wide apart. The ears are shifting from the upper neck onto the side of the head: place them a little below their final level. The skin is thin and almost transparent, so keep it smooth and pinkish, with no fat. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-15.png"
+ },
+ "baby/16": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 16 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw an 11.6 cm fetus with a slightly rounder face (the first small fat pads form in the cheeks about now), closed eyes, and ears nearly up on the side of the head. Fine down (lanugo) is starting on the head, and fingernails and toenails have begun. The limbs are still thin and the skin thin and translucent. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-16.png"
+ },
+ "baby/17": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 17 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 13 cm fetus with closed eyes and ears close to their final place on the side of the head. Fine lanugo is spreading from the head over the body, and the fetus now moves and stretches, so a limb can be shown partly extended. The skin is still thin and unwrinkled. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-17.png"
+ },
+ "baby/18": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 18 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 14 cm fetus with the ears now on the side of the head in about their final position, closed eyes, and a clear chin and neck. A thin covering of lanugo lies over the body. The first fat is forming in the limbs, but they still look thin. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-18.png"
+ },
+ "baby/19": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 19 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 15 cm fetus curled with knees up and hands near the face, with closed eyes and fine lanugo over the body. The creamy coating called vernix appears at about week 20, so the skin can still be drawn bare, thin and pink. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-19.png"
+ },
+ "baby/20": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 20 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a fetus 16 cm from crown to rump (about 26 cm from crown to heel if it were stretched out), curled with its limbs bent. A thin, pale, creamy film of vernix now starts to coat the skin, held in place by the lanugo; the skin under it is thin and pink-red. The eyes stay closed. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-20.png"
+ },
+ "baby/21": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 21 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 17.5 cm fetus with a head a little over a third of the crown–rump length, closed eyes, and ears in place. Vernix and lanugo cover the skin, and the limbs are in proportion but lean. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-21.png"
+ },
+ "baby/22": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 22 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw an 18.6 cm fetus now covered all over in fine lanugo, with faint eyebrows and eyelashes appearing for the first time. The eyes still look closed, although the lids are starting to separate under the surface. The body is lean, and the skin thin and reddish under the vernix. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-22.png"
+ },
+ "baby/23": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 23 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 19.7 cm fetus that looks lean and a little wrinkled: the skin is growing faster than the fat beneath it, so add a few soft creases on the limbs and at the joints. The skin is red-pink and translucent under vernix; eyebrows and eyelashes are present; the fingernails are visible but short. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-23.png"
+ },
+ "baby/24": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 24 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 20.8 cm fetus (about 30 cm from crown to heel), lean, with wrinkled red-pink skin under vernix and lanugo that is a little darker. The face is close to how it will look at birth, with eyebrows and eyelashes; the lids still look closed. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-24.png"
+ },
+ "baby/25": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 25 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 21.8 cm fetus, still slim, with wrinkled reddish skin, thicker vernix and darker lanugo. Eyebrows, eyelashes and short fingernails are present; the lids are closed or just beginning to part. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-25.png"
+ },
+ "baby/26": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 26 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 22.8 cm fetus with well-formed eyebrows and eyelashes. The eyelids are coming apart about now: draw them closed or as a fine parted line, not wide open. The body is still lean, and the skin wrinkled and reddish under vernix. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-26.png"
+ },
+ "baby/27": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 27 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Its skin is smooth and evenly rosy. Draw a 23.8 cm fetus (about 36 cm from crown to heel) whose eyelids can now part; the app's default is eyes closed, but a narrow open eye is accurate from here on. The skin is still red and wrinkled, with vernix and lanugo, and the limbs are thin. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-27.png"
+ },
+ "baby/28": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 28 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 24.7 cm fetus (about 38 cm from crown to heel) that is starting to fill out: fat is now being laid down under the skin, so soften the wrinkles a little, especially on the trunk. The eyelids open and close; eyebrows, eyelashes and some scalp hair are present. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-28.png"
+ },
+ "baby/29": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 29 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 25.6 cm fetus with a slightly rounder trunk and face and fewer wrinkles than last week. Lanugo and vernix still cover the skin, and the scalp hair is short. The limbs are bent and still slender. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-29.png"
+ },
+ "baby/30": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 30 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 26.5 cm fetus (about 40 cm from crown to heel) with skin that is smoother and less red as fat builds beneath it. The face is rounder, the eyes can be open or closed, and there is short hair on the head. The arms and legs are beginning to fill out but are not yet chubby. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-30.png"
+ },
+ "baby/31": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 31 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 27 cm fetus that is clearly filling out: rounder cheeks, fuller arms and thighs, and skin that is losing its wrinkles. Still show lanugo and vernix, and keep the body curled with the knees toward the chest. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-31.png"
+ },
+ "baby/32": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 32 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 28 cm fetus (about 42 cm from crown to heel) with pink, mostly smooth skin and rounded limbs. Head hair is visible, lanugo is still present, and the toenails are visible but short. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-32.png"
+ },
+ "baby/33": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 33 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 29 cm fetus with a plump trunk, rounded cheeks and fuller arms and legs, curled in the fetal position. The skin is pink and smooth, and lanugo is still present. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-33.png"
+ },
+ "baby/34": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 34 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 30 cm fetus (about 45 cm from crown to heel), plump and pink, with fingernails that now reach the fingertips. Head hair, eyebrows and eyelashes are clear, and lanugo is still present. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-34.png"
+ },
+ "baby/35": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 35 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 31 cm fetus with smooth skin and rounded arms, legs and cheeks: fat under the skin has removed most of the wrinkles. Keep it folded in the fetal position, with the chin toward the chest and the arms and legs drawn in. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-35.png"
+ },
+ "baby/36": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 36 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 32 cm fetus (about 47 cm from crown to heel) that looks like a small newborn: plump, pink and smooth-skinned, with head hair and nails at the fingertips. Lanugo and vernix are still present but need not dominate. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-36.png"
+ },
+ "baby/37": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 37 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 32.6 cm fetus with full cheeks and rounded limbs, curled in the fetal position. The head hair is thicker and the lanugo is disappearing. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-37.png"
+ },
+ "baby/38": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 38 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw a 33.5 cm fetus (about 50 cm from crown to heel), plump and smooth. Lanugo is gone except on the upper arms and shoulders, the head hair is coarser and thicker, the fingernails may pass the fingertips and the toenails reach the toe tips. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-38.png"
+ },
+ "baby/39": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 39 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 34 cm full-term baby: rounded cheeks and limbs, smooth skin, thicker head hair and nails at or past the fingertips, curled with arms and legs folded. Only traces of lanugo remain on the shoulders and upper arms. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-39.png"
+ },
+ "baby/40": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 40 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw a 34.5 cm baby (about 51 cm from crown to heel) ready for birth: plump and smooth-skinned, with a head about 35% of the crown–rump length, thick head hair, and nails that may extend past the fingertips. Keep the eyes closed by default and the body folded, chin to chest and knees up. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-40.png"
+ },
+ "baby/41": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 41 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original, including the pale, gently coiled umbilical cord that loops from the belly. It lies on its back, seen from the side, with its head on the right, and its eyes are peacefully closed. Draw the same full-term baby as in week 40, a few millimeters longer (about 34.8 cm from crown to rump and 51.7 cm from crown to heel). The nails can extend past the fingertips and lanugo is nearly gone. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with no shadow and nothing else in the picture.",
+  "image": "art/grok/refs/baby-41.png"
+ },
+ "baby/42": {
+  "tool": "image_edit",
+  "prompt": "Repaint this picture as a delicate, realistic storybook medical illustration of a human fetus at 42 weeks of pregnancy, keeping exactly the same pose, size, outline and body parts as the original. It lies on its back, seen from the side, with its head on the right. Draw the week-40 baby again, about 35 cm from crown to rump and 52 cm from crown to heel; the sizes for this week are extrapolated, not measured. The nails are long and lanugo is essentially gone. Give it soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color, soft rosy skin, and a calm, tender feel. Keep the flat pure white background with nothing else in the picture.",
+  "image": "art/grok/refs/baby-42.png"
+ },
+ "fruit/acerola-cherry": {
+  "tool": "image_gen",
+  "prompt": "A single acerola cherry: glossy bright-red cherry, slightly flattened and faintly three-lobed, with thin skin, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/atemoya": {
+  "tool": "image_gen",
+  "prompt": "A single atemoya: heart-shaped, pale blue-green, covered in rounded, fused bumps that turn yellowish at the seams when ripe, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/avocado": {
+  "tool": "image_gen",
+  "prompt": "A single Lula avocado: pear-shaped Florida avocado with a short neck and smooth, glossy green skin that stays green when ripe, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/breadfruit": {
+  "tool": "image_gen",
+  "prompt": "A single Ma'afala breadfruit: oval green fruit with a sandpapery skin of small, flat, many-sided facets and a short stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/cacao-pod": {
+  "tool": "image_gen",
+  "prompt": "A single cacao pod: elongated ribbed pod with ten shallow grooves and a pointed tip; yellow-orange to red, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "16:9"
+ },
+ "fruit/calamansi": {
+  "tool": "image_gen",
+  "prompt": "A single calamansi: small round citrus, slightly flattened, glossy green turning orange, dotted with tiny oil glands, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/cantaloupe": {
+  "tool": "image_gen",
+  "prompt": "A single cantaloupe: round melon with raised tan netting over a pale green-gold skin and shallow grooves, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/cempedak": {
+  "tool": "image_gen",
+  "prompt": "A single cempedak: long cylindrical fruit, mustard-yellow to orange-brown, covered in small, blunt, many-sided bumps, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "16:9"
+ },
+ "fruit/cherimoya": {
+  "tool": "image_gen",
+  "prompt": "A single cherimoya: heart-shaped, pale green, with overlapping fingerprint-like scales and a short woody stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/coffee-cherry": {
+  "tool": "image_gen",
+  "prompt": "A single Arabica coffee cherry: glossy round-oval cherry, bright crimson, with a small scar at the tip and a short green stalk, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/dragon-fruit": {
+  "tool": "image_gen",
+  "prompt": "A single dragon fruit: oval, hot-pink fruit with green-tipped, leaflike scales curling outward, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/durian": {
+  "tool": "image_gen",
+  "prompt": "A single Monthong durian: large, elongated durian with rounded shoulders and a pointed tip; green-brown husk of tall, sharp spines, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/giant-granadilla": {
+  "tool": "image_gen",
+  "prompt": "A single giant granadilla: long oval, melon-like fruit, faintly ribbed, with thin greenish-yellow skin and a pink blush, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/green-coconut": {
+  "tool": "image_gen",
+  "prompt": "A single green coconut: smooth, bright green, slightly three-sided oval with a short stalk and a dry brown cap at the top, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/guava": {
+  "tool": "image_gen",
+  "prompt": "A single guava: round to pear-shaped, light green ripening to yellow, sometimes pink-blushed, with dried sepals at the blossom end, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/hibiscus-pollen-grain": {
+  "tool": "image_gen",
+  "prompt": "A single hibiscus pollen grain: a perfectly round golden-yellow ball bristling with short spikes, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It is shown greatly magnified, filling the middle of the picture. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/honeydew-melon": {
+  "tool": "image_gen",
+  "prompt": "A single honeydew melon: smooth, slightly oval melon with a creamy pale green-white, waxy rind, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/lychee": {
+  "tool": "image_gen",
+  "prompt": "A single lychee: round to slightly heart-shaped, strawberry-red, with a leathery, finely bumpy skin and a short stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/mamey-sapote": {
+  "tool": "image_gen",
+  "prompt": "A single mamey sapote: a football-shaped fruit with rough, sandpapery russet-brown skin, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/mango": {
+  "tool": "image_gen",
+  "prompt": "A single Haden mango: plump oval mango, golden yellow with a crimson blush and tiny pale dots; short stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/mangosteen": {
+  "tool": "image_gen",
+  "prompt": "A single mangosteen: round, smooth, dark purple fruit with a thick green four-sepal cap and a flower-shaped scar underneath, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/maradol-papaya": {
+  "tool": "image_gen",
+  "prompt": "A single Maradol papaya: a long oval papaya with smooth green skin ripening yellow-orange, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "16:9"
+ },
+ "fruit/marang": {
+  "tool": "image_gen",
+  "prompt": "A single marang: roundish 'football' studded with short, soft, greenish-yellow spines, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/papaya": {
+  "tool": "image_gen",
+  "prompt": "A single Solo papaya: a pear-shaped papaya with smooth yellow-orange skin and green streaks near the stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/papaya-seed": {
+  "tool": "image_gen",
+  "prompt": "A single papaya seed: small black oval seed with a wrinkled, ridged surface, inside a clear jelly coat, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It is shown greatly magnified, filling the middle of the picture. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/passion-fruit": {
+  "tool": "image_gen",
+  "prompt": "A single purple passion fruit: round-to-egg-shaped, deep purple, smooth and waxy with tiny pale freckles, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/pineapple": {
+  "tool": "image_gen",
+  "prompt": "A single Smooth Cayenne pineapple: a tall cylindrical pineapple, golden-orange with shallow eyes, and a leafy gray-green crown, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "16:9"
+ },
+ "fruit/pomegranate": {
+  "tool": "image_gen",
+  "prompt": "A single Wonderful pomegranate: a nearly round, slightly flattened fruit, wider than it is tall, with smooth, leathery deep-red skin and a short, stiff, toothed crown on top, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It sits upright, wider than it is tall, with its top facing up. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/pomelo": {
+  "tool": "image_gen",
+  "prompt": "A single pomelo: big round citrus, slightly pear-shaped, with a thick pale yellow-green peel dotted with oil glands, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/poppy-seed": {
+  "tool": "image_gen",
+  "prompt": "A single poppy seed: a tiny kidney-shaped seed, slate blue-gray, with a fine honeycomb-pitted surface, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It is shown greatly magnified, filling the middle of the picture. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/rambutan": {
+  "tool": "image_gen",
+  "prompt": "A single rambutan: an oval red fruit covered in soft, curling hairs with yellow-green tips, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/sesame-seed": {
+  "tool": "image_gen",
+  "prompt": "A single sesame seed: flat, cream-colored teardrop with a smooth surface and a faint rim along one edge, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It is shown greatly magnified, filling the middle of the picture. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/small-jackfruit": {
+  "tool": "image_gen",
+  "prompt": "A single Golden Nugget small jackfruit: round fruit, green ripening to golden-yellow, covered in small pointed bumps that flatten when ripe, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/soursop": {
+  "tool": "image_gen",
+  "prompt": "A single soursop: lopsided heart shape, dark green, covered in soft, curved spines, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/starfruit": {
+  "tool": "image_gen",
+  "prompt": "A single starfruit: long, waxy yellow fruit with five deep ribs, star-shaped in cross section; rib edges tinged brown, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/sugar-baby-watermelon": {
+  "tool": "image_gen",
+  "prompt": "A single Sugar Baby watermelon: round little watermelon with a smooth, very dark green, almost black rind and a short stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It stands upright with its stem end on top. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "1:1"
+ },
+ "fruit/sugar-pumpkin": {
+  "tool": "image_gen",
+  "prompt": "A single Small Sugar pie pumpkin: a round pumpkin, flattened top and bottom and wider than it is tall, deep orange with shallow ribs and a sturdy, ridged, slightly curved green-tan stem, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It sits upright, wider than it is tall, with its top facing up. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "fruit/winter-melon": {
+  "tool": "image_gen",
+  "prompt": "A single small winter melon: an oblong dark green melon dusted with a chalky white wax, with a short stalk, painted as a delicate storybook illustration with soft airbrushed shading, gentle light from the upper left, a fine thin warm-brown outline and rich natural color. It lies on its side with its long axis horizontal and its stem end on the left. It sits alone in the center of a flat pure white background with no shadow and nothing else in the picture.",
+  "aspect": "3:2"
+ },
+ "hand/deep": {
+  "tool": "image_edit",
+  "prompt": "Recolor only the skin of this hand and arm to a deep, rich brown skin tone with a slightly lighter palm side, keeping everything else exactly the same: the same pose, outline, size and position, the same soft airbrushed storybook style and lighting, and the same flat pure white background.",
+  "image": "the original medium hand (hand/source)"
+ },
+ "hand/light": {
+  "tool": "image_edit",
+  "prompt": "Recolor only the skin of this hand and arm to a light, fair peach skin tone with rosy fingertips, keeping everything else exactly the same: the same pose, outline, size and position, the same soft airbrushed storybook style and lighting, and the same flat pure white background.",
+  "image": "the original medium hand (hand/source)"
+ },
+ "hand/medium": {
+  "tool": "image_edit",
+  "prompt": "Recolor only the skin of this hand and arm to a warm medium skin tone, a light golden beige a little deeper than the original, keeping everything else exactly the same: the same pose, outline, size and position, the same soft airbrushed storybook style and lighting, and the same flat pure white background.",
+  "image": "the original medium hand (hand/source)"
+ },
+ "hand/source": {
+  "tool": "image_gen",
+  "aspect": "16:9",
+  "prompt": "A delicate storybook illustration of one slender, graceful adult woman's right hand held out palm up, seen in profile from the thumb side, the long tapering fingers resting together and curving gently upward as if offering something small, the relaxed thumb lying alongside with a neat natural nail, and a smooth slim wrist and forearm entering from the left edge. Soft airbrushed shading in a warm light-medium skin tone with rosy fingertips, a fine thin warm-brown outline, anatomically correct with four fingers and one thumb. The hand sits alone on a flat pure white background with no shadow and nothing else in the picture."
+ },
+ "hand/tan": {
+  "tool": "image_edit",
+  "prompt": "Recolor only the skin of this hand and arm to a warm tan, golden-brown skin tone, keeping everything else exactly the same: the same pose, outline, size and position, the same soft airbrushed storybook style and lighting, and the same flat pure white background.",
+  "image": "the original medium hand (hand/source)"
+ }
+}

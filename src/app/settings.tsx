@@ -111,8 +111,8 @@ export default function Settings() {
       </Reveal>
 
       <Reveal index={3}>
-        <Section icon="person" title="Hands in the pictures">
-          <Text variant="body">Pick the skin tone for the hands that hold each week’s fruit.</Text>
+        <Section icon="person" title="Skin tone in the pictures">
+          <Text variant="body">Pick the skin tone for the hand in each week’s picture. As the baby grows, the baby drawings take it on too.</Text>
           <HandTones />
         </Section>
       </Reveal>
@@ -284,6 +284,7 @@ function DatesEditor({
 }
 
 function KeepMyData() {
+  const { colors } = useTheme();
   const { user, isAnonymous } = useAuth();
   const [email, setEmail] = useState('');
   const [busy, setBusy] = useState(false);
@@ -364,7 +365,7 @@ function KeepMyData() {
             error={error}
             onSubmitEditing={send}
           />
-          <Button title="Email me a link" icon={<Icon name="mail" size={22} wash={false} color="#FFFFFF" />} loading={busy} onPress={send} />
+          <Button title="Email me a link" icon={<Icon name="mail" size={22} wash={false} color={colors.primaryInk} />} loading={busy} onPress={send} />
         </Animated.View>
       ) : null}
     </Section>

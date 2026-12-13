@@ -50,9 +50,17 @@ Docs: https://docs.expo.dev/eas/index.md
 - **Art direction:** hand-drawn island paradise. Use the tokens in `src/theme` and the drawn components; illustrations are SVG in the repo, rendered at build time.
 - **Spelling:** American English in all user-facing text.
 
-## Fruit art
+## Size art: the hand, the fruits and the baby
 
-- Each week's fruit is drawn in code (`art/`): `kit.mjs` holds the drawing helpers (sketchy ink, hatched shadows, highlights, paper grain, pencil wobble), `hands.mjs` the true-size adult hands in four skin tones, `compose.mjs` the framing, and `art/fruits/*.mjs` one drawing per fruit, keyed by the fruit's name in `content/sizes/weeks.json`. `exemplars.mjs` sets the house style.
-- Everything is drawn in millimetres at true size. Give line widths and detail sizes in display pixels with `art.u(px)`, keep every random choice seeded, and never put text in a fruit.
-- `npm run art:preview -- "fruit name"` renders previews to `art/.preview/` (look at them before calling a drawing done). `npm run art` renders the real images into `public/art/` (not committed; Netlify runs it before each build) and rewrites `src/features/sizes/art.generated.json` (committed).
-- Sizes and fruit choices come from `content/sizes/weeks.json`, with a source for every number (see `docs/fruit-sizes.md`).
+- Every week has two pictures, both at true size in one adult hand seen from the side: the week's **fruit**, and the **embryo or fetus**. The app switches between them (Fruit / Baby).
+- The pictures are **painted with Grok Build** (the owner's choice; see `art/grok/README.md`) and placed in code:
+  - `art/grok/`: the prompt behind every picture (`prompts.json`), the job runner, and `prepare.py`, which cuts each picture out and measures it.
+  - `art/generated/`: the prepared pictures (WebP) and `assets.json`: pixels per millimetre and the point that rests on the palm, for each.
+  - `art/baby/*.mjs` (with `soft.mjs`): code-drawn embryo and fetus figures built from `content/development/appearance.json`. They are the anatomy references Grok repaints, so proportions stay sourced. Never invent anatomy: check every repaint against `appearance.json` before using it.
+  - `hands.mjs`: the hand, a slender woman's hand (181 mm from wrist crease to middle fingertip, the ANSUR II women's mean) in four skin tones that share one outline. The owner wants it graceful and feminine; never blocky.
+  - `compose.mjs`: framings (how wide a view each subject needs), where things rest in the palm, the magnifying glass for tiny things, and the baby's skin tone (a colour map, so every tone is the same drawing).
+- `npm run art` (needs `python3` with Pillow) renders the app's pictures into `public/art/` as WebP with hashed names, and rewrites `src/features/sizes/art.generated.json`. Both are committed; Netlify does not build art.
+- `npm run art:preview -- "fruit name"` (or `-- --baby 12 20 40`, `--tone deep`) renders previews to `art/.preview/`; look at them before calling art done.
+- Sizes and fruit choices come from `content/sizes/weeks.json`, with a source for every number (see `docs/fruit-sizes.md`). No bananas: the owner ruled them out as a comparison.
+- What the baby looks like each week comes from `content/development/appearance.json`, with its sources and the places they disagree in `docs/baby-drawings.md`.
+- In the app, a fruit drops into the palm and rocks; the baby fades in and breathes. Keep the baby's motion calm.

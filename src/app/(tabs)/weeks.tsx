@@ -16,7 +16,9 @@ import { Screen } from '@/components/Screen';
 import { Text } from '@/components/Text';
 import { useActivePregnancy } from '@/features/pregnancy/api';
 import { pregnancyClock } from '@/features/pregnancy/dating';
-import { FruitArt } from '@/features/sizes/FruitArt';
+import { useArtMode } from '@/features/preferences/artMode';
+import { ArtModeSwitch, artCaption, artLabel } from '@/features/sizes/ArtModeSwitch';
+import { FruitArt, hasBabyArt } from '@/features/sizes/FruitArt';
 import { FIRST_FRUIT_WEEK, LAST_FRUIT_WEEK, babySize, formatLength, formatWeight, measureLabel, withArticle, type Units } from '@/features/sizes/sizes';
 import { useToday } from '@/lib/useToday';
 import { layout, spacing, stepEnter, useIsWide, useTheme } from '@/theme';
@@ -84,7 +86,7 @@ export default function Weeks() {
       </GestureDetector>
       <Reveal index={3}>
         <Button
-          title="See every week’s fruit"
+          title="See every week at a glance"
           variant="secondary"
           icon={<Icon name="sparkle" size={22} wash={false} />}
           onPress={() => router.push('/fruits')}
@@ -159,7 +161,9 @@ function WeekCard({
   const isWide = useIsWide();
   const { width } = useWindowDimensions();
   const { colors } = useTheme();
+  const mode = useArtMode();
   const size = babySize(day);
+  const showingBaby = Boolean(size) && mode === 'baby' && hasBabyArt(size!.week);
   const artWidth = Math.min(340, (isWide ? Math.min(width - layout.sidebarWidth, layout.maxContentWidth) : width) - spacing.lg * 2 - spacing.lg * 2);
 
   return (
@@ -185,8 +189,9 @@ function WeekCard({
           <Text variant="heading" align="center">
             {withArticle(size.fruit)}
           </Text>
+          <ArtModeSwitch />
           <View style={styles.art}>
-            <FruitArt week={size.week} width={artWidth} units={units} label={`${size.fruit.name} resting on adult hands, drawn at true size`} />
+            <FruitArt week={size.week} width={artWidth} mode={mode} units={units} label={artLabel(showingBaby, size.week, size.fruit.name)} />
           </View>
           <View style={styles.facts}>
             <Fact icon="ruler" label={measureLabel(size.measure)} value={formatLength(size.lengthCm, units)} />
@@ -197,6 +202,9 @@ function WeekCard({
               {size.fruit.why}
             </Text>
           ) : null}
+          <Text variant="caption" tone="faint" align="center">
+            {artCaption(showingBaby)}
+          </Text>
           {week > LAST_FRUIT_WEEK ? (
             <Text variant="small" tone="soft" align="center">
               Past 40 weeks, babies keep growing a little each day.

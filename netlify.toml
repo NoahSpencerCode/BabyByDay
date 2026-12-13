@@ -1,8 +1,9 @@
 # Netlify builds the Expo web app from an uploaded copy of the repo.
 # EXPO_PUBLIC_SUPABASE_URL, EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY and
 # EXPO_PUBLIC_SITE_URL are set in Site settings → Environment variables.
+# The size pictures in public/art are built locally (npm run art) and committed.
 [build]
-  command = "npm run art && npx expo export --platform web"
+  command = "npx expo export --platform web"
   publish = "dist"
 
 [build.environment]
@@ -20,7 +21,7 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Drawn art and 3D baby models are versioned by file name, so cache them too
+# Size pictures and 3D baby models are versioned by file name, so cache them too
 # (this also keeps the free plan's bandwidth down).
 [[headers]]
   for = "/art/*"

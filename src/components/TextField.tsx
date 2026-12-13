@@ -24,7 +24,7 @@ export function TextField({ label, error, hint, style, onFocus, onBlur, ...rest 
       <DrawnBox
         seed={`field-${label}`}
         fill={colors.card}
-        stroke={error ? colors.danger : focused ? colors.primary : colors.ink}
+        stroke={error ? colors.danger : focused ? colors.primaryDeep : colors.ink}
         strokeWidth={focused ? 2.6 : 2}
         radius={radii.md}>
         <TextInput

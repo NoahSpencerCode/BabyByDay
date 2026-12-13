@@ -1,64 +1,77 @@
 /**
- * BabyByDay's look: a hand-drawn island. Warm sand paper and brown ink by day,
- * a moonlit lagoon with cream ink by night, and tropical accents in both.
+ * BabyByDay's look: a hand-drawn island in full sun. Bright cream paper, warm
+ * brown ink and vivid tropical color by day; a glowing lagoon with cream ink
+ * by night.
  */
 
 export const palette = {
-  lagoon: '#1FA8A0',
-  lagoonDeep: '#12807C',
-  seaGlass: '#BFE8DF',
-  sky: '#8FD3E8',
-  coral: '#F07A5A',
-  hibiscus: '#E5508A',
-  mango: '#F6B73C',
-  palm: '#4E9A47',
-  sunset: '#F28C38',
+  lagoon: '#25CFC0',
+  lagoonDeep: '#0B8A83',
+  seaGlass: '#B9F3E8',
+  sky: '#8FE0FA',
+  coral: '#FF7A59',
+  hibiscus: '#FF5C9B',
+  mango: '#FFC533',
+  palm: '#4FBB47',
+  sunset: '#FF9838',
+  sand: '#FFE3A0',
   white: '#FFFFFF',
 } as const;
 
+/** Soft, bright tints for cards, notices and chosen options. */
+export type Washes = { sea: string; sand: string; mango: string; coral: string; leaf: string; sky: string };
+
 export type ThemeColors = {
-  /** The page: sand-colored paper (day) or the night lagoon. */
+  /** The page: sunlit cream paper (day) or the night lagoon. */
   paper: string;
-  /** Slightly deeper paper for cards' drawn shadows and wells. */
+  /** The color of drawn drop shadows under cards and buttons. */
   paperDeep: string;
   /** Raised surfaces such as cards. */
   card: string;
   ink: string;
   inkSoft: string;
   inkFaint: string;
+  /** Bright turquoise for buttons and chosen things; text on it uses primaryInk. */
   primary: string;
   primaryInk: string;
+  /** A deeper turquoise for marks and lines that sit on paper or cards. */
+  primaryDeep: string;
   accent: string;
   danger: string;
   success: string;
+  wash: Washes;
 };
 
 export const lightColors: ThemeColors = {
-  paper: '#FBF3E4',
-  paperDeep: '#F1E2C6',
-  card: '#FFFAF0',
+  paper: '#FFF9EA',
+  paperDeep: '#FFDF9E',
+  card: '#FFFEFA',
   ink: '#3B2A20',
-  inkSoft: '#6E5646',
-  inkFaint: '#A08A76',
+  inkSoft: '#6B5242',
+  inkFaint: '#A38B74',
   primary: palette.lagoon,
-  primaryInk: '#FFFFFF',
+  primaryInk: '#3B2A20',
+  primaryDeep: palette.lagoonDeep,
   accent: palette.coral,
   danger: '#C8442F',
-  success: palette.palm,
+  success: '#2F9A3B',
+  wash: { sea: '#C6F6EE', sand: '#FFEDC2', mango: '#FFE590', coral: '#FFD9CC', leaf: '#D9F7C8', sky: '#D2F1FD' },
 };
 
 export const darkColors: ThemeColors = {
-  paper: '#0E2A33',
-  paperDeep: '#0A1F26',
-  card: '#133640',
-  ink: '#F4E9D3',
-  inkSoft: '#C9BBA3',
-  inkFaint: '#8FA3A1',
-  primary: '#3FD1C6',
+  paper: '#0F3240',
+  paperDeep: '#092029',
+  card: '#174656',
+  ink: '#FFF4DD',
+  inkSoft: '#D8CBB2',
+  inkFaint: '#9FB6B3',
+  primary: '#4FE5D8',
   primaryInk: '#06232A',
-  accent: '#FF9A7A',
-  danger: '#FF8A73',
-  success: '#7FCB73',
+  primaryDeep: '#8AF0E6',
+  accent: '#FFA98C',
+  danger: '#FF9580',
+  success: '#8FDD82',
+  wash: { sea: '#1C6573', sand: '#51462A', mango: '#66501C', coral: '#6E382E', leaf: '#27643A', sky: '#1F5A78' },
 };
 
 export const fonts = {

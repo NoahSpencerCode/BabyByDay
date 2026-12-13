@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native';
 
-import { palette, radii, spacing, useTheme } from '@/theme';
+import { radii, spacing, useTheme } from '@/theme';
 
 import { DrawnBox } from './drawn/DrawnBox';
 import { Icon, type IconName } from './Icon';
@@ -18,13 +18,8 @@ type InlineNoticeProps = {
  * toasts or pop-ups. Screen readers hear it when it appears.
  */
 export function InlineNotice({ tone = 'info', message, title, icon }: InlineNoticeProps) {
-  const { colors, scheme } = useTheme();
-  const dark = scheme === 'dark';
-  const fill = {
-    info: dark ? '#17505A' : palette.seaGlass,
-    success: dark ? '#1F4A2C' : '#D7EFC9',
-    error: dark ? '#4A2A26' : '#FBD3C4',
-  }[tone];
+  const { colors } = useTheme();
+  const fill = { info: colors.wash.sea, success: colors.wash.leaf, error: colors.wash.coral }[tone];
   const glyph: IconName = icon ?? (tone === 'success' ? 'check' : tone === 'error' ? 'info' : 'sparkle');
 
   return (

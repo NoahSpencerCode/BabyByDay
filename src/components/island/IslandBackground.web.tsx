@@ -19,10 +19,14 @@ type Scheme = 'light' | 'dark';
 
 type Colors = {
   ink: string;
+  /** A soft wash of sky at the top of the page, fading into the paper. */
+  skyTop: string;
+  skyFade: string;
   sea: string;
   seaDeep: string;
   wave: string;
   foam: string;
+  glint: string;
   sand: string;
   sandShade: string;
   trunk: string;
@@ -33,6 +37,7 @@ type Colors = {
   cloudInk: string;
   sun: string;
   sunRay: string;
+  sunGlow: string;
   moon: string;
   star: string;
   sail: string;
@@ -43,47 +48,55 @@ type Colors = {
 const COLORS: Record<Scheme, Colors> = {
   light: {
     ink: 'rgba(59, 42, 32, 0.82)',
-    sea: '#BFE8DF',
-    seaDeep: '#9ADBD2',
-    wave: 'rgba(18, 128, 124, 0.55)',
-    foam: 'rgba(255, 255, 255, 0.9)',
-    sand: '#F3D9A4',
-    sandShade: '#E5C182',
-    trunk: '#B07A4A',
-    frond: '#5FAE4F',
-    frondDark: '#3F8A3A',
-    coconut: '#8A5A33',
-    cloud: '#FFFDF7',
-    cloudInk: 'rgba(59, 42, 32, 0.28)',
-    sun: '#F6B73C',
-    sunRay: 'rgba(242, 140, 56, 0.85)',
-    moon: '#FFF3D6',
-    star: 'rgba(200, 160, 60, 0.7)',
-    sail: '#FFFDF7',
-    hull: '#F07A5A',
-    grain: 0.05,
+    skyTop: 'rgba(143, 224, 250, 0.5)',
+    skyFade: 'rgba(143, 224, 250, 0)',
+    sea: '#A6F0E4',
+    seaDeep: '#7CE3D7',
+    wave: 'rgba(11, 138, 131, 0.55)',
+    foam: 'rgba(255, 255, 255, 0.95)',
+    glint: 'rgba(255, 255, 255, 0.95)',
+    sand: '#FFE3A0',
+    sandShade: '#F5C877',
+    trunk: '#CB9159',
+    frond: '#5CC750',
+    frondDark: '#3FA83C',
+    coconut: '#9A683C',
+    cloud: '#FFFFFF',
+    cloudInk: 'rgba(59, 42, 32, 0.26)',
+    sun: '#FFC533',
+    sunRay: 'rgba(255, 152, 56, 0.9)',
+    sunGlow: 'rgba(255, 214, 102, 0.55)',
+    moon: '#FFF6DA',
+    star: 'rgba(255, 190, 60, 0.85)',
+    sail: '#FFFFFF',
+    hull: '#FF7A59',
+    grain: 0.032,
   },
   dark: {
-    ink: 'rgba(244, 233, 211, 0.62)',
-    sea: '#145560',
-    seaDeep: '#0F4650',
-    wave: 'rgba(63, 209, 198, 0.45)',
-    foam: 'rgba(191, 232, 223, 0.55)',
-    sand: '#B99A63',
-    sandShade: '#9C7F4D',
-    trunk: '#7A5636',
-    frond: '#2F7A45',
-    frondDark: '#21583A',
-    coconut: '#5E3E25',
-    cloud: '#1A4752',
-    cloudInk: 'rgba(244, 233, 211, 0.3)',
-    sun: '#F6B73C',
-    sunRay: 'rgba(242, 140, 56, 0.7)',
-    moon: '#F4E9D3',
-    star: 'rgba(244, 233, 211, 0.8)',
-    sail: '#E8DCC2',
-    hull: '#C9654D',
-    grain: 0.07,
+    ink: 'rgba(255, 244, 221, 0.66)',
+    skyTop: 'rgba(31, 90, 120, 0.55)',
+    skyFade: 'rgba(31, 90, 120, 0)',
+    sea: '#1A6A78',
+    seaDeep: '#145866',
+    wave: 'rgba(79, 229, 216, 0.5)',
+    foam: 'rgba(198, 246, 238, 0.6)',
+    glint: 'rgba(138, 240, 230, 0.8)',
+    sand: '#D2B272',
+    sandShade: '#B39254',
+    trunk: '#8E6540',
+    frond: '#39914F',
+    frondDark: '#286C42',
+    coconut: '#6E4A2C',
+    cloud: '#21566A',
+    cloudInk: 'rgba(255, 244, 221, 0.3)',
+    sun: '#FFC533',
+    sunRay: 'rgba(255, 152, 56, 0.75)',
+    sunGlow: 'rgba(255, 214, 102, 0.25)',
+    moon: '#FFF4DD',
+    star: 'rgba(255, 244, 221, 0.9)',
+    sail: '#F2E6CB',
+    hull: '#E0705A',
+    grain: 0.05,
   },
 };
 
@@ -159,6 +172,7 @@ type Scene = {
   boat: Sprite;
   grain: CanvasPattern | null;
   stars: { x: number; y: number; r: number; phase: number }[];
+  glints: { x: number; y: number; r: number; phase: number; speed: number }[];
 };
 
 function buildScene(u: number, dpr: number, c: Colors, w: number, h: number): Scene {
@@ -302,7 +316,15 @@ function buildScene(u: number, dpr: number, c: Colors, w: number, h: number): Sc
     phase: rnd() * Math.PI * 2,
   }));
 
-  return { island, fronds, clouds: [cloud(101, 1), cloud(102, 0.75), cloud(103, 0.6)], sun, rays, moon, boat, grain, stars };
+  const glints = Array.from({ length: Math.max(6, Math.round(w / 90)) }, () => ({
+    x: rnd(),
+    y: 0.12 + rnd() * 0.75,
+    r: u * (0.9 + rnd() * 1.1),
+    phase: rnd() * Math.PI * 2,
+    speed: 0.7 + rnd() * 1.1,
+  }));
+
+  return { island, fronds, clouds: [cloud(101, 1), cloud(102, 0.75), cloud(103, 0.6)], sun, rays, moon, boat, grain, stars, glints };
 }
 
 export function IslandBackground() {
@@ -353,6 +375,18 @@ export function IslandBackground() {
       const left = 280;
       const sx = wide ? left + (w - left - 50) * Math.min(1, Math.max(0, span)) : w * 0.8;
       const sy = wide ? h * 0.06 + u * 8 + (1 - arc) * h * 0.12 : seaTop - u * 9 - arc * u * 8;
+      // A wash of sky from the top, and a soft glow around the sun or moon.
+      const sky = ctx.createLinearGradient(0, 0, 0, seaTop * 0.8);
+      sky.addColorStop(0, c.skyTop);
+      sky.addColorStop(1, c.skyFade);
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, seaTop);
+      const glowR = u * (day ? 30 : 20);
+      const glow = ctx.createRadialGradient(sx, sy, u * 3, sx, sy, glowR);
+      glow.addColorStop(0, day ? c.sunGlow : 'rgba(255, 244, 221, 0.22)');
+      glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      ctx.fillStyle = glow;
+      ctx.fillRect(sx - glowR, sy - glowR, glowR * 2, glowR * 2);
       if (day) {
         drawSprite(ctx, scene.rays, sx, sy, dpr, t * 0.05);
         drawSprite(ctx, scene.sun, sx, sy, dpr);
@@ -376,7 +410,7 @@ export function IslandBackground() {
         const base = [0.12, 0.55, 0.82][i] * (w + cw);
         const x = ((base + t * speed) % (w + cw)) - cw;
         const y = [0.1, 0.2, 0.05][i] * seaTop + u * 6;
-        ctx.globalAlpha = scheme === 'dark' ? 0.55 : 0.7;
+        ctx.globalAlpha = scheme === 'dark' ? 0.6 : 0.92;
         drawSprite(ctx, cloud, x, y, dpr);
       });
       ctx.globalAlpha = 1;
@@ -445,6 +479,25 @@ export function IslandBackground() {
           ctx.stroke();
         }
       });
+      ctx.globalAlpha = 1;
+
+      // Sunlight glinting on the water: little four-point sparkles that twinkle.
+      ctx.fillStyle = c.glint;
+      for (const g of scene.glints) {
+        const a = reduceMotion ? 0.7 : Math.max(0, Math.sin(t * g.speed + g.phase));
+        if (a < 0.05) continue;
+        const gx = g.x * w;
+        const gy = seaTop + (h - seaTop) * g.y;
+        const r = g.r * (0.6 + 0.4 * a);
+        ctx.globalAlpha = a * 0.9;
+        ctx.beginPath();
+        ctx.moveTo(gx, gy - r);
+        ctx.quadraticCurveTo(gx, gy, gx + r, gy);
+        ctx.quadraticCurveTo(gx, gy, gx, gy + r);
+        ctx.quadraticCurveTo(gx, gy, gx - r, gy);
+        ctx.quadraticCurveTo(gx, gy, gx, gy - r);
+        ctx.fill();
+      }
       ctx.globalAlpha = 1;
 
       if (scene.grain) {

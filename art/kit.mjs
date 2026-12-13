@@ -187,7 +187,7 @@ export function rotatePoint([x, y], cx, cy, deg) {
  *   const svg = art.svg({ x: -60, y: -80, w: 120, h: 160, outWidth: 600 });
  */
 export class Art {
-  constructor({ k, seed = 'art', wobble = true, grain = true }) {
+  constructor({ k, seed = 'art', wobble = true, grain = true, wobblePx = 2.4, grainStrength = 0.5 }) {
     this.k = k;
     this.seed = seed;
     this.n = 0;
@@ -195,7 +195,38 @@ export class Art {
     this.parts = [];
     this.wobble = wobble;
     this.grain = grain;
+    /** How far the pencil wobble moves the main layer (display px), and how strong its paper grain is. */
+    this.wobblePx = wobblePx;
+    this.grainStrength = grainStrength;
     this.zoom = 1;
+    /** Whether body() lays an offset shadow under the fruit (off when it is seen from the side). */
+    this.castShadows = true;
+    /** A calmer layer drawn beneath everything else: the hand, with barely any pencil wobble. */
+    this.underParts = [];
+    /** Fades the calm layer out toward the left edge of the picture (a fraction of its width; 0 = no fade). */
+    this.underFadeLeft = 0;
+  }
+
+  /** Draws into the calm layer underneath (see underParts). */
+  under(draw) {
+    const before = this.parts.length;
+    draw();
+    this.underParts.push(...this.parts.splice(before));
+    return this;
+  }
+
+  /**
+   * A soft blur (standard deviation in mm) as a filter id, for airbrushed
+   * shading. Pass wide = true for shapes that run far off the page (the
+   * forearm): their blur is worked out over the picture, not the whole shape.
+   */
+  blur(std, wide = false) {
+    // Tiny things (a blastocyst under the magnifier) need tiny blurs, so keep two significant digits.
+    const size = std < 0.25 ? Math.max(0.0005, Number(std.toPrecision(2))) : Math.round(std * 4) / 4;
+    const key = `${size}${wide ? 'w' : ''}`;
+    this.blurs ??= new Map();
+    if (!this.blurs.has(key)) this.blurs.set(key, { id: this.id('blur'), size, wide });
+    return this.blurs.get(key).id;
   }
 
   /** Display pixels → millimetres (at the current zoom). */
@@ -333,7 +364,7 @@ export class Art {
    */
   body(d, { fill, shadow = shade(fill, -0.22), lit = shade(fill, 0.18), cx, cy, rx, ry, outline = true, hatchShadow = true, inkWidth = 2.4, castShadow = true }) {
     // The fruit's own shadow falling on the hand, down and to the right.
-    if (castShadow) this.transformed(`translate(${f2(this.u(4))} ${f2(this.u(6))})`, () => this.fill(d, '#3B2A20', { opacity: 0.16 }));
+    if (castShadow && this.castShadows) this.transformed(`translate(${f2(this.u(4))} ${f2(this.u(6))})`, () => this.fill(d, '#3B2A20', { opacity: 0.16 }));
     this.fill(d, fill);
     if (cx !== undefined) {
       // Light from the upper left: the lit oval sits up-left, the shadow is the rest of the right/bottom.
@@ -371,34 +402,57 @@ export class Art {
   svg({ x, y, w, h, outWidth }) {
     const k = this.k;
     const filters = [];
-    let open = '';
-    let close = '';
-    if (this.grain) {
-      // Fine paper grain, only where something is drawn.
-      filters.push(
-        `<filter id="grain" x="${x}" y="${y}" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">` +
-          `<feTurbulence type="fractalNoise" baseFrequency="${f2(k * 0.45)}" numOctaves="2" seed="11" result="noise"/>` +
-          `<feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.23  0 0 0 0 0.16  0 0 0 0 0.12  0.5 0 0 0 -0.31" result="specks"/>` +
-          `<feComposite in="specks" in2="SourceAlpha" operator="in" result="inside"/>` +
-          `<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="inside"/></feMerge></filter>`,
-      );
-      open += '<g filter="url(#grain)">';
-      close = `</g>${close}`;
+    // Fine paper grain, only where something is drawn (softer on the calm layer underneath).
+    const grainFilter = (id, strength) =>
+      `<filter id="${id}" x="${x}" y="${y}" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">` +
+      `<feTurbulence type="fractalNoise" baseFrequency="${f2(k * 0.45)}" numOctaves="2" seed="11" result="noise"/>` +
+      `<feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.23  0 0 0 0 0.16  0 0 0 0 0.12  ${strength} 0 0 0 ${f2(-strength * 0.62)}" result="specks"/>` +
+      `<feComposite in="specks" in2="SourceAlpha" operator="in" result="inside"/>` +
+      `<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="inside"/></feMerge></filter>`;
+    // A slow, gentle warp, like a line drawn by hand on slightly bumpy paper. The calm
+    // layer underneath gets only a whisper of it.
+    const warp = (id, px) =>
+      `<filter id="${id}" x="${x}" y="${y}" width="${w}" height="${h}" filterUnits="userSpaceOnUse">` +
+      `<feTurbulence type="fractalNoise" baseFrequency="${f2(k / 38)}" numOctaves="2" seed="5" result="warp"/>` +
+      `<feDisplacementMap in="SourceGraphic" in2="warp" scale="${f2(px / k)}" xChannelSelector="R" yChannelSelector="G"/></filter>`;
+    for (const { id, size, wide } of (this.blurs ?? new Map()).values()) {
+      const region = wide
+        ? `filterUnits="userSpaceOnUse" x="${f2(x - 24)}" y="${f2(y - 24)}" width="${f2(w + 48)}" height="${f2(h + 48)}"`
+        : 'x="-60%" y="-60%" width="220%" height="220%"';
+      filters.push(`<filter id="${id}" ${region}><feGaussianBlur stdDeviation="${size}"/></filter>`);
     }
+    let under = this.underParts.join('');
+    let over = this.parts.join('');
     if (this.wobble) {
-      // A slow, gentle warp, like a line drawn by hand on slightly bumpy paper.
+      filters.push(warp('wobble', this.wobblePx));
+      if (over) over = `<g filter="url(#wobble)">${over}</g>`;
+      if (under) {
+        filters.push(warp('calm', 0.9));
+        under = `<g filter="url(#calm)">${under}</g>`;
+      }
+    }
+    if (under && this.underFadeLeft > 0) {
+      // The forearm dissolves into the paper instead of stopping at the picture's edge.
       filters.push(
-        `<filter id="wobble" x="${x}" y="${y}" width="${w}" height="${h}" filterUnits="userSpaceOnUse">` +
-          `<feTurbulence type="fractalNoise" baseFrequency="${f2(k / 38)}" numOctaves="2" seed="5" result="warp"/>` +
-          `<feDisplacementMap in="SourceGraphic" in2="warp" scale="${f2(this.u(2.4))}" xChannelSelector="R" yChannelSelector="G"/></filter>`,
+        `<linearGradient id="fadeLeft" gradientUnits="userSpaceOnUse" x1="${f2(x)}" y1="0" x2="${f2(x + w * this.underFadeLeft)}" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>` +
+          `<mask id="fadeLeftMask" maskUnits="userSpaceOnUse" x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${f2(h)}"><rect x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${f2(h)}" fill="url(#fadeLeft)"/></mask>`,
       );
-      open += '<g filter="url(#wobble)">';
-      close = `</g>${close}`;
+      under = `<g mask="url(#fadeLeftMask)">${under}</g>`;
+    }
+    if (this.grain) {
+      if (over) {
+        filters.push(grainFilter('grain', this.grainStrength));
+        over = `<g filter="url(#grain)">${over}</g>`;
+      }
+      if (under) {
+        filters.push(grainFilter('grainSoft', 0.3));
+        under = `<g filter="url(#grainSoft)">${under}</g>`;
+      }
     }
     const outHeight = Math.round((outWidth * h) / w);
     return (
       `<svg xmlns="http://www.w3.org/2000/svg" width="${outWidth}" height="${outHeight}" viewBox="${f2(x)} ${f2(y)} ${f2(w)} ${f2(h)}">` +
-      `<defs>${filters.join('')}${this.defs.join('')}</defs>${open}${this.parts.join('')}${close}</svg>`
+      `<defs>${filters.join('')}${this.defs.join('')}</defs>${under}${over}</svg>`
     );
   }
 }

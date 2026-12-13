@@ -13,7 +13,9 @@ import { Text } from '@/components/Text';
 import { useAuth } from '@/features/auth/AuthProvider';
 import { useActivePregnancy } from '@/features/pregnancy/api';
 import { formatGestationalAge, pregnancyClock, type PregnancyClock } from '@/features/pregnancy/dating';
-import { FruitArt } from '@/features/sizes/FruitArt';
+import { useArtMode } from '@/features/preferences/artMode';
+import { ArtModeSwitch, artCaption, artLabel } from '@/features/sizes/ArtModeSwitch';
+import { FruitArt, hasBabyArt } from '@/features/sizes/FruitArt';
 import { babySize, formatLength, formatWeight, measureLabel, withArticle, type Units } from '@/features/sizes/sizes';
 import { SunProgress } from '@/features/today/SunProgress';
 import { formatDay } from '@/lib/dates';
@@ -149,6 +151,7 @@ function WeekBadge({ week }: { week: number }) {
 }
 
 function SizeCard({ clock, units, name }: { clock: PregnancyClock; units: Units; name: string }) {
+  const mode = useArtMode();
   const size = babySize(clock.gestationalDays);
 
   if (!size) {
@@ -164,21 +167,24 @@ function SizeCard({ clock, units, name }: { clock: PregnancyClock; units: Units;
     );
   }
 
+  const showingBaby = mode === 'baby' && hasBabyArt(size.week);
+
   return (
     <Card seed="today-size" tone="card">
       <Text variant="label" tone="soft">
         {name} is about the size of
       </Text>
       <Text variant="title">{withArticle(size.fruit)}</Text>
+      <ArtModeSwitch />
       <View style={styles.hand}>
-        <FruitArt week={size.week} width={280} units={units} label={`${size.fruit.name} resting on adult hands, drawn at true size`} />
+        <FruitArt week={size.week} width={290} mode={mode} units={units} label={artLabel(showingBaby, size.week, size.fruit.name)} />
       </View>
       <View style={styles.facts}>
         <Fact icon="ruler" label={measureLabel(size.measure)} value={formatLength(size.lengthCm, units)} />
         {size.weightG ? <Fact icon="weight" label="Weight" value={formatWeight(size.weightG, units)} /> : null}
       </View>
       <Text variant="caption" tone="faint" align="center">
-        Drawn at true size on adult hands. Every baby grows at their own pace.
+        {artCaption(showingBaby)}
       </Text>
     </Card>
   );

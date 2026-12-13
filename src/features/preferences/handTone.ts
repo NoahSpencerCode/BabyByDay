@@ -1,15 +1,15 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState } from 'react';
 
-/** Skin tones for the hands in the fruit pictures (see art/hands.mjs). */
+/** Skin tones for the hand in the size pictures, and for the baby drawings (see art/hands.mjs). */
 export const HAND_TONES = ['light', 'medium', 'tan', 'deep'] as const;
 export type HandTone = (typeof HAND_TONES)[number];
 
 export const HAND_TONE_SWATCH: Record<HandTone, string> = {
-  light: '#F4D3BB',
-  medium: '#E5B08C',
-  tan: '#C68962',
-  deep: '#8E5B3F',
+  light: '#F8D1B7',
+  medium: '#F3BF90',
+  tan: '#DD9660',
+  deep: '#71422A',
 };
 
 const KEY = 'bbd:hand-tone';

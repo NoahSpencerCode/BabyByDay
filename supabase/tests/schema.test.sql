@@ -292,7 +292,8 @@ values
 
 select is(private.delete_abandoned_anonymous_users(), 2, 'the cleanup deletes the two abandoned anonymous users');
 select is(
-  array(select id::text from auth.users where id::text ~ '^[de]' order by 1),
+  -- Only this test's own users (d1111111-…, e2222222-…), not any left in a local database.
+  array(select id::text from auth.users where id::text ~ '^[de]([1-9])\1{6}-' order by 1),
   array['e1111111-1111-4111-8111-111111111111', 'e2222222-2222-4222-8222-222222222222', 'e3333333-3333-4333-8333-333333333333',
         'e4444444-4444-4444-8444-444444444444', 'e5555555-5555-4555-8555-555555555555'],
   'and never goes by creation date alone: recent visits, sessions, newer accounts and emails are kept');

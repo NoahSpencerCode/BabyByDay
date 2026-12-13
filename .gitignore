@@ -49,6 +49,5 @@ supabase/.temp
 # Jest
 coverage/
 
-# Art previews and build output
+# Art previews
 art/.preview/
-public/art/

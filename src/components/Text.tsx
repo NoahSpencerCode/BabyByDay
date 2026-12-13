@@ -30,7 +30,7 @@ const toneColor = (tone: TextTone, colors: ThemeColors): string =>
     default: colors.ink,
     soft: colors.inkSoft,
     faint: colors.inkFaint,
-    primary: colors.primary,
+    primary: colors.primaryDeep,
     onPrimary: colors.primaryInk,
     accent: colors.accent,
     danger: colors.danger,

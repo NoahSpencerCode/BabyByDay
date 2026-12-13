@@ -12,7 +12,7 @@ export function IslandScene({ width = 340 }: { width?: number }) {
   const night = scheme === 'dark';
   // The sky follows the clock (like the background); the colors follow light or dark mode.
   const moonUp = !isDaytime();
-  const starColor = night ? '#F4E9D3' : '#E0B65A';
+  const starColor = night ? '#FFF4DD' : palette.mango;
   const ink = colors.ink;
   const height = (width * 220) / 360;
 
@@ -21,7 +21,7 @@ export function IslandScene({ width = 340 }: { width?: number }) {
       {/* Sun by day, moon by night */}
       {moonUp ? (
         <G>
-          <Circle cx="272" cy="58" r="24" fill={night ? '#F4E9D3' : '#FFF3D6'} stroke={ink} strokeWidth="2.5" />
+          <Circle cx="272" cy="58" r="24" fill={night ? '#FFF4DD' : '#FFF6DA'} stroke={ink} strokeWidth="2.5" />
           <Circle cx="282" cy="52" r="22" fill={colors.paper} />
           <Path d="M58 40 l3 7 7 1 -6 4 2 7 -6 -4 -6 4 2 -7 -6 -4 7 -1z" fill={starColor} />
           <Path d="M120 22 l2 4 4 1 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -1z" fill={starColor} />
@@ -41,7 +41,7 @@ export function IslandScene({ width = 340 }: { width?: number }) {
       {/* Sea: a drawn pool with a wavy shore all round, not a cut-off box */}
       <Path
         d="M6 150 C 40 142, 70 156, 110 148 S 190 140, 230 150 S 310 158, 354 146 C 360 168, 352 188, 334 199 C 282 212, 214 205, 172 211 C 120 217, 62 209, 24 199 C 8 187, 2 168, 6 150 Z"
-        fill={night ? '#16505A' : palette.seaGlass}
+        fill={night ? colors.wash.sea : palette.seaGlass}
         stroke={ink}
         strokeWidth="2.5"
         strokeLinejoin="round"
@@ -55,12 +55,12 @@ export function IslandScene({ width = 340 }: { width?: number }) {
       />
 
       {/* Island */}
-      <Ellipse cx="150" cy="150" rx="78" ry="16" fill={night ? '#C9A974' : '#F2D49B'} stroke={ink} strokeWidth="2.5" />
+      <Ellipse cx="150" cy="150" rx="78" ry="16" fill={night ? '#DDBD7C' : palette.sand} stroke={ink} strokeWidth="2.5" />
 
       {/* Palm trunk */}
       <Path
         d="M152 146 C 150 122, 156 100, 170 80 C 172 78, 176 80, 175 83 C 163 102, 160 122, 162 146 Z"
-        fill="#B07A4A"
+        fill="#CB9159"
         stroke={ink}
         strokeWidth="2.5"
         strokeLinejoin="round"
@@ -75,8 +75,8 @@ export function IslandScene({ width = 340 }: { width?: number }) {
         <Path d="M174 81 C 196 70, 222 76, 236 92 C 216 84, 196 82, 174 83 Z" />
         <Path d="M173 81 C 176 98, 172 112, 162 124 C 168 108, 170 96, 172 82 Z" />
       </G>
-      <Circle cx="170" cy="84" r="5" fill="#7A4E2A" stroke={ink} strokeWidth="2" />
-      <Circle cx="178" cy="86" r="5" fill="#7A4E2A" stroke={ink} strokeWidth="2" />
+      <Circle cx="170" cy="84" r="5" fill="#9A683C" stroke={ink} strokeWidth="2" />
+      <Circle cx="178" cy="86" r="5" fill="#9A683C" stroke={ink} strokeWidth="2" />
     </Svg>
   );
 }

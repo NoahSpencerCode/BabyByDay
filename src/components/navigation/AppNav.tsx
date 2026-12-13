@@ -74,13 +74,13 @@ export function NavButton({ icon, label, variant, isFocused = false, href: _href
         <Animated.View style={centerStyle}>
           <DrawnBox
             seed="tab-center"
-            fill={isFocused ? palette.coral : colors.card}
+            fill={isFocused ? palette.coral : colors.wash.mango}
             strokeWidth={2.6}
             radius={radii.pill}
             shadow
             press={sink.press}
             style={styles.center}>
-            <Icon name={icon} size={34} wash={isFocused ? '#FFE3D6' : undefined} />
+            <Icon name={icon} size={34} wash={isFocused ? '#FFE9DE' : '#FFF1D6'} />
           </DrawnBox>
         </Animated.View>
         <Text style={[styles.barLabel, { fontFamily: isFocused ? fonts.bodyHeavy : fonts.bodyMedium }]} color={isFocused ? colors.ink : colors.inkSoft}>

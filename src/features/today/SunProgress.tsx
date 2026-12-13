@@ -83,7 +83,7 @@ export function SunProgress({ progress, daysToGo, dueLabel }: SunProgressProps) 
   const sea = width
     ? sketchPath(
         `M 0 ${horizon} C ${width * 0.2} ${horizon - 5}, ${width * 0.35} ${horizon + 5}, ${width * 0.5} ${horizon} S ${width * 0.8} ${horizon - 5}, ${width} ${horizon} L ${width} ${height} L 0 ${height} Z`,
-        { seed: seedFrom('sun-sea'), fill: scheme === 'dark' ? '#17505A' : palette.seaGlass, stroke: colors.ink, strokeWidth: 2, roughness: 0.8 },
+        { seed: seedFrom('sun-sea'), fill: scheme === 'dark' ? colors.wash.sea : palette.seaGlass, stroke: colors.ink, strokeWidth: 2, roughness: 0.8 },
       )
     : [];
 
@@ -127,7 +127,7 @@ export function SunProgress({ progress, daysToGo, dueLabel }: SunProgressProps) 
             </Svg>
             <Animated.View style={[StyleSheet.absoluteFill, wavesStyle]}>
               <Svg width={width + 120} height={height}>
-                <Path d={waves.join(' ')} stroke={scheme === 'dark' ? '#3FD1C6' : palette.lagoonDeep} strokeWidth={2} strokeLinecap="round" fill="none" opacity={0.7} />
+                <Path d={waves.join(' ')} stroke={scheme === 'dark' ? colors.primary : palette.lagoonDeep} strokeWidth={2} strokeLinecap="round" fill="none" opacity={0.7} />
               </Svg>
             </Animated.View>
           </View>

@@ -436,17 +436,18 @@
   {
     "week": 20,
     "fruit": {
-      "name": "banana",
+      "name": "pomegranate",
       "article": "a",
-      "variety": "Cavendish",
-      "lengthCm": 20.0,
-      "widthCm": 3.6,
-      "weightG": 170,
-      "why": "Curled up, about 16 cm from crown to rump, close to a banana's length; head to heel it's 26 cm.",
-      "look": "Single curved yellow banana with soft ridges, a brown tip and a short green-brown stem (length along the curve).",
+      "variety": "Wonderful",
+      "lengthCm": 8.8,
+      "widthCm": 7.8,
+      "weightG": 330,
+      "why": "About 330 g, the weight of a medium pomegranate.",
+      "look": "Nearly round, slightly flattened fruit: 8.8 cm is the width across and 7.8 cm the height; smooth, leathery deep-red skin and a stiff, toothed calyx crown about 2.3 cm tall (crown not in the size).",
       "sources": [
-        "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1647349",
-        "https://tis-gdv.de/?p=10558"
+        "https://escholarship.org/content/qt765388z2/qt765388z2.pdf",
+        "https://hort.purdue.edu/newcrop/morton/pomegranate.html",
+        "https://ask.ifas.ufl.edu/publication/MG056"
       ]
     },
     "baby": {
@@ -902,18 +903,20 @@
   {
     "week": 37,
     "fruit": {
-      "name": "hand of bananas",
+      "name": "sugar pumpkin",
       "article": "a",
-      "variety": "Cavendish",
-      "lengthCm": 28.0,
-      "widthCm": 22.0,
+      "variety": "Small Sugar",
+      "lengthCm": 20.5,
+      "widthCm": 16.5,
       "weightG": 3000,
-      "why": "About 3 kg, the weight of a whole hand of bananas.",
-      "look": "A whole hand of 16–18 curved yellow bananas in two rows, joined at a cut green crown.",
+      "why": "About 3 kg, the weight of a good-sized sugar pumpkin.",
+      "look": "Round pie pumpkin, flattened top and bottom: 20.5 cm is the width across and 16.5 cm the height (stem not in the size); deep orange with shallow ribs and a ridged, slightly curved stem about 9 cm long.",
       "sources": [
-        "https://tis-gdv.de/?p=10558",
-        "https://epubs.icar.org.in/index.php/IJAgS/article/download/165193/64883/513262",
-        "https://www.ams.usda.gov/sites/default/files/media/Bananas_Inspection_Instructions%5B1%5D.pdf"
+        "https://extension.umaine.edu/highmoor/resources-by-crop/pumpkin/variety-testing-at-highmoor/",
+        "https://extension.umaine.edu/highmoor/resources-by-crop/pumpkin/performance-small-fruited-pumpkin-cultivars/",
+        "https://archive.org/download/vegetablesofnewy14newy/vegetablesofnewy14newy_djvu.txt",
+        "https://www.holmesseed.com/small-sugar-new-england/",
+        "https://www.threshseed.com/products/small-sugar"
       ]
     },
     "baby": {

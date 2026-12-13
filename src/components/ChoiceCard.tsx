@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 
 import { haptics } from '@/lib/haptics';
-import { enterItem, enterPop, glide, palette, radii, spacing, springs, useTheme } from '@/theme';
+import { enterItem, enterPop, glide, radii, spacing, springs, useTheme } from '@/theme';
 
 import { DrawnBox } from './drawn/DrawnBox';
 import { Icon, type IconName } from './Icon';
@@ -22,10 +22,10 @@ type ChoiceCardProps = {
 
 /** A big drawn option card with an icon, for one-tap answers. Choosing it gives a little hop. */
 export function ChoiceCard({ title, description, icon, selected = false, onPress, children }: ChoiceCardProps) {
-  const { colors, scheme } = useTheme();
+  const { colors } = useTheme();
   const sink = usePressSink();
   const hop = useSharedValue(1);
-  const selectedFill = scheme === 'dark' ? '#17505A' : palette.seaGlass;
+  const selectedFill = colors.wash.sea;
 
   useEffect(() => {
     if (selected) hop.set(withSequence(withTiming(1.035, { duration: 110 }), withSpring(1, springs.bouncy)));
@@ -71,7 +71,7 @@ export function ChoiceCard({ title, description, icon, selected = false, onPress
               </View>
               {selected ? (
                 <Animated.View entering={enterPop()}>
-                  <Icon name="check" size={26} color={colors.primary} />
+                  <Icon name="check" size={26} color={colors.primaryDeep} />
                 </Animated.View>
               ) : null}
             </View>

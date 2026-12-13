@@ -51,14 +51,14 @@ describe('the weekly size table', () => {
     }
   });
 
-  it('matches the baby by length early on (weeks 5–22) and by weight from week 23', () => {
+  it('matches the baby by length while it is measured head to bottom (weeks 5–19), and by weight from week 20', () => {
     for (const row of rows) {
-      if (row.week >= 5 && row.week <= 22) {
+      if (row.week >= 5 && row.week <= 19) {
         const ratio = row.fruit.lengthCm / row.baby.lengthCm;
         expect(ratio).toBeGreaterThan(0.45);
         expect(ratio).toBeLessThan(2.2);
       }
-      if (row.week >= 23 && row.fruit.weightG && row.baby.weightG) {
+      if (row.week >= 20 && row.fruit.weightG && row.baby.weightG) {
         const ratio = row.fruit.weightG / row.baby.weightG;
         expect(ratio).toBeGreaterThan(0.85);
         expect(ratio).toBeLessThan(1.2);
@@ -98,13 +98,33 @@ describe('babySize', () => {
 });
 
 describe('the art', () => {
-  it('has a picture for every week with a fruit', () => {
+  type Entry = { framing: string; fruit: string; thumb: string; baby?: { framing: string; art: Record<string, string>; thumb: string } };
+  const entries = art.weeks as Record<string, Entry>;
+  const framings = art.framings as Record<string, { hands: Record<string, string> }>;
+
+  it('has a fruit picture for every week', () => {
     for (const row of rows) {
-      const entry = (art.weeks as Record<string, { framing: string; fruit: string; thumb: string }>)[String(row.week)];
+      const entry = entries[String(row.week)];
       expect(entry).toBeDefined();
-      expect(entry.fruit).toMatch(/^\/art\/fruit\/week-\d+\.[0-9a-f]{10}\.png$/);
-      expect((art.framings as Record<string, unknown>)[entry.framing]).toBeDefined();
+      expect(entry.fruit).toMatch(/^\/art\/fruit\/week-\d+\.[0-9a-f]{10}\.webp$/);
+      expect(framings[entry.framing]).toBeDefined();
     }
+  });
+
+  it('has a baby drawing for every week, in all four skin tones', () => {
+    for (const row of rows) {
+      const baby = entries[String(row.week)].baby;
+      expect(baby).toBeDefined();
+      expect(framings[baby!.framing]).toBeDefined();
+      for (const tone of ['light', 'medium', 'tan', 'deep']) {
+        expect(baby!.art[tone]).toMatch(/^\/art\/baby\/week-\d+(-[a-z]+)?\.[0-9a-f]{10}\.webp$/);
+        expect(framings[baby!.framing].hands[tone]).toBeDefined();
+      }
+    }
+  });
+
+  it('never compares the baby to bananas', () => {
+    for (const row of rows) expect(row.fruit.name).not.toMatch(/banana/i);
   });
 });
 

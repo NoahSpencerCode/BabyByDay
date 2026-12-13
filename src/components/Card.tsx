@@ -2,12 +2,12 @@ import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, type StyleProp, type ViewStyle } from 'react-native';
 
 import { haptics } from '@/lib/haptics';
-import { palette, radii, spacing, useTheme } from '@/theme';
+import { radii, spacing, useTheme } from '@/theme';
 
 import { DrawnBox } from './drawn/DrawnBox';
 import { usePressSink } from './motion/usePressSink';
 
-export type CardTone = 'card' | 'sea' | 'sand' | 'mango' | 'coral' | 'paper';
+export type CardTone = 'card' | 'sea' | 'sand' | 'mango' | 'coral' | 'leaf' | 'sky' | 'paper';
 
 type CardProps = {
   children: ReactNode;
@@ -35,16 +35,17 @@ export function Card({
   accessibilityLabel,
   style,
 }: CardProps) {
-  const { colors, scheme } = useTheme();
+  const { colors } = useTheme();
   const sink = usePressSink();
-  const dark = scheme === 'dark';
   const fill = {
     card: colors.card,
     paper: colors.paper,
-    sea: dark ? '#17505A' : palette.seaGlass,
-    sand: dark ? '#3A3324' : '#F6E3BC',
-    mango: dark ? '#4A3A1A' : '#FCE3A6',
-    coral: dark ? '#4A2A26' : '#FBD3C4',
+    sea: colors.wash.sea,
+    sand: colors.wash.sand,
+    mango: colors.wash.mango,
+    coral: colors.wash.coral,
+    leaf: colors.wash.leaf,
+    sky: colors.wash.sky,
   }[tone];
 
   const box = (

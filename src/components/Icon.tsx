@@ -56,7 +56,7 @@ const ICONS = {
       'M10.6 16.4 Q12 17.6 13.4 16.4',
     ],
     wash: circle(12, 13.2, 7.4),
-    washColor: '#F6C9B1',
+    washColor: '#FFD2B8',
   },
   predict: {
     lines: [
@@ -193,7 +193,7 @@ const ICONS = {
       'M10 7.2 C 13 7.6, 14.6 9.4, 14.8 11.4',
     ],
     wash: 'M2.6 19.4 C 6 16.4, 18 16.4, 21.4 19.4 Z',
-    washColor: '#F3D9A4',
+    washColor: palette.sand,
   },
   wave: { lines: ['M2.6 9.4 Q5 7, 7.4 9.4 T 12.2 9.4 T 17 9.4 T 21.4 9.4', 'M2.6 15 Q5 12.6, 7.4 15 T 12.2 15 T 17 15 T 21.4 15'] },
 } satisfies Record<string, IconDef>;
