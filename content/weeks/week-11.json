@@ -1,0 +1,146 @@
+{
+  "week": 11,
+  "title": "Tiny kicks you can't feel yet",
+  "highlight": {
+    "text": "Your baby is already kicking, though you won't feel it for a while yet. The head is still big, but the body is growing quickly.",
+    "cite": [
+      "nhs-week-11"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby kicks and moves inside your uterus, but you probably won't feel anything for several weeks.",
+      "cite": [
+        "nhs-week-11"
+      ]
+    },
+    {
+      "text": "The head is still large compared with the body, which is growing quickly.",
+      "cite": [
+        "nhs-week-11"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "As your bump grows, your muscles and ligaments stretch, which can cause aches around your stomach.",
+      "cite": [
+        "nhs-week-11"
+      ]
+    },
+    {
+      "text": "The placenta is about to take over from the yolk sac as your baby's food supply. The hormone changes during this switch can leave you tired and emotional.",
+      "cite": [
+        "nhs-week-11"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tiredness",
+      "helps": {
+        "text": "Gentle exercise such as walking may help you feel better. Rest when you can, and talk to your midwife or doctor if you feel anxious or low.",
+        "cite": [
+          "nhs-week-11",
+          "nhs-week-6"
+        ]
+      }
+    },
+    {
+      "name": "Aches around the bump",
+      "helps": {
+        "text": "Stretching muscles and ligaments can cause aches as your bump grows. If it hurts a lot, see your midwife or doctor as soon as possible, and contact them about any bleeding.",
+        "cite": [
+          "nhs-week-11"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Eat a varied diet with at least 5 portions of fruit and vegetables a day.",
+      "cite": [
+        "nhs-diet"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "First-trimester screening pairs a blood test with a nuchal translucency ultrasound, done between 11 and 14 weeks. It estimates the chance of Down syndrome and other chromosome conditions but doesn't diagnose them.",
+        "cite": [
+          "nichd-tests"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "Your dating scan, often called the 12-week scan, is usually between 11 and 14 weeks. It gives you a more accurate due date.",
+        "cite": [
+          "nhs-appointments",
+          "nhs-screening",
+          "nhs-week-11"
+        ]
+      },
+      {
+        "text": "Screening for Down's, Edwards' and Patau's syndromes (the combined test) is usually offered between 11 and 14 weeks. It's your choice, and it shows a chance rather than a diagnosis.",
+        "cite": [
+          "nhs-screening",
+          "nhs-appointments"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Ask about the 11 to 14 week scan and screening",
+    "Go for a walk when you feel tired",
+    "Call your midwife or doctor about severe stomach pain"
+  ],
+  "myth": {
+    "myth": "Flying is unsafe in early pregnancy",
+    "fact": {
+      "text": "Flying isn't harmful to you or your baby. Some people avoid travel in the first 12 weeks because of nausea and tiredness. If you have health problems or complications, talk to your midwife or doctor before you fly.",
+      "cite": [
+        "nhs-travel"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Antenatal (pregnancy) care and appointments",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-screening": {
+      "publisher": "NHS",
+      "title": "Screening tests in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-tests/"
+    },
+    "nhs-travel": {
+      "publisher": "NHS",
+      "title": "Travelling in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/travelling/"
+    },
+    "nhs-week-11": {
+      "publisher": "NHS",
+      "title": "11 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/"
+    },
+    "nhs-week-6": {
+      "publisher": "NHS",
+      "title": "6 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-6/"
+    },
+    "nichd-tests": {
+      "publisher": "NIH",
+      "title": "What tests might I need during pregnancy?",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/tests-needed"
+    }
+  }
+}

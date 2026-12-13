@@ -1,0 +1,324 @@
+{
+  "id": "foods",
+  "title": "Food and drink",
+  "summary": "What helps, what to limit and what to skip in the US and the UK. Most foods are fine. A few carry germs or chemicals that matter more in pregnancy.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "Enjoy (US)",
+      "region": "us",
+      "tone": "good",
+      "items": [
+        {
+          "title": "Lower-mercury fish",
+          "text": "The FDA says to eat 2 to 3 servings a week from its Best Choices list, such as salmon, shrimp, cod, sardines, trout and canned light tuna. A serving is 4 ounces. As a guide, use the palm of your hand.",
+          "cite": ["fda-fish"]
+        },
+        {
+          "title": "A variety of seafood, 8 to 12 ounces a week",
+          "text": "The Dietary Guidelines for Americans advise pregnant and breastfeeding people to have 8 to 12 ounces a week of a variety of seafood that is lower in mercury.",
+          "cite": ["fda-fish"]
+        },
+        {
+          "title": "Folic acid, 400 micrograms a day",
+          "text": "CDC says anyone who could become pregnant should get 400 micrograms of folic acid daily. Starting at least a month before pregnancy and continuing during pregnancy can help prevent serious birth defects called neural tube defects.",
+          "cite": ["cdc-folic"]
+        },
+        {
+          "title": "Well-cooked meat, poultry, eggs and fish",
+          "text": "Cook eggs until the yolks and whites are firm, and fish to 145°F or until it is opaque and flakes easily with a fork. Use a food thermometer for meat, because you can't tell it's done by its color or texture.",
+          "cite": ["cdc-safer-food", "cdc-toxo"]
+        }
+      ]
+    },
+    {
+      "heading": "Limit (US)",
+      "region": "us",
+      "tone": "caution",
+      "items": [
+        {
+          "title": "Caffeine: under 200 mg a day",
+          "text": "One or two small cups of coffee or tea a day is fine, but keep caffeine under 200 mg a day. ACOG advises the same limit, out of caution, because higher intakes have been linked to pregnancy loss and slower growth in the womb.",
+          "cite": ["medlineplus-caffeine", "jama-caffeine"]
+        },
+        {
+          "title": "Fish from the FDA Good Choices list",
+          "text": "The FDA sorts fish by their mercury levels. If you choose fish from its Good Choices list, such as halibut, snapper, grouper, mahi mahi or albacore tuna, have 1 serving a week instead of 2 to 3 servings from the Best Choices list.",
+          "cite": ["fda-fish"]
+        },
+        {
+          "title": "Fish caught by family or friends",
+          "text": "Check local fish advisories first. If there is no advisory, have only one serving and no other fish that week.",
+          "cite": ["fda-fish"]
+        }
+      ]
+    },
+    {
+      "heading": "Avoid or take care (US)",
+      "region": "us",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Alcohol",
+          "text": "CDC says there is no known safe amount of alcohol in pregnancy or while trying to get pregnant, and no safe time to drink. All types can be harmful, including wine and beer. Alcohol can cause lifelong conditions called fetal alcohol spectrum disorders.",
+          "cite": ["cdc-alcohol"]
+        },
+        {
+          "title": "High-mercury fish",
+          "text": "The FDA lists king mackerel, marlin, orange roughy, shark, swordfish, tilefish from the Gulf of Mexico and bigeye tuna as fish to avoid, because they have the highest mercury levels.",
+          "cite": ["fda-fish", "cdc-safer-food"]
+        },
+        {
+          "title": "Raw or undercooked meat and poultry",
+          "text": "Cook all poultry to 165°F, whole cuts of beef, veal, lamb and pork to 145°F with a 3-minute rest, and ground meat to 160°F. This also lowers the risk of toxoplasmosis.",
+          "cite": ["cdc-safer-food", "cdc-toxo"]
+        },
+        {
+          "title": "Raw or runny eggs, and raw dough",
+          "text": "Avoid raw or runny eggs and foods made with them, such as Caesar dressing and homemade eggnog. Raw cookie dough or batter is risky too, because of raw eggs and raw flour. Use pasteurized eggs in foods that won't be cooked.",
+          "cite": ["cdc-safer-food"]
+        },
+        {
+          "title": "Raw or undercooked fish and shellfish",
+          "text": "This includes sushi, sashimi, ceviche and raw oysters, mussels and clams. Skip refrigerated smoked seafood unless it's cooked in a dish. Cook fish to 145°F, and cook shellfish until the shells open.",
+          "cite": ["cdc-safer-food", "cdc-toxo", "cdc-listeria"]
+        },
+        {
+          "title": "Unpasteurized milk, juice and raw-milk cheese",
+          "text": "Choose pasteurized milk, yogurt, ice cream and cheese. Avoid unheated queso fresco-type cheeses even when pasteurized, because of listeria. Heating them to 165°F or until steaming hot makes them safer. Boil unpasteurized juice or cider for at least 1 minute.",
+          "cite": ["cdc-listeria", "cdc-safer-food"]
+        },
+        {
+          "title": "Unheated deli meat, hot dogs and pâté",
+          "text": "These can carry listeria. Heat deli meat, cold cuts, hot dogs and fermented or dry sausages to 165°F or until steaming hot. Choose pâté or meat spreads in sealed containers that don't need to be refrigerated before opening.",
+          "cite": ["cdc-listeria", "cdc-safer-food"]
+        },
+        {
+          "title": "Raw sprouts, cut melon, deli salads and unwashed produce",
+          "text": "Cook sprouts until steaming hot. Don't leave cut melon out for more than 2 hours, or keep it in the fridge for more than a week. Make deli salads at home instead of buying them premade, and wash fruits and vegetables.",
+          "cite": ["cdc-listeria", "cdc-safer-food"]
+        }
+      ]
+    },
+    {
+      "heading": "Enjoy (UK)",
+      "region": "uk",
+      "tone": "good",
+      "items": [
+        {
+          "title": "A varied, balanced diet",
+          "text": "You do not need a special diet. Aim for at least 5 portions of fruit and vegetables a day, wholegrain starchy foods, protein such as beans, fish, eggs and lean meat, and dairy or unsweetened, calcium-fortified alternatives.",
+          "cite": ["nhs-diet"]
+        },
+        {
+          "title": "Fish twice a week",
+          "text": "The NHS suggests 2 portions of fish a week, one of them oily, such as salmon, sardines or mackerel.",
+          "cite": ["nhs-diet"]
+        },
+        {
+          "title": "Folic acid, 400 micrograms a day",
+          "text": "Take it while trying to get pregnant, ideally from 3 months before, or as soon as you find out, and keep going for the first 12 weeks. Some people need a higher 5 mg dose from a GP, such as those with diabetes or a family history of neural tube defects.",
+          "cite": ["nhs-vitamins"]
+        },
+        {
+          "title": "Vitamin D, 10 micrograms a day",
+          "text": "Take it from early October to late March. Take it all year if you usually cover most of your skin outside or spend a lot of time indoors, and consider it all year if you have black or brown skin.",
+          "cite": ["nhs-vitamins"]
+        },
+        {
+          "title": "Iron",
+          "text": "Your iron levels are checked at your booking appointment and at around 28 weeks. If you do not have enough iron, your GP or midwife will recommend iron supplements.",
+          "cite": ["nhs-vitamins"]
+        },
+        {
+          "title": "No need to eat for two",
+          "text": "You'll probably feel hungrier than usual, but you do not need to eat for 2, even if you're expecting twins or triplets.",
+          "cite": ["nhs-diet"]
+        }
+      ]
+    },
+    {
+      "heading": "Limit or take care (UK)",
+      "region": "uk",
+      "tone": "caution",
+      "items": [
+        {
+          "title": "Caffeine: no more than 200 mg a day",
+          "text": "A cup of instant coffee has about 100 mg, a cup of tea 75 mg, a can of cola 40 mg and a 250 ml can of energy drink 80 mg. Filter and coffee-shop coffee can have more. Too much caffeine is linked to a higher chance of miscarriage and stillbirth.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Tuna",
+          "text": "Have no more than 4 cans or 2 tuna steaks a week, because tuna can contain pollutants, including mercury.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Oily fish",
+          "text": "Oily fish such as salmon, trout, mackerel, sardines and herring can contain pollutants, so have no more than 2 portions a week.",
+          "cite": ["nhs-foods-avoid", "nhs-diet"]
+        },
+        {
+          "title": "Herbal teas",
+          "text": "There is not much research on herbal teas in pregnancy, so have no more than 4 cups a day of teas like peppermint and chamomile.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Soft mold-ripened and blue cheeses",
+          "text": "Brie, camembert, chèvre, Danish blue, gorgonzola and roquefort are safe only if cooked until steaming hot, pasteurized or not. Hard cheeses like cheddar and parmesan are fine, and so are pasteurized soft cheeses like mozzarella, feta and cottage cheese.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Cured and cold cooked meats, and pâté",
+          "text": "Cook cured meats such as salami, pepperoni, chorizo and prosciutto until steaming hot. Keep cold cooked meats like ham, and meat or vegetable pâté, chilled and eat them before the use-by date.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Smoked fish and ready-to-eat prawns",
+          "text": "Cold-smoked or cured fish, like smoked salmon, and cold ready-to-eat prawns should be cooked until steaming hot.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Pre-packed sandwiches, salads and cut fruit",
+          "text": "Keep pre-packed sandwiches and salads, and pre-cut fruit like melon, chilled and eat them before the use-by date. Wash salad vegetables well, and cook enoki mushrooms thoroughly.",
+          "cite": ["nhs-foods-avoid"]
+        }
+      ]
+    },
+    {
+      "heading": "Avoid (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Alcohol",
+          "text": "The NHS says it is safest to avoid alcohol, because drinking in pregnancy can cause long-term harm to your baby.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Liver and liver products",
+          "text": "Liver and foods containing liver, such as liver pâté, are high in vitamin A, which can harm your baby.",
+          "cite": ["nhs-foods-avoid", "nhs-vitamins"]
+        },
+        {
+          "title": "Vitamin A supplements and cod liver oil",
+          "text": "Do not take them. Too much vitamin A (retinol) can harm your baby's development, so check supplement labels.",
+          "cite": ["nhs-vitamins"]
+        },
+        {
+          "title": "Too much vitamin D",
+          "text": "Do not take more than 100 micrograms of vitamin D a day, as it could be harmful.",
+          "cite": ["nhs-vitamins"]
+        },
+        {
+          "title": "Unpasteurized milk and dairy",
+          "text": "Avoid unpasteurized milk, cream, yogurt, butter and ice cream. They can carry listeria, which can cause miscarriage or stillbirth, or make a newborn very unwell.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Raw or undercooked meat",
+          "text": "There is a small risk of toxoplasmosis, which can cause miscarriage. Cook chicken, turkey, duck, pork and lamb, and ground meat, burgers and sausages, until there is no pink or blood. Steaks and cutlets of beef or lamb are fine if thoroughly cooked on the outside.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Game meats",
+          "text": "Goose, partridge, pheasant and venison may contain lead, which can harm your baby.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Raw or runny eggs, unless British Lion or Laid in Britain",
+          "text": "Hen eggs with the red British Lion stamp or the Laid in Britain logo can be eaten raw or runny. Other hen eggs, and duck, goose and quail eggs, should be well cooked. Salmonella is unlikely to harm your baby, but it can make you seriously unwell.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Raw fish and shellfish, and sushi made with them",
+          "text": "Raw shellfish can cause food poisoning. Avoid sushi made with raw fish, even if the fish was frozen first, or with raw shellfish. Sushi made with cooked fish or shellfish is fine.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "Shark, swordfish and marlin",
+          "text": "The NHS says to avoid these fish when you're pregnant or planning a pregnancy.",
+          "cite": ["nhs-foods-avoid", "nhs-diet"]
+        },
+        {
+          "title": "Herbal teas with licorice root",
+          "text": "Licorice root may harm your baby's development, so it is safest to avoid it.",
+          "cite": ["nhs-foods-avoid"]
+        }
+      ]
+    },
+    {
+      "heading": "If you've already eaten something on the list (UK)",
+      "region": "uk",
+      "tone": "info",
+      "items": [
+        {
+          "title": "A small amount is unlikely to matter",
+          "text": "If you had a small amount and did not get ill, it is unlikely to affect your baby. Talk to your midwife or GP if you're worried.",
+          "cite": ["nhs-foods-avoid"]
+        },
+        {
+          "title": "When to get help from 111",
+          "text": "Contact 111 if you feel unwell after eating or drinking something to avoid, have had food poisoning symptoms like vomiting and diarrhea for more than 48 hours, or have symptoms of listeriosis or toxoplasmosis.",
+          "cite": ["nhs-foods-avoid"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "fda-fish": {
+      "publisher": "FDA",
+      "title": "Advice about Eating Fish | FDA",
+      "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish"
+    },
+    "cdc-folic": {
+      "publisher": "CDC",
+      "title": "About Folic Acid | Folic Acid | CDC",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "cdc-safer-food": {
+      "publisher": "CDC",
+      "title": "Safer Food Choices for Pregnant Women | Food Safety | CDC",
+      "url": "https://www.cdc.gov/food-safety/foods/pregnant-people.html"
+    },
+    "cdc-listeria": {
+      "publisher": "CDC",
+      "title": "Preventing Listeria Infection | Listeria Infection | CDC",
+      "url": "https://www.cdc.gov/listeria/prevention/index.html"
+    },
+    "cdc-toxo": {
+      "publisher": "CDC",
+      "title": "Preventing Toxoplasmosis | Parasites - Toxoplasmosis (Toxoplasma infection) | CDC",
+      "url": "https://www.cdc.gov/toxoplasmosis/prevention/index.html"
+    },
+    "cdc-alcohol": {
+      "publisher": "CDC",
+      "title": "About Alcohol Use During Pregnancy | Alcohol and Pregnancy | CDC",
+      "url": "https://www.cdc.gov/alcohol-pregnancy/about/index.html"
+    },
+    "medlineplus-caffeine": {
+      "publisher": "NIH",
+      "title": "Caffeine in the diet: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/002445.htm"
+    },
+    "jama-caffeine": {
+      "publisher": "Journal",
+      "title": "Assessment of Caffeine Consumption and Maternal Cardiometabolic Pregnancy Complications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576579"
+    },
+    "nhs-foods-avoid": {
+      "publisher": "NHS",
+      "title": "Foods to avoid in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-vitamins": {
+      "publisher": "NHS",
+      "title": "Pregnancy vitamins and supplements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/pregnancy-vitamins-and-supplements/"
+    }
+  }
+}

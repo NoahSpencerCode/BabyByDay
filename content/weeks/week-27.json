@@ -1,0 +1,122 @@
+{
+  "week": 27,
+  "title": "The last week of the second trimester",
+  "highlight": {
+    "text": "Your baby's lungs and other organs are maturing, and they are storing more fat. The third trimester starts next week.",
+    "cite": [
+      "nhs-w27"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's lungs and other organs are maturing as they get ready for life outside the womb.",
+      "cite": [
+        "nhs-w27"
+      ]
+    },
+    {
+      "text": "They are gaining fat as they grow.",
+      "cite": [
+        "nhs-w27"
+      ]
+    },
+    {
+      "text": "Their eyes can open now, and they are learning to blink.",
+      "cite": [
+        "nhs-w26"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may feel bloated or constipated, because your growing baby presses on your stomach and because of the hormone progesterone.",
+      "cite": [
+        "nhs-w27"
+      ]
+    },
+    {
+      "text": "Sleeping on either side is better than sleeping on your back. Support your bump with a pillow and put another pillow between your legs.",
+      "cite": [
+        "nhs-w27"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Bloating and constipation",
+      "helps": {
+        "text": "Drink plenty of water and choose high-fiber foods such as whole-wheat pasta and whole-wheat bread, plus fresh fruit and vegetables.",
+        "cite": [
+          "nhs-w27"
+        ]
+      }
+    },
+    {
+      "name": "Trouble sleeping",
+      "helps": {
+        "text": "Sleep on your side with your knees bent and a pillow between your legs. If you roll onto your back, just roll back onto your side.",
+        "cite": [
+          "nhs-w27"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Fresh fruit and vegetables, high-fiber foods such as whole-wheat pasta and bread, and plenty of water can ease constipation.",
+      "cite": [
+        "nhs-w27"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "The CDC recommends the whooping cough vaccine (Tdap) during weeks 27 to 36 of every pregnancy, ideally early in that window. The antibodies you make pass to your baby and give them some early protection.",
+        "cite": [
+          "cdc-vaccines"
+        ]
+      }
+    ],
+    "uk": []
+  },
+  "todo": [
+    "Start going to sleep on your side",
+    "US: ask your provider about the Tdap vaccine",
+    "Planning a flight? Check your airline's cut-off",
+    "Think about where you'd like to give birth"
+  ],
+  "myth": {
+    "myth": "You can't fly after 28 weeks",
+    "fact": {
+      "text": "Flying after 28 weeks is possible, but airlines may ask for a letter from your midwife or doctor confirming your due date and that you're not at risk of complications. Each airline sets its own cut-off, so check before you book, and talk to your midwife or doctor first if you have any complications.",
+      "cite": [
+        "nhs-travel",
+        "nhs-w27"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-vaccines": {
+      "publisher": "CDC",
+      "title": "Vaccine Recommendations Before, During, and After Pregnancy | Pregnancy & Vaccines | CDC",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/recommended-vaccines/index.html"
+    },
+    "nhs-travel": {
+      "publisher": "NHS",
+      "title": "Travelling in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/travelling/"
+    },
+    "nhs-w26": {
+      "publisher": "NHS",
+      "title": "26 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-26/"
+    },
+    "nhs-w27": {
+      "publisher": "NHS",
+      "title": "27 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-27/"
+    }
+  }
+}

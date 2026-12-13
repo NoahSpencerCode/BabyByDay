@@ -1,0 +1,105 @@
+{
+  "week": 19,
+  "title": "Teeth under the gums and loose ligaments",
+  "highlight": {
+    "text": "Your baby is steadily growing, and their adult teeth are starting to form behind the first set.",
+    "cite": [
+      "nhs-w19"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's adult teeth are starting to form behind the first set. Your baby is steadily gaining weight.",
+      "cite": [
+        "nhs-w19"
+      ]
+    },
+    {
+      "text": "You may soon recognize your baby's movements. At first they can feel like bubbling or gas.",
+      "cite": [
+        "nhs-w19"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "The hormone relaxin loosens your ligaments, so your back, knees and ankles have less support than usual. Some exercise, such as running, may start to feel uncomfortable.",
+      "cite": [
+        "nhs-w19"
+      ]
+    },
+    {
+      "text": "Sleep on your side, support your bump with pillows, and try a pillow between your knees.",
+      "cite": [
+        "nhs-w19"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tiredness and trouble sleeping",
+      "helps": {
+        "text": "Sleep on your side with pillows supporting your bump and between your knees. A bedtime routine of meditation and gentle stretches may also help.",
+        "cite": [
+          "nhs-w19"
+        ]
+      }
+    },
+    {
+      "name": "Aching back, knees and ankles",
+      "helps": {
+        "text": "Loosened ligaments give your joints less support, so use pillows to support aching muscles. Trust your instincts and share any worries with your midwife or doctor.",
+        "cite": [
+          "nhs-w19"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Advice on extra calories differs. The NHS says you don't need any until the third trimester, which starts at week 28, while the CDC suggests about 340 extra a day in the second trimester. Either way, aim for a varied diet with plenty of fruit and vegetables.",
+      "cite": [
+        "nhs-w19",
+        "cdc-weight"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Put a pillow between your knees tonight",
+    "Try a gentle stretch before bed",
+    "Start gentle pelvic floor exercises",
+    "Mention any pelvic pain to your midwife or doctor"
+  ],
+  "myth": {
+    "myth": "Pelvic pain in pregnancy is something you just have to put up with",
+    "fact": {
+      "text": "Pelvic pain in pregnancy isn't harmful to your baby, but you don't have to just put up with it. Treatment such as physical therapy can help, so tell your midwife or doctor, especially if it makes moving around hard.",
+      "cite": [
+        "nhs-pelvic",
+        "nhs-w19"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-weight": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "nhs-pelvic": {
+      "publisher": "NHS",
+      "title": "Pelvic pain in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/pelvic-pain/"
+    },
+    "nhs-w19": {
+      "publisher": "NHS",
+      "title": "19 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-19/"
+    }
+  }
+}

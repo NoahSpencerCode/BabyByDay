@@ -1,0 +1,140 @@
+{
+  "week": 10,
+  "title": "Moving on the scan",
+  "highlight": {
+    "text": "Your baby is making jerky movements that can be seen on a scan, and the tiny heart is beating very fast.",
+    "cite": [
+      "nhs-week-10"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby makes jerky movements that can be seen on a scan.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    },
+    {
+      "text": "The heart beats about 180 times a minute, about 3 times as fast as yours.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    },
+    {
+      "text": "The ears, upper lip and two little nostrils are taking shape.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    },
+    {
+      "text": "The head is still big for the body, but the face looks more in proportion.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your uterus is about the size of a large orange. The hormone progesterone relaxes the muscles of your digestive tract, which can cause heartburn, bloating and burping.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Bloating and heartburn",
+      "helps": {
+        "text": "Eat about 6 small meals a day, avoid eating late at night, eat slowly, and go easy on rich, spicy or fatty foods. If heartburn keeps bothering you, ask your midwife or doctor about medicines that can help.",
+        "cite": [
+          "nhs-week-10",
+          "medline-common"
+        ]
+      }
+    },
+    {
+      "name": "Spotting",
+      "helps": {
+        "text": "Light spotting can happen, but contact your midwife or doctor about any bleeding. Get emergency help if bleeding is heavy, or comes with severe belly pain, shoulder pain, or feeling faint or dizzy.",
+        "cite": [
+          "nhs-week-10",
+          "nhs-bleeding",
+          "medline-bleeding"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Eating about 6 small meals a day and avoiding late-night meals can ease bloating and heartburn.",
+      "cite": [
+        "nhs-week-10"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "Cell-free DNA screening, a blood test that checks for some chromosome conditions, can be done from 10 weeks. Screening shows the chance of a condition; it doesn't diagnose it.",
+        "cite": [
+          "nichd-tests",
+          "medline-first"
+        ]
+      }
+    ],
+    "uk": []
+  },
+  "todo": [
+    "Eat small meals and avoid large ones late at night",
+    "Ask your provider about screening options",
+    "Take a short walk after meals"
+  ],
+  "myth": {
+    "myth": "You should stop exercising when you're pregnant",
+    "fact": {
+      "text": "Unless you have a medical reason not to, you can keep exercising or start. US and UK advice is to aim for 150 minutes a week. If that's too much, start with 10 minutes a day, such as a brisk walk, and listen to your body.",
+      "cite": [
+        "cdc-activity",
+        "nhs-week-10"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-activity": {
+      "publisher": "CDC",
+      "title": "Pregnant & Postpartum Activity: An Overview",
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html"
+    },
+    "medline-bleeding": {
+      "publisher": "NIH",
+      "title": "Vaginal bleeding in pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/003264.htm"
+    },
+    "medline-common": {
+      "publisher": "NIH",
+      "title": "Common symptoms during pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000583.htm"
+    },
+    "medline-first": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your first trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000544.htm"
+    },
+    "nhs-bleeding": {
+      "publisher": "NHS",
+      "title": "Vaginal bleeding in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+    },
+    "nhs-week-10": {
+      "publisher": "NHS",
+      "title": "10 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/"
+    },
+    "nichd-tests": {
+      "publisher": "NIH",
+      "title": "What tests might I need during pregnancy?",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/tests-needed"
+    }
+  }
+}

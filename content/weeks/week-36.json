@@ -1,0 +1,148 @@
+{
+  "week": 36,
+  "title": "Checking your baby's position",
+  "highlight": {
+    "text": "Your appointment this week is a priority. It checks your blood pressure, urine and bump size, and how your baby is lying.",
+    "cite": [
+      "nhs-week-36",
+      "nhs-appointments"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's lungs are probably mature enough to breathe without help.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    },
+    {
+      "text": "They can suck and digest breast milk.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your baby may already be head down and engaged in your pelvis. That means they're in position for labor, but labor could still be weeks away.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    },
+    {
+      "text": "Leaking a little urine when you laugh or cough is common, because your pelvic floor muscles relax to prepare for birth.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Leaking urine",
+      "helps": {
+        "text": "Maternity pads and pelvic floor exercises can help. If you can't tell whether it's urine or your waters breaking, call your midwife, doctor or maternity unit straight away.",
+        "cite": [
+          "nhs-week-36",
+          "nhs-labour-signs"
+        ]
+      }
+    },
+    {
+      "name": "Painless tightenings",
+      "helps": {
+        "text": "Braxton Hicks contractions are practice contractions and shouldn't hurt. If they become painful or regular, call your midwife, doctor or maternity unit straight away, as before 37 weeks this can be a sign of early labor.",
+        "cite": [
+          "nhs-week-36",
+          "nhs-premature"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. For the third trimester, the NHS says you may need about 200 extra calories a day, and the CDC in the US suggests about 450.",
+      "cite": [
+        "nhs-week-36",
+        "cdc-weight-gain"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "Group B strep screening is done at 36 or 37 weeks of each pregnancy, with a simple swab of the vagina and rectum that doesn't hurt. If you test positive, you'll get antibiotics during labor to help protect your baby.",
+        "cite": [
+          "cdc-gbs"
+        ]
+      },
+      {
+        "text": "From 36 weeks until birth, visits are usually weekly for a healthy pregnancy.",
+        "cite": [
+          "nichd-visits"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "At your 36-week appointment, your midwife will feel your bump to check your baby's position. If your baby isn't head down, you may be offered external cephalic version (ECV), where a doctor or midwife gently presses on your bump to help them turn. It works about half the time.",
+        "cite": [
+          "nhs-appointments",
+          "nhs-week-36"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Pack your bag, and keep your notes and important phone numbers handy.",
+    "Ask what help you can get with feeding in the first days.",
+    "Ask what group B strep means for you.",
+    "If your baby isn't head down, ask about turning options."
+  ],
+  "myth": {
+    "myth": "Small breasts can't make enough milk",
+    "fact": {
+      "text": "Breast size doesn't affect your ability to breastfeed.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-gbs": {
+      "publisher": "CDC",
+      "title": "Screening for Group B Strep Bacteria | Group B Strep | CDC",
+      "url": "https://www.cdc.gov/group-b-strep/testing/index.html"
+    },
+    "cdc-weight-gain": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-premature": {
+      "publisher": "NHS",
+      "title": "Premature labour and birth - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+    },
+    "nhs-week-36": {
+      "publisher": "NHS",
+      "title": "36 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/"
+    },
+    "nichd-visits": {
+      "publisher": "NIH",
+      "title": "What happens during prenatal visits? | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/prenatal-visits"
+    }
+  }
+}

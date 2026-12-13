@@ -1,0 +1,121 @@
+{
+  "week": 9,
+  "title": "A face takes shape",
+  "highlight": {
+    "text": "Your baby's face is becoming easier to recognize. There are eyelids, a small mouth and even a tongue with tiny taste buds.",
+    "cite": [
+      "nhs-week-9"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The heart, brain, lungs, kidneys and gut are all developing.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    },
+    {
+      "text": "The hands and feet are developing, but the fingers and toes aren't fully formed yet.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    },
+    {
+      "text": "Bones are starting to form.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your pregnancy hormones are high. The hormone hCG peaks around now, and estrogen and progesterone help increase the blood supply to your uterus.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    },
+    {
+      "text": "Some people describe this time as an emotional rollercoaster. Get plenty of rest, and accept offers of help.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Nausea",
+      "helps": {
+        "text": "Eating little and often keeps your blood sugar steady, which can ease morning sickness. Call your midwife or doctor if you can't keep food or fluids down for 24 hours.",
+        "cite": [
+          "nhs-week-9",
+          "nhs-sickness"
+        ]
+      }
+    },
+    {
+      "name": "Emotional ups and downs",
+      "helps": {
+        "text": "If you're feeling anxious or low, talk to your midwife or doctor. You could also share your worries with your partner, friends or family.",
+        "cite": [
+          "nhs-week-9"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Snack ideas from the NHS include hummus with carrot sticks, or pita bread with grated cheese. Eating little and often may ease morning sickness.",
+      "cite": [
+        "nhs-week-9"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Keep easy snacks within reach",
+    "Tell someone how you are feeling",
+    "Choose cooked fish, and skip shark, swordfish and marlin"
+  ],
+  "myth": {
+    "myth": "Pregnant people shouldn't eat fish",
+    "fact": {
+      "text": "Fish is good for you in pregnancy. Choose cooked fish and shellfish, and avoid shark, swordfish and marlin, which are high in mercury. The UK limits tuna and oily fish, and the US suggests 2 to 3 servings a week of lower-mercury fish.",
+      "cite": [
+        "nhs-foods",
+        "nhs-diet",
+        "fda-fish"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "fda-fish": {
+      "publisher": "FDA",
+      "title": "Advice about Eating Fish",
+      "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-foods": {
+      "publisher": "NHS",
+      "title": "Foods to avoid in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    "nhs-sickness": {
+      "publisher": "NHS",
+      "title": "Vomiting and morning sickness",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+    },
+    "nhs-week-9": {
+      "publisher": "NHS",
+      "title": "9 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-9/"
+    }
+  }
+}

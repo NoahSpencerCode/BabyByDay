@@ -1,0 +1,271 @@
+{
+  "id": "loss-support",
+  "title": "If your pregnancy has ended",
+  "summary": "Gentle information for after a miscarriage, ectopic pregnancy, termination for medical reasons, or stillbirth: caring for your body, getting urgent help, and finding people who understand.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "Grief is normal",
+      "tone": "info",
+      "intro": {
+        "text": "We are so sorry. There is no right or wrong way to feel, and coming to terms with a loss can take time. Your feelings, and your partner's, matter.",
+        "cite": ["nhs-stillbirth", "nhs-miscarriage"]
+      },
+      "items": [
+        {
+          "title": "For you",
+          "text": "Many people feel a mix of emotions, including feeling anxious and upset. It can take longer to recover emotionally than physically, and after an ectopic pregnancy these feelings can last several months.",
+          "cite": ["nhs-miscarriage", "nhs-ectopic"],
+          "call": {
+            "text": "Talk to your midwife or doctor if your sadness does not go away or gets worse, or if you feel depressed or unable to cope. You can ask your doctor or pregnancy unit about counseling.",
+            "cite": ["medline-miscarriage", "medline-stillborn", "nhs-miscarriage"]
+          }
+        },
+        {
+          "title": "For partners",
+          "text": "Partners may feel sad too, and support is available for them as well. Give yourselves time to grieve.",
+          "cite": ["medline-miscarriage", "nhs-miscarriage", "nhs-ectopic"]
+        },
+        {
+          "title": "Talking helps",
+          "text": "Talking with family and friends, joining a support group, or keeping a journal can help you express grief. Eating and sleeping well helps your body stay strong, and talking with your provider or a counselor may help too.",
+          "cite": ["medline-stillborn"]
+        }
+      ]
+    },
+    {
+      "heading": "Miscarriage",
+      "tone": "info",
+      "items": [
+        {
+          "title": "Recovering physically",
+          "text": "You may feel physically better after a few days or weeks, but it can take longer. The NHS says you may have belly pain for a few days and bleeding or spotting for up to 2 weeks. Rest when you need to.",
+          "cite": ["nhs-miscarriage", "nhs-miscarriage-what-happens"]
+        },
+        {
+          "title": "Your next period",
+          "text": "The NHS says it can take up to 8 weeks for your period to come back. In the US, MedlinePlus says your cycle usually returns within 4 to 6 weeks and suggests waiting one normal cycle before trying to get pregnant again.",
+          "cite": ["nhs-miscarriage-what-happens", "medline-miscarriage"]
+        },
+        {
+          "title": "Sex and trying again",
+          "text": "The NHS advises waiting until your symptoms have gone before having sex, because of the risk of infection, and says you can try again when you feel ready. Most people who have had a miscarriage go on to have a successful pregnancy.",
+          "cite": ["nhs-miscarriage-what-happens", "nhs-miscarriage", "medline-miscarriage"]
+        }
+      ]
+    },
+    {
+      "heading": "Ectopic pregnancy",
+      "tone": "info",
+      "items": [
+        {
+          "title": "What happens",
+          "text": "In an ectopic pregnancy, the pregnancy grows outside the womb, usually in a fallopian tube, and sadly it cannot continue. Treatment may be careful monitoring, a medicine, or keyhole surgery. If it ruptures, emergency medical help is needed.",
+          "cite": ["nhs-ectopic", "medline-ectopic"]
+        },
+        {
+          "title": "After treatment",
+          "text": "In the UK, you are usually advised to wait until you have had at least 2 periods before trying again, or at least 3 months if you were treated with the medicine methotrexate.",
+          "cite": ["nhs-ectopic"]
+        },
+        {
+          "title": "Future pregnancies",
+          "text": "Most people who have had an ectopic pregnancy can get pregnant again, even after losing a tube. Another ectopic pregnancy is more likely, though the NHS says the risk is still small.",
+          "cite": ["nhs-ectopic", "medline-ectopic"],
+          "call": {
+            "text": "If you become pregnant again, tell your doctor or midwife as soon as possible so early scans can check everything is OK.",
+            "cite": ["nhs-ectopic"]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Termination for medical reasons",
+      "tone": "info",
+      "intro": {
+        "text": "If tests show your baby has a serious condition, it can help to find out as much as you can from your doctor. Some people decide to end the pregnancy, and some choose to continue and prepare for their baby's needs.",
+        "cite": ["nhs-termination-fetal-anomaly"]
+      },
+      "items": [
+        {
+          "title": "Your care",
+          "text": "There are two main methods, medical and surgical, and you should be offered a choice whenever possible. You are likely to have bleeding and cramping for several days afterward.",
+          "cite": ["nhs-termination-fetal-anomaly"],
+          "call": {
+            "text": "Your hospital can give you a 24-hour number to call. Get urgent medical advice if pain or bleeding does not get better within a few days, or if you have signs of infection such as a high temperature, flu-like feelings, or unusual discharge.",
+            "cite": ["nhs-abortion-recovery"]
+          }
+        },
+        {
+          "title": "Your choices",
+          "text": "Talking can help, and so can connecting with people who have had a similar experience. With a medical termination, you can think beforehand about whether you want to see or hold your baby or have a photograph. You may also want to think about a burial or cremation.",
+          "cite": ["nhs-termination-fetal-anomaly"]
+        }
+      ]
+    },
+    {
+      "heading": "Stillbirth",
+      "tone": "info",
+      "items": [
+        {
+          "title": "What happens",
+          "text": "In the UK, a stillbirth is when a baby is born dead after 24 completed weeks of pregnancy. In the US, MedlinePlus describes it as a baby dying in the womb in the last 20 weeks of pregnancy. You may be able to wait for labor to start naturally, or labor may be induced.",
+          "cite": ["nhs-stillbirth", "medline-stillborn"]
+        },
+        {
+          "title": "Making memories and decisions",
+          "text": "You may be offered the chance to hold your baby or take photographs, and tests to find out why your baby died. In the UK, a specialist midwife can talk this through with you, including registering the birth. There is no right or wrong way to respond.",
+          "cite": ["nhs-stillbirth"]
+        },
+        {
+          "title": "Tests and caring for your body",
+          "text": "After the birth, your provider will look at the placenta, your baby, and the cord, and may ask your permission for more tests to look for a cause. Try to eat and sleep well so your body stays strong.",
+          "cite": ["medline-stillborn"],
+          "call": {
+            "text": "Call your provider if you have a fever or heavy bleeding, feel sick, throw up, or have diarrhea or belly pain. Tell them too if you feel depressed or like you cannot cope.",
+            "cite": ["medline-stillborn"]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "When to get help urgently (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Call 999",
+          "text": "Call 999 if you are pregnant and bleeding, and you have severe belly pain or pain in your shoulder, feel sick, faint, or dizzy, or the bleeding is heavy, soaking a pad soon after you put it on.",
+          "cite": ["nhs-miscarriage"]
+        },
+        {
+          "title": "Sudden, sharp belly pain",
+          "text": "Sudden, sharp, intense belly pain, together with feeling very dizzy or fainting, feeling sick, or looking very pale, can mean an ectopic pregnancy has ruptured. Call 999 or go to A&E straight away.",
+          "cite": ["nhs-ectopic"]
+        },
+        {
+          "title": "Light bleeding or unusual discharge",
+          "text": "For light bleeding or spotting, unusual discharge, or fluid leaking from your vagina, get urgent advice from your maternity unit, or an early pregnancy unit if you are under 20 weeks. If you cannot reach them, call NHS 111.",
+          "cite": ["nhs-miscarriage"]
+        }
+      ]
+    },
+    {
+      "heading": "When to get help urgently (US)",
+      "region": "us",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Signs of infection",
+          "text": "After a miscarriage, a fever, vaginal bleeding that does not stop, cramping, or foul-smelling discharge can be signs of infection, which needs medical attention right away.",
+          "cite": ["medline-miscarriage"]
+        },
+        {
+          "title": "Possible ectopic pregnancy",
+          "text": "Fainting or feeling faint, shoulder pain, intense pressure in your rectum, or severe, sharp, sudden pain low in your belly can mean an ectopic pregnancy has ruptured. This needs emergency medical help.",
+          "cite": ["medline-ectopic"]
+        },
+        {
+          "title": "Bleeding while pregnant",
+          "text": "Treat any vaginal bleeding in pregnancy, with or without cramping, as a potential emergency and contact your provider right away. If tissue or clot-like material passes, collect it and bring it to your provider.",
+          "cite": ["medline-bleeding", "medline-miscarriage"]
+        }
+      ]
+    },
+    {
+      "heading": "Support in the US",
+      "region": "us",
+      "tone": "good",
+      "intro": {
+        "text": "These organizations support people and families after the loss of a pregnancy or baby. Check their sites for current hours.",
+        "cite": ["share-home", "psi-loss-group"]
+      },
+      "items": [
+        {
+          "title": "Share Pregnancy & Infant Loss Support",
+          "text": "Share has supported families since 1977 after the death of a baby during pregnancy, at birth, or in early infancy. Call 1-800-821-6819 or email info@nationalshare.org. It offers peer support, support groups in person and online, and online chats.",
+          "cite": ["share-home"]
+        },
+        {
+          "title": "March of Dimes",
+          "text": "Its free booklet, From Hurt to Healing, can help you understand and cope with grief after a miscarriage, stillbirth, or the death of a baby. You can request a copy on the March of Dimes website.",
+          "cite": ["marchofdimes-booklet"]
+        },
+        {
+          "title": "Postpartum Support International",
+          "text": "PSI runs free online support groups for parents after miscarriage, ectopic pregnancy, stillbirth, or early infant loss. You register online, and questions go to groups@postpartum.net. For its HelpLine, call 1-800-944-4773 or text 800-944-4773 (Spanish text: 971-203-7773) and leave a confidential message, and a trained volunteer will get back to you.",
+          "cite": ["psi-loss-group", "psi-helpline"]
+        },
+        {
+          "title": "988 Suicide & Crisis Lifeline",
+          "text": "If you are struggling or in emotional distress, call or text 988, or chat at 988lifeline.org. It is free, confidential, and open 24 hours a day, every day.",
+          "cite": ["988-lifeline"]
+        }
+      ]
+    },
+    {
+      "heading": "Support in the UK",
+      "region": "uk",
+      "tone": "good",
+      "intro": {
+        "text": "You may be offered counseling, or you can ask your GP or pregnancy unit about it. These charities also offer helplines and support.",
+        "cite": ["nhs-miscarriage"]
+      },
+      "items": [
+        {
+          "title": "Tommy's",
+          "text": "A national pregnancy and baby charity offering advice and support to anyone affected by baby loss. The NHS lists its helpline as 0800 0147 800. Website: tommys.org.",
+          "cite": ["nhs-miscarriage"]
+        },
+        {
+          "title": "Miscarriage UK (formerly the Miscarriage Association)",
+          "text": "Support for anyone affected by miscarriage, ectopic pregnancy, or molar pregnancy, and for the people supporting them. Helpline 0303 003 6464: 9am to 8pm Monday, Wednesday, and Friday, and 9am to 4pm Tuesday and Thursday. Website: miscarriageuk.org.",
+          "cite": ["miscarriageuk-home"]
+        },
+        {
+          "title": "Sands",
+          "text": "Support for anyone affected by pregnancy loss or the death of a baby. Call the free helpline on 0808 164 3332, 10am to 3pm Monday to Friday and 6pm to 9pm Tuesday to Thursday, or email helpline@sands.org.uk. Its online meetings include one for people who ended a pregnancy for medical reasons.",
+          "cite": ["sands-support"]
+        },
+        {
+          "title": "The Ectopic Pregnancy Trust",
+          "text": "Support for anyone affected by ectopic pregnancy, including partners, family, and friends. Its support line, 020 7733 2653, is a call-back service: leave your details and the team will be in touch, usually within 24 to 48 hours on weekdays. It also runs forums and online groups, but it is not an emergency service.",
+          "cite": ["ept-help", "ept-callback"]
+        },
+        {
+          "title": "Antenatal Results and Choices (ARC)",
+          "text": "Impartial information and support before, during, and after screening in pregnancy, including support after a loss. Helpline 020 7713 7486, Monday to Friday, 10am to 5:30pm. Website: arc-uk.org.",
+          "cite": ["arc-home", "nhs-termination-fetal-anomaly"]
+        },
+        {
+          "title": "Samaritans",
+          "text": "If you are struggling to cope, you can call Samaritans free on 116 123, day or night, any day of the year.",
+          "cite": ["samaritans-contact"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "nhs-miscarriage": { "publisher": "NHS", "title": "Miscarriage - NHS", "url": "https://www.nhs.uk/conditions/miscarriage/" },
+    "nhs-miscarriage-what-happens": { "publisher": "NHS", "title": "Miscarriage - What happens - NHS", "url": "https://www.nhs.uk/conditions/miscarriage/what-happens/" },
+    "nhs-ectopic": { "publisher": "NHS", "title": "Ectopic pregnancy - NHS", "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/" },
+    "nhs-stillbirth": { "publisher": "NHS", "title": "Stillbirth - NHS", "url": "https://www.nhs.uk/conditions/stillbirth/" },
+    "nhs-termination-fetal-anomaly": { "publisher": "NHS", "title": "Termination for fetal anomaly - NHS", "url": "https://www.nhs.uk/pregnancy/support/termination-for-fetal-anomaly/" },
+    "nhs-abortion-recovery": { "publisher": "NHS", "title": "Recovery after an abortion - NHS", "url": "https://www.nhs.uk/conditions/abortion/recovery/" },
+    "medline-miscarriage": { "publisher": "NIH", "title": "Miscarriage: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/article/001488.htm" },
+    "medline-ectopic": { "publisher": "NIH", "title": "Ectopic pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/article/000895.htm" },
+    "medline-stillborn": { "publisher": "NIH", "title": "When your baby is stillborn: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000626.htm" },
+    "medline-bleeding": { "publisher": "NIH", "title": "Vaginal bleeding in pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/article/003264.htm" },
+    "share-home": { "publisher": "Charity", "title": "Home - Share Pregnancy & Infant Loss Support", "url": "https://nationalshare.org/" },
+    "marchofdimes-booklet": { "publisher": "Charity", "title": "Bereavement booklet | March of Dimes", "url": "https://www.marchofdimes.org/bereavement-kit-form" },
+    "psi-loss-group": { "publisher": "Charity", "title": "Pregnancy and Infant Loss Support for Parents - Postpartum Support International (PSI)", "url": "https://postpartum.net/group/pregnancy-and-infant-loss-support-for-parents/" },
+    "psi-helpline": { "publisher": "Charity", "title": "Help for Perinatal Individuals | Postpartum Support International (PSI)", "url": "https://www.postpartum.net/get-help/help-for-moms/" },
+    "988-lifeline": { "publisher": "Charity", "title": "988 Lifeline", "url": "https://988lifeline.org/" },
+    "miscarriageuk-home": { "publisher": "Charity", "title": "Miscarriage UK | Because Every Loss Matters", "url": "https://www.miscarriageuk.org/" },
+    "sands-support": { "publisher": "Charity", "title": "How we offer support | Sands", "url": "https://www.sands.org.uk/support" },
+    "ept-help": { "publisher": "Charity", "title": "How We Can Help - The Ectopic Pregnancy Trust", "url": "https://ectopic.org.uk/how-we-can-help" },
+    "ept-callback": { "publisher": "Charity", "title": "Request A Call-Back Or Join A Video Group Session - The Ectopic Pregnancy Trust", "url": "https://ectopic.org.uk/request-a-call-back" },
+    "arc-home": { "publisher": "Charity", "title": "Antenatal Results and Choices (ARC)", "url": "https://www.arc-uk.org/" },
+    "samaritans-contact": { "publisher": "Charity", "title": "Contact Us | Samaritans", "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/" }
+  }
+}

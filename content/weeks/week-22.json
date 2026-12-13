@@ -1,0 +1,101 @@
+{
+  "week": 22,
+  "title": "Practicing breaths and tasting",
+  "highlight": {
+    "text": "Your baby's lungs are developing and they practice breathing. They are also swallowing small amounts of amniotic fluid.",
+    "cite": [
+      "nhs-w22"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's lungs are developing, and they practice breathing in the womb.",
+      "cite": [
+        "nhs-w22"
+      ]
+    },
+    {
+      "text": "They are starting to swallow small amounts of amniotic fluid. This usually stays in the bowel and leaves after birth as a dark, sticky stool called meconium.",
+      "cite": [
+        "nhs-w22"
+      ]
+    },
+    {
+      "text": "Your baby's taste buds are developing. Talking or singing to your bump, or gently stroking it, is part of bonding, and you may feel a little flutter in response.",
+      "cite": [
+        "nhs-w22"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Stretch marks may appear as lines or streaks, usually on your belly, upper thighs or breasts. They are harmless and usually fade after birth.",
+      "cite": [
+        "nhs-w22"
+      ]
+    },
+    {
+      "text": "Hemorrhoids, also called piles, are swellings in or around your bottom. They can cause itching or soreness around the anus and pain when you have a bowel movement.",
+      "cite": [
+        "nhs-w22"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Aches, pains and bleeding",
+      "helps": {
+        "text": "Aches and pains are common, but it can be hard to tell what's serious. If you're unsure, ask your midwife or doctor (in the UK, you can also call NHS 111). For severe pain or vaginal bleeding, call your midwife or doctor straight away.",
+        "cite": [
+          "nhs-w22"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Your baby's taste buds are developing and could be influenced by what you eat, so aim for a healthy diet with lots of fresh fruit and vegetables.",
+      "cite": [
+        "nhs-w22"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Sing or talk to your baby",
+    "Save your midwife's or doctor's number in your phone",
+    "Ask your partner to join childbirth classes",
+    "Plan when you'll tell your employer"
+  ],
+  "myth": {
+    "myth": "Seat belts are dangerous for the baby",
+    "fact": {
+      "text": "Wearing a seat belt is safer for you and your baby: studies show belts lower the risk of harm to both in a crash. Put the lap strap across your pelvis, under your bump rather than over it, and the cross strap between your breasts.",
+      "cite": [
+        "pmc-mvsafety",
+        "nhs-travel"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-travel": {
+      "publisher": "NHS",
+      "title": "Travelling in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/travelling/"
+    },
+    "nhs-w22": {
+      "publisher": "NHS",
+      "title": "22 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-22/"
+    },
+    "pmc-mvsafety": {
+      "publisher": "Journal",
+      "title": "Motor vehicle safety during pregnancy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3662299/"
+    }
+  }
+}

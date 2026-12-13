@@ -1,0 +1,117 @@
+{
+  "week": 13,
+  "title": "Nearly through the first trimester",
+  "highlight": {
+    "text": "Your baby's ovaries or testes have formed inside, and movements are starting to look more deliberate.",
+    "cite": [
+      "nhs-week-13"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The ovaries or testes have formed inside your baby's body.",
+      "cite": [
+        "nhs-week-13"
+      ]
+    },
+    {
+      "text": "Movements are starting to look more deliberate, though you won't feel them for a few more weeks. Some babies suck their thumb.",
+      "cite": [
+        "nhs-week-13"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "As your uterus grows upward and outward, a small bump may start to show. Needing to pee so often should ease as it moves away from your bladder.",
+      "cite": [
+        "nhs-week-13"
+      ]
+    },
+    {
+      "text": "You may feel thirstier than usual, so drink plenty of fluids.",
+      "cite": [
+        "nhs-week-13"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Sore or bleeding gums",
+      "helps": {
+        "text": "Swollen, sore or bleeding gums are common in pregnancy. Brush twice a day with a soft toothbrush, rinse with water after being sick, and see a dentist if your gums bleed or hurt. In the UK, NHS dental care is free in pregnancy.",
+        "cite": [
+          "nhs-week-13",
+          "nhs-gums"
+        ]
+      }
+    },
+    {
+      "name": "Peeing often",
+      "helps": {
+        "text": "This should ease as your uterus moves up and away from your bladder. Tell your midwife or doctor if it hurts when you pee or your pee changes color or smell.",
+        "cite": [
+          "nhs-week-13",
+          "medline-common"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Cook meat thoroughly, and heat cured meats like salami until steaming hot. Avoid unpasteurized milk, and if you have a cat, ask someone else to empty the litter box.",
+      "cite": [
+        "nhs-week-13",
+        "nhs-foods",
+        "cdc-food"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Brush twice a day with a soft toothbrush",
+    "Book a dental checkup",
+    "Let someone else empty the cat litter box"
+  ],
+  "myth": {
+    "myth": "You can't eat any cheese",
+    "fact": {
+      "text": "Many cheeses are fine, including pasteurized hard cheeses like cheddar and pasteurized mozzarella, feta and cottage cheese. Cook soft cheeses like brie, camembert or blue cheese until steaming hot, and avoid unpasteurized soft cheese and queso fresco.",
+      "cite": [
+        "nhs-foods",
+        "cdc-food"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-food": {
+      "publisher": "CDC",
+      "title": "Safer Food Choices for Pregnant Women",
+      "url": "https://www.cdc.gov/food-safety/foods/pregnant-people.html"
+    },
+    "medline-common": {
+      "publisher": "NIH",
+      "title": "Common symptoms during pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000583.htm"
+    },
+    "nhs-foods": {
+      "publisher": "NHS",
+      "title": "Foods to avoid in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    "nhs-gums": {
+      "publisher": "NHS",
+      "title": "Gum disease",
+      "url": "https://www.nhs.uk/conditions/gum-disease/"
+    },
+    "nhs-week-13": {
+      "publisher": "NHS",
+      "title": "13 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-13/"
+    }
+  }
+}

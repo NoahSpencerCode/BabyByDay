@@ -1,0 +1,170 @@
+{
+  "week": 8,
+  "title": "Arms longer than legs",
+  "highlight": {
+    "text": "Your baby is growing very quickly. The arms are now longer than the legs, and the placenta is getting ready to supply nutrients and oxygen.",
+    "cite": [
+      "nhs-week-8"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The arms are getting longer and are now bigger than the legs. The knees, ankles and toes haven't formed yet.",
+      "cite": [
+        "nhs-week-8"
+      ]
+    },
+    {
+      "text": "The placenta is growing branches that will attach it to the wall of your uterus, ready to supply nutrients and oxygen.",
+      "cite": [
+        "nhs-week-8"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your uterus is growing, but you probably won't look pregnant for a few more weeks. You may feel bloated, and your breasts may feel slightly swollen.",
+      "cite": [
+        "nhs-week-8"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Peeing more often",
+      "helps": {
+        "text": "Your growing uterus presses on your bladder. Drink plenty during the day and less in the evening. Tell your midwife or doctor if it hurts when you pee or your pee changes color or smell.",
+        "cite": [
+          "nhs-week-8",
+          "medline-common"
+        ]
+      }
+    },
+    {
+      "name": "Bloating",
+      "helps": {
+        "text": "Eat small meals slowly, sip fluids, and take a short walk after eating. If you have severe stomach pain, see your midwife or doctor as soon as possible.",
+        "cite": [
+          "nhs-week-10",
+          "nhs-week-11"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Try eating 6 small, healthy meals a day. Smaller meals can also help with bloating.",
+      "cite": [
+        "nhs-week-8",
+        "nhs-week-10"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "Your first prenatal visit is often scheduled sometime after 8 weeks. Expect questions about your health, an exam, blood tests and a due date, often checked with an ultrasound.",
+        "cite": [
+          "nichd-visits",
+          "medline-first"
+        ]
+      },
+      {
+        "text": "First-visit blood tests usually include your blood type and Rh factor, a blood count, rubella immunity, and checks for infections such as hepatitis B, HIV and syphilis.",
+        "cite": [
+          "nichd-visits",
+          "medline-first"
+        ]
+      },
+      {
+        "text": "In a healthy pregnancy, prenatal visits are usually monthly until 28 weeks.",
+        "cite": [
+          "nichd-visits"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "Your booking appointment with a midwife is usually between 8 and 12 weeks. It takes about an hour and covers your options and screening tests.",
+        "cite": [
+          "nhs-week-8",
+          "nhs-appointments"
+        ]
+      },
+      {
+        "text": "Early blood tests include sickle cell and thalassemia screening (usually before 10 weeks) and tests for hepatitis B, HIV and syphilis (usually 8 to 12 weeks).",
+        "cite": [
+          "nhs-screening"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Book your first prenatal visit or booking appointment if you haven't yet",
+    "Write down questions for your first visit",
+    "Drink more in the day and less in the evening"
+  ],
+  "myth": {
+    "myth": "You have to cut out caffeine completely",
+    "fact": {
+      "text": "You don't have to cut it out. US and UK advice is to keep caffeine below 200 mg a day. A cup of instant coffee has about 100 mg, and coffee-shop coffee can have more.",
+      "cite": [
+        "nhs-foods",
+        "niddk-tips"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medline-common": {
+      "publisher": "NIH",
+      "title": "Common symptoms during pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000583.htm"
+    },
+    "medline-first": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your first trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000544.htm"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Antenatal (pregnancy) care and appointments",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-foods": {
+      "publisher": "NHS",
+      "title": "Foods to avoid in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    "nhs-screening": {
+      "publisher": "NHS",
+      "title": "Screening tests in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-tests/"
+    },
+    "nhs-week-10": {
+      "publisher": "NHS",
+      "title": "10 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/"
+    },
+    "nhs-week-11": {
+      "publisher": "NHS",
+      "title": "11 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/"
+    },
+    "nhs-week-8": {
+      "publisher": "NHS",
+      "title": "8 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-8/"
+    },
+    "nichd-visits": {
+      "publisher": "NIH",
+      "title": "What happens during prenatal visits?",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/prenatal-visits"
+    },
+    "niddk-tips": {
+      "publisher": "NIH",
+      "title": "Health Tips for Pregnant Women",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-pregnant-women"
+    }
+  }
+}

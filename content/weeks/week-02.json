@@ -1,0 +1,115 @@
+{
+  "week": 2,
+  "title": "Ovulation is near",
+  "highlight": {
+    "text": "Around now, your body releases an egg. This is ovulation, and it usually happens 10 to 16 days before your next period.",
+    "cite": [
+      "nhs-fertility"
+    ]
+  },
+  "baby": [
+    {
+      "text": "In a regular 28-day cycle, ovulation happens around day 14, but the exact day is hard to pinpoint.",
+      "cite": [
+        "nichd-conception",
+        "nhs-fertility"
+      ]
+    },
+    {
+      "text": "Once released, the egg can usually be fertilized for only 8 to 12 hours. Sperm can survive for several days inside your body.",
+      "cite": [
+        "nichd-conception",
+        "nhs-fertility"
+      ]
+    },
+    {
+      "text": "That means you can get pregnant from sex in the days before ovulation, as well as on ovulation day itself.",
+      "cite": [
+        "nichd-conception"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "If you're 39 or under and have sex every 2 to 3 days without contraception, you'll likely get pregnant within a year. In the UK, see a GP after a year of trying. In the US, see a provider after a year, or after 6 months if you're 35 or older.",
+      "cite": [
+        "nhs-trying",
+        "cdc-infertility"
+      ]
+    }
+  ],
+  "symptoms": [],
+  "food": [
+    {
+      "text": "The NHS suggests considering a daily 10 microgram vitamin D supplement from October to early March, and all year for some people.",
+      "cite": [
+        "nhs-vitamins",
+        "nhs-week-5"
+      ]
+    },
+    {
+      "text": "Keep taking 400 micrograms of folic acid daily. In the US the CDC says to start at least a month before conception.",
+      "cite": [
+        "cdc-folic",
+        "nhs-vitamins"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Track the first day of each period to spot your usual cycle length",
+    "Keep taking folic acid every day",
+    "Consider vitamin D from October to early March if you live in the UK"
+  ],
+  "myth": {
+    "myth": "You can only get pregnant on the day you ovulate",
+    "fact": {
+      "text": "You can get pregnant from sex in the days before ovulation, not just on the day itself. Sperm can survive for several days, while the egg can be fertilized for only about 8 to 12 hours.",
+      "cite": [
+        "nichd-conception",
+        "nhs-fertility"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-folic": {
+      "publisher": "CDC",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "cdc-infertility": {
+      "publisher": "CDC",
+      "title": "Infertility: Frequently Asked Questions",
+      "url": "https://www.cdc.gov/reproductive-health/infertility-faq/index.html"
+    },
+    "nhs-fertility": {
+      "publisher": "NHS",
+      "title": "Periods and fertility in the menstrual cycle",
+      "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/"
+    },
+    "nhs-trying": {
+      "publisher": "NHS",
+      "title": "Trying to get pregnant",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/trying-to-get-pregnant/"
+    },
+    "nhs-vitamins": {
+      "publisher": "NHS",
+      "title": "Vitamins and supplements in pregnancy",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/vitamins-and-supplements-in-pregnancy/"
+    },
+    "nhs-week-5": {
+      "publisher": "NHS",
+      "title": "5 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-5/"
+    },
+    "nichd-conception": {
+      "publisher": "NIH",
+      "title": "Women's Health Infographic: Conception (Text Alternative)",
+      "url": "https://www.nichd.nih.gov/newsroom/digital-media/infographics/conception-textalt"
+    }
+  }
+}

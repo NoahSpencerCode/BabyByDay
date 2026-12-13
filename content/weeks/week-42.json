@@ -1,0 +1,141 @@
+{
+  "week": 42,
+  "title": "Extra checks and a plan for birth",
+  "highlight": {
+    "text": "A pregnancy that lasts more than 42 weeks is called post-term, which happens in only a small number of pregnancies. Most post-term babies are born healthy, and your team can run tests to check on yours.",
+    "cite": [
+      "medlineplus-due-date"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby has finished their fast growth and should be mature enough to live outside the womb.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    },
+    {
+      "text": "As a pregnancy goes past its due date, the placenta may not work as well, so your baby may get less oxygen and fewer nutrients. Keeping a close eye on your baby helps.",
+      "cite": [
+        "medlineplus-due-date"
+      ]
+    },
+    {
+      "text": "Your baby should keep moving in their usual pattern right up to and during labor. If movements slow down, stop or change, call your midwife or maternity unit straight away.",
+      "cite": [
+        "nhs-movements"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "If you haven't given birth by 42 weeks, the health risks for you and your baby are greater. Stillbirth is still uncommon, but this is when its risk rises the most.",
+      "cite": [
+        "medlineplus-due-date"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Feeling anxious or worn out",
+      "helps": {
+        "text": "This is understandable. Talk to your midwife or doctor, your partner, friends or family, and ask for help if you need it.",
+        "cite": [
+          "nhs-week-41"
+        ]
+      }
+    },
+    {
+      "name": "When to call straight away",
+      "helps": {
+        "text": "Call your midwife, doctor or maternity unit straight away if your waters break, you have vaginal bleeding, or your baby moves less than usual. Don't wait until the next day.",
+        "cite": [
+          "nhs-labour-signs",
+          "cdc-warning-signs"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Keep eating a balanced diet. Early in labor, light foods such as a banana or low-fat yogurt are a good choice.",
+      "cite": [
+        "nhs-week-41",
+        "nhs-week-40"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "If you're past 42 weeks, your provider can use special tests to keep a close eye on your baby. Ask what the plan is, including when labor would be induced.",
+        "cite": [
+          "medlineplus-due-date"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "Whether to be induced is your choice. If you decide not to be and your pregnancy goes past 42 weeks, you should be offered extra monitoring to check on your baby.",
+        "cite": [
+          "nhs-induction"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Ask your team for a clear plan: induction date, monitoring and who to call.",
+    "Keep your bag, car seat and phone numbers ready.",
+    "Lean on a friend or family member for support.",
+    "Call straight away if movements change, your waters break or you bleed."
+  ],
+  "myth": {
+    "myth": "If you're induced, you'll end up with a C-section",
+    "fact": {
+      "text": "Being induced doesn't mean you'll need a cesarean. The NHS says induction can often avoid one, though forceps or a vacuum are more likely. A cesarean may be needed if induction doesn't start labor, labor stops progressing, or your baby's heart rate suggests distress.",
+      "cite": [
+        "nhs-week-41",
+        "nhs-induction",
+        "medlineplus-due-date"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "medlineplus-due-date": {
+      "publisher": "NIH",
+      "title": "When you pass your due date: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000515.htm"
+    },
+    "nhs-induction": {
+      "publisher": "NHS",
+      "title": "Inducing labour - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/inducing-labour/"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-40": {
+      "publisher": "NHS",
+      "title": "40 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-40/"
+    },
+    "nhs-week-41": {
+      "publisher": "NHS",
+      "title": "41 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-41/"
+    }
+  }
+}

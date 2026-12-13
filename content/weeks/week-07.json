@@ -1,0 +1,129 @@
+{
+  "week": 7,
+  "title": "A fast-growing brain",
+  "highlight": {
+    "text": "Your baby's brain and spinal cord are developing rapidly, and limb buds are forming the cartilage that will become arm and leg bones.",
+    "cite": [
+      "nhs-week-7"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The brain is outgrowing the rest of the body, giving your baby a large forehead.",
+      "cite": [
+        "nhs-week-7"
+      ]
+    },
+    {
+      "text": "Limb buds are forming the cartilage that will become the arm and leg bones.",
+      "cite": [
+        "nhs-week-7"
+      ]
+    },
+    {
+      "text": "Small dimples are forming where the nose will be.",
+      "cite": [
+        "nhs-week-7"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your blood volume rises by up to 50% in pregnancy, which can make you feel thirstier than usual.",
+      "cite": [
+        "nhs-week-7"
+      ]
+    },
+    {
+      "text": "If this is your first pregnancy, you may not look pregnant until around week 12.",
+      "cite": [
+        "nhs-week-7"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Mood swings",
+      "helps": {
+        "text": "Pregnancy hormones can make this time feel like an emotional rollercoaster. Rest, accept offers of help, and share your worries. If you feel anxious or low, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-7",
+          "nhs-week-9"
+        ]
+      }
+    },
+    {
+      "name": "Spotting or bleeding",
+      "helps": {
+        "text": "Bleeding isn't always serious, but always get it checked: contact your midwife or doctor right away. Get emergency help if it's heavy, or comes with severe belly pain, shoulder pain, or feeling faint or dizzy.",
+        "cite": [
+          "nhs-week-7",
+          "nhs-bleeding",
+          "medline-bleeding"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Try to drink about 8 medium glasses of fluid a day, and eat at least 5 portions of a variety of fruit and vegetables.",
+      "cite": [
+        "nhs-week-7",
+        "nhs-diet"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Share your news when you feel ready; the choice is yours",
+    "Drink fluids through the day",
+    "Tell your midwife or doctor about any bleeding"
+  ],
+  "myth": {
+    "myth": "Any bleeding in early pregnancy means a miscarriage",
+    "fact": {
+      "text": "Up to 1 in 4 people have some bleeding in pregnancy, and it isn't always a miscarriage. It can also come from implantation or an infection. Always contact your midwife or doctor about bleeding, though.",
+      "cite": [
+        "medline-bleeding",
+        "nhs-bleeding",
+        "nhs-miscarriage"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medline-bleeding": {
+      "publisher": "NIH",
+      "title": "Vaginal bleeding in pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/003264.htm"
+    },
+    "nhs-bleeding": {
+      "publisher": "NHS",
+      "title": "Vaginal bleeding in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-miscarriage": {
+      "publisher": "NHS",
+      "title": "Miscarriage",
+      "url": "https://www.nhs.uk/conditions/miscarriage/"
+    },
+    "nhs-week-7": {
+      "publisher": "NHS",
+      "title": "7 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-7/"
+    },
+    "nhs-week-9": {
+      "publisher": "NHS",
+      "title": "9 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-9/"
+    }
+  }
+}

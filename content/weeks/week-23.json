@@ -1,0 +1,108 @@
+{
+  "week": 23,
+  "title": "Breathing practice and sleep patterns",
+  "highlight": {
+    "text": "Your baby is practicing breathing and settling into patterns of sleeping and waking.",
+    "cite": [
+      "nhs-w23"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is practicing breathing as they get ready for life outside the womb.",
+      "cite": [
+        "nhs-w23"
+      ]
+    },
+    {
+      "text": "They are starting to settle into patterns of sleeping and waking.",
+      "cite": [
+        "nhs-w23"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your breasts may start leaking colostrum, an early form of milk. Breast milk helps boost your baby's immunity.",
+      "cite": [
+        "nhs-w23"
+      ]
+    },
+    {
+      "text": "Your rib cage is expanding to fit your bump, which can cause rib pain. Your baby may also press on your lungs and leave you more breathless than usual.",
+      "cite": [
+        "nhs-w23"
+      ]
+    },
+    {
+      "text": "Over the next few weeks you'll feel more kicks and may even see your belly move. Get to know your baby's usual pattern, and call your midwife or doctor straight away if the movements slow down.",
+      "cite": [
+        "nhs-w23",
+        "nhs-movements"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Rib pain and breathlessness",
+      "helps": {
+        "text": "Putting your feet up and resting helps. Get help straight away if breathlessness comes on suddenly, you're breathless lying down, or you also have chest pain or a racing heart.",
+        "cite": [
+          "nhs-w23",
+          "nhs-get-help",
+          "cdc-hearher"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Try swapping some tea and coffee for smoothies or fruit teas to cut down on caffeine.",
+      "cite": [
+        "nhs-w23"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Get to know your baby's usual movements",
+    "Call at once if movements slow down",
+    "Use sunscreen and cover up outdoors",
+    "Swap one coffee for a fruit tea"
+  ],
+  "myth": {
+    "myth": "You can't get sunburned on a cloudy day",
+    "fact": {
+      "text": "Your skin is more sensitive in pregnancy, so you can burn even on a cloudy day. Cover up and stay in the shade when the sun is strongest, and use a sunscreen with SPF 15 or higher.",
+      "cite": [
+        "nhs-w23"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-get-help": {
+      "publisher": "NHS",
+      "title": "Pregnancy symptoms you need to get help for - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-w23": {
+      "publisher": "NHS",
+      "title": "23 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-23/"
+    }
+  }
+}

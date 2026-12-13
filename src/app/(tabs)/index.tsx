@@ -11,6 +11,7 @@ import { PageHeader } from '@/components/PageHeader';
 import { Screen } from '@/components/Screen';
 import { Text } from '@/components/Text';
 import { useAuth } from '@/features/auth/AuthProvider';
+import { WeekHighlight, WeekTodos } from '@/features/content/WeekDetails';
 import { useActivePregnancy } from '@/features/pregnancy/api';
 import { formatGestationalAge, pregnancyClock, type PregnancyClock } from '@/features/pregnancy/dating';
 import { useArtMode } from '@/features/preferences/artMode';
@@ -75,6 +76,10 @@ export default function Today() {
         <SizeCard clock={clock} units={units} name={name} />
       </Reveal>
 
+      <Reveal index={3}>
+        <WeekHighlight week={Math.min(42, Math.max(1, clock.week))} link />
+      </Reveal>
+
       {clock.babyDay >= 1 ? (
         <Reveal index={3}>
           <Card seed="today-day" tone="mango" tilt={-0.8}>
@@ -120,8 +125,12 @@ export default function Today() {
         </Reveal>
       ) : null}
 
+      <Reveal index={5}>
+        <WeekTodos week={Math.min(42, Math.max(1, clock.week))} pregnancyId={pregnancy.id} />
+      </Reveal>
+
       <Reveal index={6}>
-        <Card seed="today-call" tone="coral" onPress={() => router.push('/care')} accessibilityLabel="When to call your provider">
+        <Card seed="today-call" tone="coral" onPress={() => router.push({ pathname: '/guide/[id]', params: { id: 'warning-signs' } })} accessibilityLabel="When to call your provider">
           <View style={styles.dayRow}>
             <Icon name="phone" size={30} />
             <View style={styles.flex}>

@@ -1,0 +1,134 @@
+{
+  "week": 16,
+  "title": "Faces, fists and a first listen",
+  "highlight": {
+    "text": "Your baby is moving their arms and legs, making fists and even pulling faces, though the faces are random for now.",
+    "cite": [
+      "nhs-w16"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's nervous system is still developing. They can move their arms and legs, make fists, and may start to punch.",
+      "cite": [
+        "nhs-w16"
+      ]
+    },
+    {
+      "text": "They are starting to pull faces, but the expressions are random because your baby can't control their muscles yet.",
+      "cite": [
+        "nhs-w16"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Most people start to feel their baby move between 16 and 24 weeks. With a first baby, you might not feel anything until after 20 weeks.",
+      "cite": [
+        "nhs-movements"
+      ]
+    },
+    {
+      "text": "Gentle pelvic floor exercises can help stop leaks when you laugh, sneeze or cough. To find the right muscles, imagine you're peeing and squeeze as if to stop midflow.",
+      "cite": [
+        "nhs-w16"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Constipation",
+      "helps": {
+        "text": "Eat high-fiber foods, drink plenty of water and stay active. Talk to your midwife or doctor before you stop any medicine, including iron supplements.",
+        "cite": [
+          "nhs-w16"
+        ]
+      }
+    },
+    {
+      "name": "Milky discharge or spotting",
+      "helps": {
+        "text": "A thin, white, milky discharge is common. Light spotting can happen too, but any bleeding needs checking, so call your midwife or doctor.",
+        "cite": [
+          "nhs-w16"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "High-fiber foods such as whole-wheat bread, fruit, vegetables, beans and lentils, plus plenty of water, can help keep constipation away.",
+      "cite": [
+        "nhs-w16"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "Around 16 weeks you'll usually see your midwife. They check your blood pressure and urine, go through your screening results and tell you about your next scan. You may hear your baby's heartbeat.",
+        "cite": [
+          "nhs-antenatal",
+          "nhs-w16"
+        ]
+      },
+      {
+        "text": "The whooping cough vaccine is recommended in every pregnancy. It's usually offered around 20 weeks, but you can have it from 16 weeks. Having it before 32 weeks gives your baby the best protection, though you can still have it later.",
+        "cite": [
+          "nhs-whooping"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Test your carbon monoxide detector",
+    "Do your pelvic floor exercises",
+    "UK: ask your midwife about the whooping cough vaccine",
+    "Write down questions for your next appointment"
+  ],
+  "myth": {
+    "myth": "You shouldn't have vaccines while pregnant",
+    "fact": {
+      "text": "Some vaccines, such as whooping cough and flu, are recommended in pregnancy, and the protection passes to your baby. Studies show the whooping cough vaccine is very safe in pregnancy. Live vaccines, such as MMR, are usually given after birth instead.",
+      "cite": [
+        "cdc-vax-safety",
+        "nhs-whooping",
+        "nhs-vaccines"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-vax-safety": {
+      "publisher": "CDC",
+      "title": "Pregnancy and Vaccines | Vaccine Safety | CDC",
+      "url": "https://www.cdc.gov/vaccine-safety/about/pregnancy.html"
+    },
+    "nhs-antenatal": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-vaccines": {
+      "publisher": "NHS",
+      "title": "Vaccinations in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/vaccinations/"
+    },
+    "nhs-w16": {
+      "publisher": "NHS",
+      "title": "16 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/"
+    },
+    "nhs-whooping": {
+      "publisher": "NHS",
+      "title": "Whooping cough vaccine - NHS",
+      "url": "https://www.nhs.uk/vaccinations/whooping-cough-vaccine/"
+    }
+  }
+}

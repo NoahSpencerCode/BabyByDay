@@ -1,0 +1,123 @@
+{
+  "week": 34,
+  "title": "Easier breathing as baby settles",
+  "highlight": {
+    "text": "Your baby may move down into your pelvis, which can ease breathing and heartburn. It doesn't mean labor is about to begin.",
+    "cite": [
+      "nhs-week-34"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is curled up with their legs bent toward their chest. There's not much space, but you should still feel them shifting around and may see your bump change shape.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    },
+    {
+      "text": "In baby boys, the testicles are moving down into the scrotum.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your baby may settle head down into your pelvis, which is called engagement or lightening. You'll probably still wait several more weeks for labor.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    },
+    {
+      "text": "Your breasts may feel full and leak colostrum, an early milk rich in antibodies. If they're sore, try a light bra at night and a more supportive one by day.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    },
+    {
+      "text": "Before 37 weeks, regular tightenings, period-type pains, a gush or trickle of fluid from your vagina, or backache that's unusual for you can be signs of preterm labor. Call your midwife, doctor or maternity unit right away.",
+      "cite": [
+        "nhs-premature",
+        "cdc-preterm"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Leaky breasts",
+      "helps": {
+        "text": "Leaking colostrum is normal. A light bra at night and a supportive bra by day can help if you're sore.",
+        "cite": [
+          "nhs-week-34"
+        ]
+      }
+    },
+    {
+      "name": "Backache and poor sleep",
+      "helps": {
+        "text": "Sleep on your side, which helps blood flow to the placenta and makes backache less likely.",
+        "cite": [
+          "nhs-week-34"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Keep eating healthily, take gentle exercise and rest often. In the UK, Healthy Start may provide free milk, fruit and vegetables if you qualify.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "At your 34-week appointment, your midwife will talk about preparing for birth, your birth preferences and how to tell when you're in labor. They'll check your blood pressure and urine, measure your bump, and ask about your baby's movements.",
+        "cite": [
+          "nhs-appointments",
+          "nhs-week-34"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Sleep on your side to help blood flow to your baby.",
+    "Learn the signs of preterm labor and who to call.",
+    "In the UK, check when your maternity leave can start on GOV.UK.",
+    "Learn how to use a sling or carrier safely before you need one."
+  ],
+  "myth": {
+    "myth": "When the baby drops, labor is about to start",
+    "fact": {
+      "text": "Your baby moving down into the pelvis does not mean labor is close. You will probably wait several more weeks.",
+      "cite": [
+        "nhs-week-34"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-preterm": {
+      "publisher": "CDC",
+      "title": "Preterm Birth | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/preterm-birth/index.html"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-premature": {
+      "publisher": "NHS",
+      "title": "Premature labour and birth - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+    },
+    "nhs-week-34": {
+      "publisher": "NHS",
+      "title": "34 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-34/"
+    }
+  }
+}

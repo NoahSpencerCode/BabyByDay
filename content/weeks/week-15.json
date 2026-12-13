@@ -1,0 +1,133 @@
+{
+  "week": 15,
+  "title": "Hearing begins and your bump grows",
+  "highlight": {
+    "text": "Around now your baby starts to hear. They will probably hear your voice, along with your heartbeat and your digestion.",
+    "cite": [
+      "nhs-w15"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is starting to hear. If you talk to them they will probably hear you, and they can also hear your heartbeat and the sounds of your digestion.",
+      "cite": [
+        "nhs-w15"
+      ]
+    },
+    {
+      "text": "Fine, soft hair called lanugo is beginning to grow on your baby, and their eyes are now sensitive to light.",
+      "cite": [
+        "nhs-w15"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "As your womb expands you may feel occasional jabbing pains on the sides of your bump. This is called round ligament pain, and resting with your feet up can help.",
+      "cite": [
+        "nhs-w15"
+      ]
+    },
+    {
+      "text": "Your balance may be less steady as your bump grows, so it is fine to ask someone for their seat on public transportation.",
+      "cite": [
+        "nhs-w15"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Round ligament pain",
+      "helps": {
+        "text": "Putting your feet up and resting can help. Call your midwife or doctor if the pain is moderate or severe, or if you have any bleeding.",
+        "cite": [
+          "nhs-w15",
+          "mlp-2nd"
+        ]
+      }
+    },
+    {
+      "name": "Itchy skin",
+      "helps": {
+        "text": "Try an unperfumed moisturizer, loose cotton clothing and a cool bath. Get urgent help if the itching is severe, worse at night, or on your palms or soles, as it can be a sign of a liver condition called ICP.",
+        "cite": [
+          "nhs-w15",
+          "nhs-itching"
+        ]
+      }
+    },
+    {
+      "name": "More vaginal discharge",
+      "helps": {
+        "text": "More clear, white or creamy discharge is common. See your midwife or doctor if it changes color, smells bad, looks frothy or lumpy, or comes with itching, soreness or pain when you pee.",
+        "cite": [
+          "nhs-w15"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. Aim for a varied, balanced diet with plenty of fruit and vegetables.",
+      "cite": [
+        "nhs-w15"
+      ]
+    },
+    {
+      "text": "In the UK, the NHS suggests a daily 10-microgram vitamin D supplement from October to early March, when sunlight isn't strong enough. Some people should take it all year round.",
+      "cite": [
+        "nhs-w15"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "You may be offered a blood test called the quad screen between weeks 15 and 22. It is most accurate at weeks 16 to 18, and it shows whether more testing might help rather than giving a diagnosis.",
+        "cite": [
+          "mlp-2nd"
+        ]
+      }
+    ],
+    "uk": []
+  },
+  "todo": [
+    "Try a few pelvic floor squeezes today",
+    "Take a 10-minute walk if you can",
+    "Ask about childbirth classes near you",
+    "Rest with your feet up when your sides ache"
+  ],
+  "myth": {
+    "myth": "Babies can't hear anything in the womb",
+    "fact": {
+      "text": "Your baby starts to hear around now, and will probably hear your voice, your heartbeat and your digestion. By about 21 weeks they can hear noises and voices from outside the womb.",
+      "cite": [
+        "nhs-w15",
+        "nhs-w21"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "mlp-2nd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your second trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000557.htm"
+    },
+    "nhs-itching": {
+      "publisher": "NHS",
+      "title": "Itching in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/complications/itching-and-intrahepatic-cholestasis/"
+    },
+    "nhs-w15": {
+      "publisher": "NHS",
+      "title": "15 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-15/"
+    },
+    "nhs-w21": {
+      "publisher": "NHS",
+      "title": "21 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "week": 25,
+  "title": "Swelling, indigestion and a lively baby",
+  "highlight": {
+    "text": "Your baby is active now. Loud noises can make them jump and kick, and you may feel hiccups.",
+    "cite": [
+      "nhs-w25"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is active. Loud noises may make them jump and kick, and you may feel hiccups.",
+      "cite": [
+        "nhs-w25"
+      ]
+    },
+    {
+      "text": "Your baby now pees into the amniotic fluid, so most of the fluid around them is urine. It cushions them and helps keep their temperature stable.",
+      "cite": [
+        "nhs-w25"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your face, hands and feet may get puffy. This is probably harmless water retention, but mention it to your midwife or doctor so they can check your blood pressure for pre-eclampsia.",
+      "cite": [
+        "nhs-w25"
+      ]
+    },
+    {
+      "text": "Frequent burping, feeling full and a burning in your chest are probably indigestion and heartburn, because your baby is taking up space where your stomach used to be.",
+      "cite": [
+        "nhs-w25"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Swelling",
+      "helps": {
+        "text": "Tell your midwife or doctor so they can check your blood pressure. Get help straight away if swelling comes on suddenly or comes with a bad headache, vision problems or pain below your ribs. In the UK, call your maternity unit or NHS 111.",
+        "cite": [
+          "nhs-w25",
+          "nhs-preeclampsia",
+          "cdc-hearher"
+        ]
+      }
+    },
+    {
+      "name": "Heartburn and indigestion",
+      "helps": {
+        "text": "Eat smaller meals, sit up straight when you eat, and cut back on caffeine and on rich, spicy or fatty foods. Get help straight away if heartburn won't go away or comes with pain below your ribs.",
+        "cite": [
+          "nhs-w25",
+          "nhs-preeclampsia"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Smaller meals and a healthy diet without too many rich, spicy or fatty foods can ease indigestion.",
+      "cite": [
+        "nhs-w25"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "If this is your first baby, you'll usually have an appointment at 25 weeks. Your midwife checks your blood pressure and urine, measures your bump, and talks about your baby's movements, your mental health and your birth preferences.",
+        "cite": [
+          "nhs-antenatal"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Eat smaller meals through the day",
+    "Start a birth plan: pain relief, who'll be with you",
+    "Know the signs: bad headache, vision changes",
+    "UK: tell your employer by about now"
+  ],
+  "myth": {
+    "myth": "Swollen face and hands are nothing to worry about",
+    "fact": {
+      "text": "Puffiness is often just water retention, but mention it to your midwife or doctor so they can check your blood pressure for pre-eclampsia. Get help straight away for sudden swelling, a bad headache, vision problems or pain below your ribs.",
+      "cite": [
+        "nhs-w25",
+        "nhs-preeclampsia"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-antenatal": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-preeclampsia": {
+      "publisher": "NHS",
+      "title": "Pre-eclampsia - NHS",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+    },
+    "nhs-w25": {
+      "publisher": "NHS",
+      "title": "25 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-25/"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "week": 14,
+  "title": "A rounder head",
+  "highlight": {
+    "text": "Your baby's head is becoming rounder and more in proportion with the body, while your placenta works hard.",
+    "cite": [
+      "nhs-week-14"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's head is becoming rounder and better matched to the size of the body.",
+      "cite": [
+        "nhs-week-14"
+      ]
+    },
+    {
+      "text": "Your baby is moving a lot, though you probably can't feel it yet. At a checkup, the heartbeat may be heard with a handheld monitor on your belly.",
+      "cite": [
+        "nhs-week-14"
+      ]
+    },
+    {
+      "text": "Your baby swallows small amounts of amniotic fluid, which passes back out as urine.",
+      "cite": [
+        "nhs-week-14"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your placenta, rich in blood, sends nutrients, oxygen and hormones to your baby and carries waste away.",
+      "cite": [
+        "nhs-week-14"
+      ]
+    },
+    {
+      "text": "Yellow marks inside your bra are likely colostrum, the early milk your breasts start making.",
+      "cite": [
+        "nhs-week-14"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Side-of-belly twinges",
+      "helps": {
+        "text": "Twinges at the sides of your belly can come from your growing uterus (round ligament pain). If it hurts a lot, see your midwife or doctor as soon as possible, and get any bleeding checked.",
+        "cite": [
+          "nhs-week-14",
+          "nhs-week-11"
+        ]
+      }
+    },
+    {
+      "name": "Leaks when you laugh or sneeze",
+      "helps": {
+        "text": "Pelvic floor exercises can help prevent leaks when you laugh, sneeze or cough. If any symptom worries you, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-14",
+          "nhs-week-10"
+        ]
+      }
+    },
+    {
+      "name": "Nosebleeds",
+      "helps": {
+        "text": "Nosebleeds are more common in pregnancy. Sit, lean forward and pinch just above your nostrils for 10 to 15 minutes. Get urgent medical help if it lasts longer, seems heavy, or you feel weak or dizzy.",
+        "cite": [
+          "nhs-nosebleed",
+          "nhs-week-14"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Aim for a balanced diet with at least 5 portions of fruit and vegetables a day.",
+      "cite": [
+        "nhs-diet"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "If the combined test wasn't possible, a blood test for Down's syndrome (the quadruple test) is usually offered between 14 and 20 weeks.",
+        "cite": [
+          "nhs-screening"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Try pelvic floor exercises",
+    "Learn how to stop a nosebleed: lean forward and pinch",
+    "Ask your midwife or doctor about anything that worries you"
+  ],
+  "myth": {
+    "myth": "Sex isn't safe once you're pregnant",
+    "fact": {
+      "text": "Sex is safe in pregnancy unless your midwife or doctor has told you otherwise. With more blood flowing to your pelvic area, some people find their sex drive goes up.",
+      "cite": [
+        "nhs-week-13"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-nosebleed": {
+      "publisher": "NHS",
+      "title": "Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/"
+    },
+    "nhs-screening": {
+      "publisher": "NHS",
+      "title": "Screening tests in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-tests/"
+    },
+    "nhs-week-10": {
+      "publisher": "NHS",
+      "title": "10 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/"
+    },
+    "nhs-week-11": {
+      "publisher": "NHS",
+      "title": "11 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/"
+    },
+    "nhs-week-13": {
+      "publisher": "NHS",
+      "title": "13 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-13/"
+    },
+    "nhs-week-14": {
+      "publisher": "NHS",
+      "title": "14 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-14/"
+    }
+  }
+}

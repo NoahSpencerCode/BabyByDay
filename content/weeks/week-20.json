@@ -1,0 +1,129 @@
+{
+  "week": 20,
+  "title": "Halfway there, with a creamy coat",
+  "highlight": {
+    "text": "You are halfway through pregnancy. Your baby is kicking, punching and turning, and a creamy coating called vernix is starting to cover their skin.",
+    "cite": [
+      "nhs-w20"
+    ]
+  },
+  "baby": [
+    {
+      "text": "A white, greasy coating called vernix begins to cover your baby's skin. It is thought to protect the skin from drying out in the amniotic fluid and to help the baby move down the birth canal.",
+      "cite": [
+        "nhs-w20"
+      ]
+    },
+    {
+      "text": "Your baby is becoming more active, kicking, punching and turning. They may suck their thumb, which helps build the sucking reflex they'll need for feeding after birth.",
+      "cite": [
+        "nhs-w20"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may start to feel bubbling or fluttering movements in your belly.",
+      "cite": [
+        "nhs-w20"
+      ]
+    },
+    {
+      "text": "Sudden, sharp calf pains that wake you at night are probably leg cramps, which are common in pregnancy.",
+      "cite": [
+        "nhs-w20"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Nighttime leg cramps",
+      "helps": {
+        "text": "Rub the muscle firmly or pull your toes up toward your ankle, and try to move more during the day. Get help straight away if one leg is painful and swollen, red or darker, as this can be a sign of a blood clot.",
+        "cite": [
+          "nhs-w20",
+          "nhs-dvt",
+          "cdc-hearher"
+        ]
+      }
+    },
+    {
+      "name": "Bleeding",
+      "helps": {
+        "text": "Any vaginal bleeding needs checking, even if it is light. Call your midwife or doctor straight away.",
+        "cite": [
+          "nhs-w20",
+          "nhs-w22",
+          "cdc-hearher"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "In the UK, the NHS suggests a daily 10-microgram vitamin D supplement from October to early March, since sunlight isn't strong enough then. Some people should take it all year round.",
+      "cite": [
+        "nhs-w20"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "UK: ask for your MAT B1 form",
+    "UK: check you've been offered the whooping cough vaccine",
+    "Try foot exercises to ease leg cramps",
+    "Keep up your pelvic floor exercises"
+  ],
+  "myth": {
+    "myth": "The baby's heart rate shows if it's a boy or a girl",
+    "fact": {
+      "text": "A review of studies found that heart rate on early scans isn't a dependable way to tell a baby's sex, because the difference between boys and girls was minimal. The anatomy scan may be able to show the sex, if you want to know.",
+      "cite": [
+        "hr-review",
+        "nhs-scan",
+        "mlp-2nd"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "hr-review": {
+      "publisher": "Journal",
+      "title": "The role of fetal heart rate in first trimester sonograms in prediction of fetal sex: a systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10422800/"
+    },
+    "mlp-2nd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your second trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000557.htm"
+    },
+    "nhs-dvt": {
+      "publisher": "NHS",
+      "title": "DVT (deep vein thrombosis) - NHS",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    },
+    "nhs-scan": {
+      "publisher": "NHS",
+      "title": "20-week scan - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+    },
+    "nhs-w20": {
+      "publisher": "NHS",
+      "title": "20 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/"
+    },
+    "nhs-w22": {
+      "publisher": "NHS",
+      "title": "22 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-22/"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "week": 18,
+  "title": "Flutters and a scan to plan for",
+  "highlight": {
+    "text": "Your baby is wriggling and moving their arms and legs. You may start to feel gentle bubbling or fluttering.",
+    "cite": [
+      "nhs-w18"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's hearing, feeling, swallowing and sucking reflexes are developing.",
+      "cite": [
+        "nhs-w18"
+      ]
+    },
+    {
+      "text": "They are wriggling and moving their arms and legs. You may feel this as a gentle bubbling or fluttering, which can feel like gas at first.",
+      "cite": [
+        "nhs-w18",
+        "nhs-w19"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "As your bump grows you may feel clumsier. Your blood pressure is probably lower now, so get up slowly from sitting or lying to avoid feeling dizzy.",
+      "cite": [
+        "nhs-w18"
+      ]
+    },
+    {
+      "text": "A dark line down your stomach, called the linea nigra, is normal skin pigmentation. It will probably fade a few months after birth.",
+      "cite": [
+        "nhs-w18"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Dizziness",
+      "helps": {
+        "text": "Stand up slowly after sitting or lying down. If you faint, or the dizziness doesn't pass or comes with a bad headache, vision changes, chest pain or a racing heart, get medical help straight away.",
+        "cite": [
+          "nhs-w18",
+          "cdc-hearher"
+        ]
+      }
+    },
+    {
+      "name": "Feeling clumsy",
+      "helps": {
+        "text": "Your growing bump changes how you move, so take your time. If you are struggling with day-to-day life, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-w18"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Aim for a varied, balanced diet with plenty of fruit and vegetables. You don't need to eat for two.",
+      "cite": [
+        "nhs-w18"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "The detailed anatomy ultrasound is usually done around 18 to 20 weeks. It checks all the major parts of your baby's body, though like any screening test it can miss some problems.",
+        "cite": [
+          "cdc-screening"
+        ]
+      },
+      {
+        "text": "The scan can also show your baby's sex. Decide beforehand whether you want to know, and tell your provider.",
+        "cite": [
+          "mlp-2nd"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "The 20-week screening scan is usually offered between 18 and 21 weeks, and sometimes up to 23. It checks growth and the placenta, and screens for 11 conditions. It can't find everything, and having it is your choice.",
+        "cite": [
+          "nhs-scan"
+        ]
+      },
+      {
+        "text": "The sonographer may be able to tell you the sex, though not every hospital does. If you don't want to know, say so before the scan starts.",
+        "cite": [
+          "nhs-w18"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Decide if you want to know the sex",
+    "Book or confirm your anatomy scan",
+    "Get up slowly from sitting or lying",
+    "Write down questions for the scan"
+  ],
+  "myth": {
+    "myth": "If you haven't felt kicks by 18 weeks something is wrong",
+    "fact": {
+      "text": "Most people start to feel movements between 16 and 24 weeks, and with a first baby it may be after 20 weeks. If you haven't felt your baby move by 24 weeks, tell your midwife or doctor so they can check on your baby.",
+      "cite": [
+        "nhs-movements"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "cdc-screening": {
+      "publisher": "CDC",
+      "title": "Screening for Birth Defects | Birth Defects | CDC",
+      "url": "https://www.cdc.gov/birth-defects/screening/index.html"
+    },
+    "mlp-2nd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your second trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000557.htm"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-scan": {
+      "publisher": "NHS",
+      "title": "20-week scan - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+    },
+    "nhs-w18": {
+      "publisher": "NHS",
+      "title": "18 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-18/"
+    },
+    "nhs-w19": {
+      "publisher": "NHS",
+      "title": "19 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-19/"
+    }
+  }
+}

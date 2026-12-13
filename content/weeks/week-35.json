@@ -1,0 +1,105 @@
+{
+  "week": 35,
+  "title": "Colostrum and pain relief choices",
+  "highlight": {
+    "text": "Yellow stains in your bra are likely colostrum, an early milk full of antibodies. It's a good time to learn about feeding and pain relief options.",
+    "cite": [
+      "nhs-week-35"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is getting chubbier, which will help them stay at the right temperature after birth.",
+      "cite": [
+        "nhs-week-35"
+      ]
+    },
+    {
+      "text": "Your baby should still move as strongly and regularly as before. If movements slow down, stop or change, call your midwife or maternity unit straight away, day or night.",
+      "cite": [
+        "nhs-week-35",
+        "nhs-movements"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Yellow stains in your bra are probably colostrum. Some people make it weeks or months before birth, and your milk usually comes in 3 to 5 days after the baby is born.",
+      "cite": [
+        "nhs-week-35"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Sore ribs",
+      "helps": {
+        "text": "Sore ribs are often just an active baby kicking. But if the pain is severe or just below your ribs, call your midwife or doctor straight away, as it can be a sign of preeclampsia.",
+        "cite": [
+          "nhs-week-35",
+          "nhs-week-39"
+        ]
+      }
+    },
+    {
+      "name": "Leaking breasts",
+      "helps": {
+        "text": "Leaking is normal. Consider getting measured for a feeding bra and stocking up on breast pads.",
+        "cite": [
+          "nhs-week-35"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. Aim for a healthy, balanced diet with a variety of foods every day, including plenty of fruit and vegetables.",
+      "cite": [
+        "nhs-week-35"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Write down your pain relief preferences, and share them with your birth partner.",
+    "Get measured for a feeding bra and buy breast pads.",
+    "Know your baby's usual movements; call straight away if they change.",
+    "Ask your midwife or doctor about group B strep."
+  ],
+  "myth": {
+    "myth": "You should count exactly 10 kicks a day",
+    "fact": {
+      "text": "There's no set number of movements to feel each day, and every baby is different. What matters is your baby's usual pattern. If it slows, stops or changes, call your midwife or maternity unit straight away, even at night. Don't rely on a home heartbeat monitor.",
+      "cite": [
+        "nhs-movements",
+        "cdc-warning-signs"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-35": {
+      "publisher": "NHS",
+      "title": "35 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-35/"
+    },
+    "nhs-week-39": {
+      "publisher": "NHS",
+      "title": "39 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-39/"
+    }
+  }
+}

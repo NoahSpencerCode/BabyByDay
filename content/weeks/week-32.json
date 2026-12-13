@@ -1,0 +1,109 @@
+{
+  "week": 32,
+  "title": "Head down and gaining fat",
+  "highlight": {
+    "text": "Your baby is fully formed and now needs to gain weight. You should feel movements at the same rate until birth, so if they slow, stop or change, call your midwife or maternity unit straight away.",
+    "cite": [
+      "nhs-week-32",
+      "nhs-movements"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is fully formed and is putting on fat, which will help them stay at the right temperature after birth.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    },
+    {
+      "text": "Their head is probably down by now. If not, there's still time for them to turn.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "There's less room in your womb as your baby grows, but you should still feel movements at the same rate until you give birth. If your baby isn't head down by about 36 weeks, your midwife or doctor may suggest ways to help them turn.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    },
+    {
+      "text": "Walking can get harder, and you may waddle as your body adjusts to the extra weight at the front.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tiredness",
+      "helps": {
+        "text": "Take plenty of rests during the day. If tiredness feels overwhelming, tell your midwife or doctor straight away.",
+        "cite": [
+          "nhs-week-32",
+          "cdc-warning-signs"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Go easy on tea, coffee and other drinks with caffeine, and avoid alcohol. If you smoke, your midwife or doctor can help you stop.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "If it's RSV season (September through January in most of the US), you can get the RSV vaccine at 32 through 36 weeks. The other option is an antibody shot for your baby after birth. Most babies don't need both.",
+        "cite": [
+          "cdc-rsv"
+        ]
+      }
+    ],
+    "uk": []
+  },
+  "todo": [
+    "Learn your baby's usual pattern; call straight away if it slows, stops or changes.",
+    "US: if it's September to January, ask your provider about the RSV vaccine.",
+    "Think about where you'd like to give birth, and ask all your questions.",
+    "Buying a secondhand stroller? Check that the brakes work."
+  ],
+  "myth": {
+    "myth": "Babies move less toward the end of pregnancy",
+    "fact": {
+      "text": "Space gets tighter, but you should still feel movements at the same rate until you give birth. If your baby moves less than usual or their pattern changes, call your midwife or maternity unit straight away, even at night. Don't use a home heartbeat monitor to check.",
+      "cite": [
+        "nhs-week-32",
+        "nhs-movements"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-rsv": {
+      "publisher": "CDC",
+      "title": "Immunizations to Protect Infants | RSV | CDC",
+      "url": "https://www.cdc.gov/rsv/vaccines/protect-infants.html"
+    },
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-32": {
+      "publisher": "NHS",
+      "title": "32 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "week": 4,
+  "title": "Settling into the lining",
+  "highlight": {
+    "text": "The embryo has settled into the lining of your uterus. Most home pregnancy tests work from the first day of a missed period.",
+    "cite": [
+      "nichd-conception",
+      "nhs-test"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The embryo floats in a fluid-filled sac. A tiny yolk sac attached to it supplies all its nourishment for now.",
+      "cite": [
+        "nhs-week-4"
+      ]
+    },
+    {
+      "text": "Cells on the outside will go on to form the placenta, your baby's supply line for oxygen and nutrients.",
+      "cite": [
+        "nhs-week-4"
+      ]
+    },
+    {
+      "text": "The embryo has attached itself to the lining of your uterus. This step is called implantation.",
+      "cite": [
+        "nichd-conception",
+        "nhs-bleeding"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may not have any symptoms yet. Some people notice light spotting when the embryo implants, a bit like a very light period.",
+      "cite": [
+        "nhs-week-4",
+        "nhs-signs"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Sore breasts",
+      "helps": {
+        "text": "Your breasts may feel larger and tender, much as they can before a period. If a change in your breasts worries you, ask your midwife or doctor to take a look.",
+        "cite": [
+          "nhs-signs",
+          "nhs-week-4",
+          "nhs-week-14"
+        ]
+      }
+    },
+    {
+      "name": "Spotting",
+      "helps": {
+        "text": "Light spotting can happen when the embryo implants, but bleeding has other causes too. Contact your midwife or doctor about any bleeding. Get emergency help if it's heavy, or you have severe belly pain, shoulder pain, or feel faint or dizzy.",
+        "cite": [
+          "nhs-week-4",
+          "nhs-bleeding",
+          "medline-bleeding"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Keep taking 400 micrograms of folic acid every day: the NHS says until at least week 12, and the CDC says to continue during pregnancy. In the UK, the NHS also suggests considering 10 micrograms of vitamin D a day from October to early March.",
+      "cite": [
+        "nhs-week-4",
+        "cdc-folic"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "Call your provider soon after a positive test to schedule your first prenatal visit.",
+        "cite": [
+          "medline-first"
+        ]
+      },
+      {
+        "text": "A flu shot is recommended in any trimester, but not the nasal spray vaccine. September and October are usually good times to get one.",
+        "cite": [
+          "cdc-flu"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "Let the NHS know as soon as you can: refer yourself for pregnancy care, or contact your GP or a midwife. The booking appointment is usually between 8 and 12 weeks.",
+        "cite": [
+          "nhs-test",
+          "nhs-week-4"
+        ]
+      },
+      {
+        "text": "The flu vaccine is free on the NHS when you're pregnant, and you can have it at any stage of pregnancy. It's offered each year in the fall or winter.",
+        "cite": [
+          "nhs-flu"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Take a home test from the first day of your missed period",
+    "Book your first prenatal visit or contact a midwife",
+    "Get a flu shot if it is flu season",
+    "Keep taking folic acid"
+  ],
+  "myth": {
+    "myth": "A negative test means you're definitely not pregnant",
+    "fact": {
+      "text": "A positive result is almost certainly correct, but a negative one is less reliable, for example if you test too early. If you still think you're pregnant, wait a few days and test again.",
+      "cite": [
+        "nhs-test"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-flu": {
+      "publisher": "CDC",
+      "title": "Flu Vaccine Safety and Pregnancy",
+      "url": "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html"
+    },
+    "cdc-folic": {
+      "publisher": "CDC",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "medline-bleeding": {
+      "publisher": "NIH",
+      "title": "Vaginal bleeding in pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/003264.htm"
+    },
+    "medline-first": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your first trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000544.htm"
+    },
+    "nhs-bleeding": {
+      "publisher": "NHS",
+      "title": "Vaginal bleeding in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+    },
+    "nhs-flu": {
+      "publisher": "NHS",
+      "title": "Flu vaccine",
+      "url": "https://www.nhs.uk/vaccinations/flu-vaccine/"
+    },
+    "nhs-signs": {
+      "publisher": "NHS",
+      "title": "Signs and symptoms that might mean you're pregnant",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+    },
+    "nhs-test": {
+      "publisher": "NHS",
+      "title": "Doing a pregnancy test",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
+    },
+    "nhs-week-14": {
+      "publisher": "NHS",
+      "title": "14 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-14/"
+    },
+    "nhs-week-4": {
+      "publisher": "NHS",
+      "title": "4 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/"
+    },
+    "nichd-conception": {
+      "publisher": "NIH",
+      "title": "Women's Health Infographic: Conception (Text Alternative)",
+      "url": "https://www.nichd.nih.gov/newsroom/digital-media/infographics/conception-textalt"
+    }
+  }
+}

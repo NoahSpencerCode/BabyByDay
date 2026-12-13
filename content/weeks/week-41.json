@@ -1,0 +1,133 @@
+{
+  "week": 41,
+  "title": "Going past your due date",
+  "highlight": {
+    "text": "It's usually safe to go up to a week past your due date. From 41 weeks, the risks start to rise, though they're still very small, so your team will talk about extra checks or induction.",
+    "cite": [
+      "nhs-week-41",
+      "medlineplus-due-date"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The fast-growth period is over, and your baby should be mature enough to survive outside the womb.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    },
+    {
+      "text": "Some babies born after their due date have dry, peeling skin, because the protective vernix has worn off. Don't put moisturizer on it, as that can make it worse. It peels off by itself within a few days.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    },
+    {
+      "text": "Your baby should keep moving in their usual pattern right up to and during labor. If movements slow down, stop or change, call your midwife or maternity unit straight away.",
+      "cite": [
+        "nhs-movements"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "From 41 weeks, the risks of needing a cesarean, your baby needing neonatal care, and stillbirth or neonatal death start to rise, but they stay very small. Your team will talk through your options, which might include extra monitoring or induction.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    },
+    {
+      "text": "About 1 in 5 births is induced. You may be offered a membrane sweep first, which can be uncomfortable but doesn't harm you or your baby. Other methods include a gel, tablet or slow-release insert in the vagina, breaking your waters, or a hormone drip.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    },
+    {
+      "text": "Induction can often avoid the need for a cesarean, but it may be more painful than labor that starts on its own and makes forceps or a vacuum more likely. Ask as many questions as you like.",
+      "cite": [
+        "nhs-week-41",
+        "nhs-induction"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Frustration and impatience",
+      "helps": {
+        "text": "Staying calm is best for you and your baby. Talk to your partner, friends, midwife or doctor, and ask for help if you need it.",
+        "cite": [
+          "nhs-week-41"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Keep eating a healthy, balanced diet with plenty of fruit and vegetables. In the UK, you may be able to get free milk, fruit and vegetables through Healthy Start.",
+      "cite": [
+        "nhs-week-41"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "At 41 weeks, your provider will check on your baby with a non-stress test and a biophysical profile (an ultrasound). If all looks well, you may wait for labor, but between 41 and 42 weeks your provider will likely suggest inducing it.",
+        "cite": [
+          "medlineplus-due-date"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "At your 41-week appointment, your midwife will talk through your choices. You'll be offered induction, and a membrane sweep before it.",
+        "cite": [
+          "nhs-appointments",
+          "nhs-induction"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Ask your team how monitoring and induction would work for you.",
+    "Keep track of your baby's usual movements; call straight away if they change.",
+    "Rest, and share how you feel with someone you trust."
+  ],
+  "myth": {
+    "myth": "Going past your due date means your baby is in trouble",
+    "fact": {
+      "text": "Due dates are estimates, so many pregnancies that go past 40 weeks aren't truly late. Most babies born after their due date are healthy. From 41 weeks the risks start to rise slightly, which is why your team offers extra checks or induction.",
+      "cite": [
+        "nhs-week-41",
+        "medlineplus-due-date"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medlineplus-due-date": {
+      "publisher": "NIH",
+      "title": "When you pass your due date: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000515.htm"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-induction": {
+      "publisher": "NHS",
+      "title": "Inducing labour - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/inducing-labour/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-41": {
+      "publisher": "NHS",
+      "title": "41 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-41/"
+    }
+  }
+}

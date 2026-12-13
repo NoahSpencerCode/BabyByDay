@@ -1,5 +1,7 @@
 # The day-by-day 3D baby: technical design
 
+> **What shipped (December 2026):** a lighter version of this design. Instead of baking a mesh per day, the rig (`src/features/baby3d/rig.ts`) builds each day's shapes and the browser ray-marches them directly in a fragment shader, with the flat tones, ink lines and paper grain described below. Nothing is downloaded per day. Native apps show the week's painted baby for now. The rest of this document is the original plan, kept for the parts still to come (baked meshes for native, measurement tests against the tables).
+
 Goal: a 3D view of the baby for every day from fertilization (day 1) to term (about day 266 after fertilization). It must be anatomically faithful and drawn in BabyByDay's hand-drawn style: soft cel shading, ink lines and paper grain.
 
 ## Dating: one conversion, tested

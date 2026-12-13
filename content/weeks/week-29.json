@@ -1,0 +1,114 @@
+{
+  "week": 29,
+  "title": "Busy nights and a growing baby",
+  "highlight": {
+    "text": "Your baby is maturing their organs and gaining fat. Get to know their pattern of movements, and if it slows down, stops or changes, call your midwife or maternity unit straight away.",
+    "cite": [
+      "nhs-week-29",
+      "nhs-movements"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is now fully formed. Over the next few weeks, their organs keep maturing and they gain fat.",
+      "cite": [
+        "nhs-week-29"
+      ]
+    },
+    {
+      "text": "Babies are often very active just as you want to sleep. They have their own sleeping and waking patterns, which may not match yours.",
+      "cite": [
+        "nhs-week-29"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may feel a bit breathless as your baby pushes against your lungs, and carrying the extra weight is a strain. As your center of gravity changes, you may feel awkward or off balance. If you fall, tell your midwife or doctor.",
+      "cite": [
+        "nhs-week-29"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Trouble sleeping",
+      "helps": {
+        "text": "Rest in the day when you can. At night, sleep on your side with a pillow under your bump and another between your legs. If you're too tired to cope, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-29"
+        ]
+      }
+    },
+    {
+      "name": "Breathlessness",
+      "helps": {
+        "text": "It's common as your baby pushes against your lungs. If you suddenly have trouble breathing, or you have chest pain or a racing heart, get medical care right away.",
+        "cite": [
+          "nhs-week-29",
+          "cdc-warning-signs"
+        ]
+      }
+    },
+    {
+      "name": "Leg cramps and nighttime peeing",
+      "helps": {
+        "text": "Leg cramps are common now. If your baby presses on your bladder, you may also need to pee more often at night. Rest when you can during the day.",
+        "cite": [
+          "nhs-week-29"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. For the third trimester, the NHS says you may need about 200 extra calories a day, and the CDC in the US suggests about 450.",
+      "cite": [
+        "nhs-week-29",
+        "cdc-weight-gain"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Learn your baby's usual movements, and call straight away if they slow, stop or change.",
+    "Start a birth plan: your pain relief wishes and who your birth partner will be.",
+    "Had your whooping cough vaccine? If not, ask your midwife or doctor this week.",
+    "Sleep on your side, with a pillow under your bump and another between your legs."
+  ],
+  "myth": {
+    "myth": "Carrying low means it's a boy",
+    "fact": {
+      "text": "How you carry depends on things like your height, your muscles and how many babies you've had, not your baby's sex. Their heart rate or a ring spun over your belly can't tell you either. A scan may show it, though it can be hard to see, and some UK hospitals don't share it before birth.",
+      "cite": [
+        "nhs-week-29"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "cdc-weight-gain": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-29": {
+      "publisher": "NHS",
+      "title": "29 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-29/"
+    }
+  }
+}

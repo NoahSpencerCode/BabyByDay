@@ -1,0 +1,293 @@
+{
+  "id": "symptoms",
+  "title": "Symptoms A to Z",
+  "summary": "Common pregnancy symptoms, what usually helps, and when to call your midwife or doctor. Most are normal. If something worries you, it is always fine to call.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "Symptoms A to Z",
+      "tone": "info",
+      "items": [
+        {
+          "title": "Back pain",
+          "text": "Backache is common, especially as your ligaments soften and your posture changes. Bend your knees and keep your back straight when you lift, wear flat shoes, keep your back supported when you sit, and try a massage, a warm bath, or heat or cold on the sore spot. A prenatal yoga, water, or back care class may help.",
+          "cite": ["nhs-back-pain", "medline-aches"],
+          "call": {
+            "text": "Contact your midwife or doctor urgently if you have back pain in the second or third trimester, as it could be early labor, or if it comes with a fever, vaginal bleeding, pain when you pee, or pain in your side under your ribs. Get emergency help (999 in the UK) if you lose feeling in one or both legs, your bottom, or your genitals.",
+            "cite": ["nhs-back-pain"]
+          }
+        },
+        {
+          "title": "Bleeding gums",
+          "text": "Some people have bleeding gums in pregnancy, as blood vessels widen and sit closer to the surface. Brush at least twice a day with fluoride toothpaste and a soft toothbrush, clean between your teeth every day, and keep up with dental check-ups.",
+          "cite": ["medline-common", "nhs-gum-disease"],
+          "call": {
+            "text": "See a dentist if your gums bleed when you brush or eat, or are painful and swollen, and ask for an urgent appointment if they are very sore or your teeth feel loose. In the UK, NHS dental care is free in pregnancy and for a year after birth: ask your midwife or GP about the exemption certificate.",
+            "cite": ["nhs-gum-disease"]
+          }
+        },
+        {
+          "title": "Bloating and gas",
+          "text": "Pregnancy hormones can make you feel bloated and cause burping and gas. Try 6 small meals a day, avoid eating late at night, eat slowly, sip fluids, and take a short walk after meals.",
+          "cite": ["nhs-week-10"],
+          "call": {
+            "text": "Talk to your midwife or doctor if any symptom worries you. Call right away if you have stomach pain with bleeding, or pain that is severe or does not ease after 30 to 60 minutes of rest.",
+            "cite": ["nhs-week-10", "nhs-stomach-pain"]
+          }
+        },
+        {
+          "title": "Braxton Hicks",
+          "text": "These are practice tightenings of the womb, most common toward the end of pregnancy. They may feel uncomfortable but are usually painless. They are short, do not come at regular times, and do not build up.",
+          "cite": ["nhs-labour-signs", "medline-labor"],
+          "call": {
+            "text": "Call your midwife or doctor if tightenings become regular and painful, or if you have fluid leaking, bleeding, or your baby is moving less. Before 37 weeks, call your maternity unit straight away about regular cramps or tightenings.",
+            "cite": ["medline-labor", "nhs-labour-signs", "nhs-stomach-pain"]
+          }
+        },
+        {
+          "title": "Breast changes",
+          "text": "Your breasts may get larger and feel tender, much like before a period. Your nipples and the skin around them may also darken.",
+          "cite": ["nhs-signs-pregnant", "nhs-common-problems"]
+        },
+        {
+          "title": "Carpal tunnel and tingling hands",
+          "text": "Pressure on a nerve in your wrist, called carpal tunnel syndrome, is more likely in pregnancy. It can cause tingling, numbness, or pain in your hand, often worse at night or when you wake up. A wrist splint worn at night may help, and it often gets better after birth, though not always right away.",
+          "cite": ["nhs-carpal-tunnel", "medline-aches"],
+          "call": {
+            "text": "See your midwife or doctor if it gets worse, is not going away, or home care is not helping. Have any numbness, tingling, or weakness that lasts checked.",
+            "cite": ["nhs-carpal-tunnel", "medline-aches"]
+          }
+        },
+        {
+          "title": "Constipation",
+          "text": "Hormone changes slow your digestion, and later your womb can press on your rectum. Eat fiber-rich foods such as fruit and vegetables, drink plenty of water, and exercise regularly.",
+          "cite": ["medline-common", "nhs-common-problems"],
+          "call": {
+            "text": "Ask your midwife or doctor before using a stool softener or laxative. If you take iron supplements, which can cause constipation, ask whether you could manage without them or switch to a different type.",
+            "cite": ["medline-common", "nhs-common-problems"]
+          }
+        },
+        {
+          "title": "Cramps and stomach pain",
+          "text": "Mild pain that goes away when you change position, rest, pass gas, or have a bowel movement is probably nothing to worry about. It may come from constipation, trapped gas, or ligaments stretching as your bump grows.",
+          "cite": ["nhs-stomach-pain"],
+          "call": {
+            "text": "Call your midwife, doctor, or maternity unit right away if stomach pain comes with bleeding or spotting, regular cramps, lower back pain, unusual discharge or leaking fluid, or pain when you pee, or if it is severe or not gone after 30 to 60 minutes of rest. If pain or bleeding is severe, get emergency help (999 in the UK).",
+            "cite": ["nhs-stomach-pain"]
+          }
+        },
+        {
+          "title": "Dizziness",
+          "text": "Hormone changes can make you feel faint. Get up slowly after sitting or lying down, sit down quickly if you feel faint, and turn onto your side if you feel faint lying on your back.",
+          "cite": ["nhs-common-problems"],
+          "call": {
+            "text": "Get checked right away if you faint, if dizziness keeps coming back over many days, or if it comes with sudden breathlessness or chest pain. If you are bleeding and feel faint or dizzy, get emergency help (999 in the UK).",
+            "cite": ["nhs-get-help", "cdc-warning-signs", "nhs-bleeding"]
+          }
+        },
+        {
+          "title": "Feeling emotional",
+          "text": "It is natural to feel lots of different emotions in pregnancy, and mood changes can start early. Talk about your feelings with someone you trust, make time for things you enjoy, and stay active if you can, as exercise can lift your mood.",
+          "cite": ["nhs-get-help", "nhs-signs-pregnant", "nhs-mental-health"],
+          "call": {
+            "text": "Talk to your midwife or doctor if you are worried about your mental health, or if stress, anxiety, or low mood is affecting your daily life. Support is available. Get help right away if you have thoughts of harming yourself or your baby.",
+            "cite": ["nhs-mental-health", "nhs-get-help", "cdc-warning-signs"]
+          }
+        },
+        {
+          "title": "Headaches",
+          "text": "Headaches can be common in early pregnancy and usually improve as it goes on. Drink plenty of fluids, get enough sleep, and rest and relax. Ask your midwife, doctor, or pharmacist before taking any medicine.",
+          "cite": ["nhs-headaches", "medline-aches"],
+          "call": {
+            "text": "Call your midwife, doctor, or maternity unit right away for a severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or a sudden increase in swelling of your face, hands, or feet. These can be signs of preeclampsia. Tell them too about headaches that get worse and do not go away easily.",
+            "cite": ["nhs-headaches", "medline-aches", "cdc-warning-signs"]
+          }
+        },
+        {
+          "title": "Heartburn",
+          "text": "Hormones, and your growing baby pressing on your stomach, can let stomach acid come back up. Eat small meals often, avoid eating within 3 hours of bedtime, sit up straight while you eat and just after, and prop up your head and shoulders in bed. If you buy antacids, tell the pharmacist you are pregnant, as some are not suitable.",
+          "cite": ["nhs-heartburn", "medline-common"],
+          "call": {
+            "text": "Talk to your midwife or doctor if self-help does not work, or if you have trouble swallowing, a hoarse voice, a cough that keeps coming back, swollen glands in your neck, weight loss, or pain or swelling in your stomach. Call right away if heartburn does not go away with antacids, as this can be a sign of preeclampsia.",
+            "cite": ["nhs-heartburn", "nhs-swelling"]
+          }
+        },
+        {
+          "title": "Hemorrhoids",
+          "text": "Hemorrhoids (piles) are swollen blood vessels in or around your bottom. They can itch, ache, or bleed a little. Eat plenty of fiber, drink water, avoid straining, and hold a cloth wrung out in ice water against them to ease the pain.",
+          "cite": ["nhs-piles", "medline-common"],
+          "call": {
+            "text": "Ask your midwife, doctor, or pharmacist before using any cream or medicine on them.",
+            "cite": ["nhs-piles"]
+          }
+        },
+        {
+          "title": "Itching",
+          "text": "Mild itching is common as your hormones change and your skin stretches. Pat or tap your skin rather than scratching, take cool or warm (not hot) baths or showers of no more than 20 minutes, use an unperfumed moisturizer, and wear loose clothes made of natural fibers like cotton.",
+          "cite": ["nhs-itching"],
+          "call": {
+            "text": "Get urgent help if your skin is very itchy (for example, it keeps you awake), your palms or soles itch, or the itching is worse at night. These can be signs of a liver condition called intrahepatic cholestasis of pregnancy, which needs urgent treatment. Call your maternity unit, midwife, or doctor, or NHS 111 in the UK if you cannot reach them.",
+            "cite": ["nhs-itching", "nhs-get-help"]
+          }
+        },
+        {
+          "title": "Leg cramps",
+          "text": "Cramp is a sudden, sharp pain, usually in your calf or foot, and most common at night. Regular gentle exercise, especially ankle and leg movements, may help prevent it. Pulling your toes hard toward your ankle, rubbing the muscle, or stretching your legs before bed may help.",
+          "cite": ["nhs-common-problems", "medline-aches"],
+          "call": {
+            "text": "Tell your midwife or doctor right away if one leg is painful, swollen, red, or warm, especially if the other leg is not. This can be a sign of a blood clot.",
+            "cite": ["medline-aches", "cdc-warning-signs", "nhs-get-help"]
+          }
+        },
+        {
+          "title": "Nausea and vomiting",
+          "text": "Morning sickness can happen at any time of day or night and usually clears up by weeks 16 to 20. Rest, eat small, frequent meals of plain foods, sip fluids little and often, and avoid smells that make you feel sick. Foods or drinks with ginger may help.",
+          "cite": ["nhs-vomiting"],
+          "call": {
+            "text": "Call your midwife or doctor (or NHS 111 in the UK) if you are being sick and have very dark pee or have not peed in 8 hours, cannot keep food or fluids down for 24 hours, feel very weak, dizzy, or faint when you stand, have belly pain or a high temperature, vomit blood, or have lost weight. Severe sickness can need treatment.",
+            "cite": ["nhs-vomiting"]
+          }
+        },
+        {
+          "title": "Nosebleeds",
+          "text": "Nosebleeds are more common in pregnancy. Sit down, lean forward, and pinch your nose just above the nostrils for 10 to 15 minutes while you breathe through your mouth. Drinking plenty of fluids, a saline nasal spray, or a humidifier may help.",
+          "cite": ["nhs-nosebleed", "medline-common"],
+          "call": {
+            "text": "Go to the emergency room (A&E in the UK) if a nosebleed lasts longer than 10 to 15 minutes, the bleeding seems heavy, you swallow a lot of blood and vomit, or you feel weak or dizzy or have trouble breathing. See your midwife or doctor if you get nosebleeds often.",
+            "cite": ["nhs-nosebleed"]
+          }
+        },
+        {
+          "title": "Peeing more",
+          "text": "You may pee more often early on, and again later as your baby's head presses on your bladder. Drink plenty during the day, cut back on drinks in the late evening, and try pelvic floor (Kegel) exercises if you leak.",
+          "cite": ["nhs-common-problems", "medline-common"],
+          "call": {
+            "text": "Contact your midwife or doctor within 24 hours if it hurts to pee or you see blood in your pee, as you may have a urine infection. Tell them too about any change in the smell or color of your pee.",
+            "cite": ["nhs-common-problems", "medline-common"]
+          }
+        },
+        {
+          "title": "Pelvic pain",
+          "text": "Pelvic girdle pain comes from pelvic joints that are stiff or move unevenly. It is not harmful to your baby, but it can be painful and make it hard to get around. Rest when you can, wear supportive shoes, and put a pillow between your legs in bed. You may be referred to a physical therapist.",
+          "cite": ["nhs-pelvic-pain"],
+          "call": {
+            "text": "Contact your midwife or doctor if pelvic pain makes it hard to move around, get out of a car, turn over in bed, or go up and down stairs, or if it is causing you a lot of distress.",
+            "cite": ["nhs-pelvic-pain"]
+          }
+        },
+        {
+          "title": "Round ligament pain",
+          "text": "As your womb grows, stretching ligaments can cause a sharp pain or cramp on one side of your lower belly, or in your groin, most often between weeks 18 and 24. Moving slowly and changing position can help.",
+          "cite": ["medline-aches", "nhs-stomach-pain"],
+          "call": {
+            "text": "See your midwife or doctor right away if the pain is constant or severe, or if you have pain with bleeding, fever, or possible contractions.",
+            "cite": ["medline-aches", "nhs-stomach-pain"]
+          }
+        },
+        {
+          "title": "Shortness of breath",
+          "text": "Feeling a little out of breath is common, early on because of hormones and later because your womb leaves your lungs less room. Sit up straight, sleep propped up on a pillow, rest when you feel short of breath, and move at a slower pace.",
+          "cite": ["medline-common", "nhs-get-help"],
+          "call": {
+            "text": "Get checked right away if breathlessness comes on suddenly, happens when you lie down, or comes with chest pain or dizziness. For severe chest pain or breathlessness that does not go away, call 911 in the US. In the UK, call 999 if you think it is life-threatening.",
+            "cite": ["nhs-get-help", "medline-common"]
+          }
+        },
+        {
+          "title": "Skin changes",
+          "text": "Your nipples and the skin around them, birthmarks, moles, and freckles may darken, and a dark line may appear down the middle of your belly. These changes gradually fade after birth. Your skin may burn more easily, so use a high-factor sunscreen and limit time in the sun.",
+          "cite": ["nhs-common-problems"]
+        },
+        {
+          "title": "Sleep problems",
+          "text": "Sleep can be hard with a growing bump, trips to the bathroom, and heartburn. Sleep on your side with pillows, go to bed and get up at the same times each day, avoid caffeine in the evening, and do something relaxing before bed.",
+          "cite": ["nhs-tiredness", "medline-sleep"],
+          "call": {
+            "text": "Tell your midwife or doctor if lack of sleep is bothering you, or if sleeplessness comes with feeling hopeless or losing interest in things you used to enjoy. Treatment is available.",
+            "cite": ["nhs-tiredness"]
+          }
+        },
+        {
+          "title": "Stretch marks",
+          "text": "Stretch marks are narrow streaks, usually on your belly and sometimes on your thighs or breasts. They are not harmful and may gradually fade to paler lines after birth. There is no reliable evidence that creams remove them, and little evidence that oils or creams prevent them.",
+          "cite": ["nhs-stretch-marks"]
+        },
+        {
+          "title": "Swelling",
+          "text": "Some swelling in your legs, ankles, feet, and fingers is normal, especially at the end of the day, in hot weather, and later in pregnancy. Rest with your feet up, avoid standing for long, wear comfortable shoes, and take regular walks.",
+          "cite": ["nhs-swelling", "medline-common"],
+          "call": {
+            "text": "Call your midwife, doctor, or maternity unit right away if swelling in your face, hands, or feet suddenly gets worse, or if you have a very bad headache, vision problems, severe pain just below your ribs, heartburn that antacids do not help, vomiting, or feel very unwell. These can be signs of preeclampsia.",
+            "cite": ["nhs-swelling", "nhs-get-help"]
+          }
+        },
+        {
+          "title": "Tiredness",
+          "text": "Feeling very tired is common, especially in the first 12 weeks, and again later as you carry more weight. Rest when you can, accept help, eat well, and stay active, for example with a short walk.",
+          "cite": ["nhs-tiredness", "medline-common"],
+          "call": {
+            "text": "Tell your midwife or doctor if you feel hopeless or lose interest in things you used to enjoy, as this can be a sign of depression. Get checked right away if you suddenly feel very tired and weak, or do not have enough energy to get through your day.",
+            "cite": ["nhs-tiredness", "cdc-warning-signs"]
+          }
+        },
+        {
+          "title": "Vaginal bleeding",
+          "text": "Bleeding in pregnancy is not always serious, but it can sometimes need urgent treatment, so always get it checked.",
+          "cite": ["nhs-bleeding", "medline-bleeding"],
+          "call": {
+            "text": "Treat any bleeding as a potential emergency and call your midwife, doctor, or maternity unit right away. Get emergency help (999 in the UK) if the bleeding is heavy, soaking a pad soon after you put it on, or comes with severe pain, shoulder pain, or feeling sick, faint, or dizzy.",
+            "cite": ["nhs-bleeding", "medline-bleeding"]
+          }
+        },
+        {
+          "title": "Vaginal discharge",
+          "text": "It is normal to have more discharge in pregnancy. Healthy discharge is usually thin, clear or milky white, and should not smell unpleasant. Loose cotton underwear and avoiding perfumed soaps and bath products may help.",
+          "cite": ["nhs-discharge", "medline-common"],
+          "call": {
+            "text": "Tell your midwife or doctor if discharge smells unpleasant, is green or yellow, or comes with itching, soreness, or pain when you pee, as some infections need treatment. Contact them straight away about any bleeding or fluid leaking from your vagina.",
+            "cite": ["nhs-discharge", "medline-common", "nhs-get-help"]
+          }
+        },
+        {
+          "title": "Varicose veins",
+          "text": "Varicose veins are swollen veins, usually in the legs. They can be uncomfortable but are not harmful, and they usually get better after birth. Avoid standing for long, try not to cross your legs, raise your legs when you can, and consider compression stockings.",
+          "cite": ["nhs-common-problems", "medline-common"],
+          "call": {
+            "text": "Tell your midwife or doctor right away if one leg is painful, swollen, red, or warm, especially if the other leg is not. This can be a sign of a blood clot.",
+            "cite": ["medline-aches", "cdc-warning-signs", "nhs-get-help"]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "nhs-back-pain": { "publisher": "NHS", "title": "Back pain in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/back-pain/" },
+    "nhs-gum-disease": { "publisher": "NHS", "title": "Gum disease - NHS", "url": "https://www.nhs.uk/conditions/gum-disease/" },
+    "nhs-week-10": { "publisher": "NHS", "title": "10 weeks pregnant guide - Best Start in Life - NHS", "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/" },
+    "nhs-labour-signs": { "publisher": "NHS", "title": "Signs that labour has begun - NHS", "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/" },
+    "nhs-signs-pregnant": { "publisher": "NHS", "title": "Signs and symptoms that might mean you're pregnant - NHS", "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/" },
+    "nhs-common-problems": { "publisher": "NHS", "title": "Common health problems in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/common-health-problems/" },
+    "nhs-carpal-tunnel": { "publisher": "NHS", "title": "Carpal tunnel syndrome - NHS", "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/" },
+    "nhs-stomach-pain": { "publisher": "NHS", "title": "Stomach pain in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/" },
+    "nhs-get-help": { "publisher": "NHS", "title": "Pregnancy symptoms you need to get help for - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/" },
+    "nhs-mental-health": { "publisher": "NHS", "title": "Mental health in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/keeping-well/mental-health/" },
+    "nhs-headaches": { "publisher": "NHS", "title": "Headaches in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/headaches/" },
+    "nhs-heartburn": { "publisher": "NHS", "title": "Indigestion and heartburn in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/indigestion-and-heartburn/" },
+    "nhs-piles": { "publisher": "NHS", "title": "Piles in pregnancy", "url": "https://www.nhs.uk/pregnancy/common-symptoms/piles/" },
+    "nhs-itching": { "publisher": "NHS", "title": "Itching in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/complications/itching-and-intrahepatic-cholestasis/" },
+    "nhs-vomiting": { "publisher": "NHS", "title": "Vomiting and morning sickness - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/" },
+    "nhs-nosebleed": { "publisher": "NHS", "title": "Nosebleed - NHS", "url": "https://www.nhs.uk/conditions/nosebleed/" },
+    "nhs-pelvic-pain": { "publisher": "NHS", "title": "Pelvic pain in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/pelvic-pain/" },
+    "nhs-tiredness": { "publisher": "NHS", "title": "Tiredness and sleep problems - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/" },
+    "nhs-stretch-marks": { "publisher": "NHS", "title": "Stretch marks in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/stretch-marks/" },
+    "nhs-swelling": { "publisher": "NHS", "title": "Swollen ankles, feet and fingers in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/swollen-ankles-feet-and-fingers/" },
+    "nhs-bleeding": { "publisher": "NHS", "title": "Vaginal bleeding in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/" },
+    "nhs-discharge": { "publisher": "NHS", "title": "Vaginal discharge - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-discharge/" },
+    "medline-common": { "publisher": "NIH", "title": "Common symptoms during pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000583.htm" },
+    "medline-aches": { "publisher": "NIH", "title": "Aches and pains during pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000580.htm" },
+    "medline-sleep": { "publisher": "NIH", "title": "Problems sleeping during pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000559.htm" },
+    "medline-labor": { "publisher": "NIH", "title": "Am I in labor?: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000508.htm" },
+    "medline-bleeding": { "publisher": "NIH", "title": "Vaginal bleeding in pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/article/003264.htm" },
+    "cdc-warning-signs": { "publisher": "CDC", "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC", "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html" }
+  }
+}

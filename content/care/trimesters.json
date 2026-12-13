@@ -1,0 +1,321 @@
+{
+  "id": "trimesters",
+  "title": "Your trimesters",
+  "summary": "A gentle map of pregnancy in three parts: how your baby grows, what your body may be doing, and what is worth thinking about in each stage.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "First trimester (weeks 1 to 13)",
+      "tone": "info",
+      "intro": {
+        "text": "The early weeks bring fast change. Pregnancy hormones start to kick in, and by week 12 your baby's internal organs and muscles have grown.",
+        "cite": [
+          "nhs-week-4",
+          "nhs-week-12"
+        ]
+      },
+      "items": [
+        {
+          "title": "Your baby",
+          "text": "By about week 12, your baby's internal organs and muscles have grown, the heartbeat can be picked up on an ultrasound scan, and the skeleton is hardening from soft tissue into bone.",
+          "cite": [
+            "nhs-week-12"
+          ]
+        },
+        {
+          "title": "Your body",
+          "text": "To start with, you may have no symptoms at all. You may feel tired, have sore breasts, feel sick, or need to pee more often. You probably will not look pregnant yet.",
+          "cite": [
+            "nhs-week-4",
+            "nhs-signs-pregnant"
+          ],
+          "call": {
+            "text": "Get medical advice about any bleeding, even light spotting, and about stomach or pelvic pain. If you are bleeding and it is heavy, or you have severe belly pain or shoulder pain, or feel faint or dizzy, get emergency help (999 in the UK).",
+            "cite": [
+              "nhs-week-4",
+              "nhs-signs-pregnant",
+              "nhs-bleeding"
+            ]
+          }
+        },
+        {
+          "title": "Folic acid and vitamin D",
+          "text": "The NHS advises taking 400 micrograms of folic acid a day until at least week 12, and suggests a daily 10 microgram vitamin D supplement from October to early March. In the US, the CDC advises 400 micrograms of folic acid a day for anyone who could become pregnant, and to keep taking it during pregnancy.",
+          "cite": [
+            "nhs-week-4",
+            "cdc-folic-acid"
+          ]
+        },
+        {
+          "title": "Your first appointments",
+          "text": "In the UK, your booking appointment usually happens between weeks 8 and 12, and a dating scan between weeks 8 and 14. In the US, you choose a provider for your pregnancy and birth, who will see you many times for prenatal care.",
+          "cite": [
+            "nhs-week-12",
+            "medline-prenatal"
+          ]
+        },
+        {
+          "title": "Looking after yourself",
+          "text": "Avoid alcohol and recreational drugs, limit caffeine, and stop smoking if you smoke. Tell your midwife or doctor about any long-term condition and any medicines you take, and do not stop a regular medicine without talking to your doctor first.",
+          "cite": [
+            "nhs-week-12",
+            "medline-prenatal"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Second trimester (weeks 14 to 27)",
+      "tone": "info",
+      "intro": {
+        "text": "Early sickness often eases and a small bump may start to show. You may begin to feel your baby move.",
+        "cite": [
+          "nhs-week-12",
+          "nhs-week-13"
+        ]
+      },
+      "items": [
+        {
+          "title": "Your baby",
+          "text": "Your baby's movements start to look more deliberate. You may not feel them until around week 17, and by week 20 you may feel bubbling or fluttering, then kicks and turns. By week 27, all the organs are maturing.",
+          "cite": [
+            "nhs-week-13",
+            "nhs-week-20",
+            "nhs-week-27"
+          ],
+          "call": {
+            "text": "Contact your midwife or maternity unit straight away if your baby is moving less than usual or you notice any change in their movements. Do not wait until the next day.",
+            "cite": [
+              "nhs-get-help",
+              "nhs-labour-signs",
+              "medline-prenatal"
+            ]
+          }
+        },
+        {
+          "title": "Your body",
+          "text": "The urge to pee often may ease as your womb moves away from your bladder. You may get round ligament pain on the side of your belly, leg cramps, nosebleeds, swollen or bleeding gums, or darker patches of skin on your face.",
+          "cite": [
+            "nhs-week-13",
+            "nhs-week-20"
+          ],
+          "call": {
+            "text": "Get medical advice for any bleeding, including light spotting.",
+            "cite": [
+              "nhs-week-13"
+            ]
+          }
+        },
+        {
+          "title": "Scans and checks",
+          "text": "In the UK, your anomaly scan is usually around week 20, and at 16 weeks your midwife checks your blood pressure and a urine sample for protein. In the US, your provider plans tests such as ultrasound scans and a blood sugar test for gestational diabetes.",
+          "cite": [
+            "nhs-week-20",
+            "nhs-week-16",
+            "medline-prenatal"
+          ]
+        },
+        {
+          "title": "Eating well",
+          "text": "You do not need to eat for two. The NHS says you need no extra calories until week 28, then another 200 a day. US advice from the NIH, based on the CDC, is about 340 extra calories a day in the second trimester and 450 in the third, if you are at a healthy weight.",
+          "cite": [
+            "nhs-week-27",
+            "nhs-week-12",
+            "niddk-tips"
+          ]
+        },
+        {
+          "title": "Time to plan",
+          "text": "Pelvic floor exercises can help prevent leaks when you laugh, sneeze, or cough. It is also a good time to look into childbirth classes and think about where you would like to give birth. In the UK, you can ask for a risk assessment at work, and the NHS says you should not be lifting heavy things.",
+          "cite": [
+            "nhs-week-16",
+            "nhs-week-27"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Third trimester (week 28 to birth)",
+      "tone": "info",
+      "intro": {
+        "text": "Your baby's organs keep maturing as birth gets closer, and your thoughts may turn to the birth and life with a newborn.",
+        "cite": [
+          "nhs-week-27",
+          "nhs-week-36"
+        ]
+      },
+      "items": [
+        {
+          "title": "Your baby",
+          "text": "Your baby is putting on fat, and by week 32 is probably head down, ready for birth. By week 36, the lungs are probably mature enough to breathe without help.",
+          "cite": [
+            "nhs-week-32",
+            "nhs-week-36"
+          ]
+        },
+        {
+          "title": "Your body",
+          "text": "You may have backache, swollen hands and feet, heartburn, hemorrhoids, Braxton Hicks tightenings, and trouble sleeping. You may also leak a little pee when you laugh or cough, as your pelvic floor muscles relax to prepare for birth.",
+          "cite": [
+            "nhs-week-32",
+            "nhs-week-36"
+          ],
+          "call": {
+            "text": "Call your midwife or maternity unit right away about sudden swelling of your face, hands, or feet, a severe headache or vision problems, any bleeding, fluid leaking from your vagina, or a change in your baby's movements.",
+            "cite": [
+              "nhs-get-help"
+            ]
+          }
+        },
+        {
+          "title": "Your baby's movements",
+          "text": "You should keep feeling your baby move, at the same rate, until you give birth.",
+          "cite": [
+            "nhs-week-32"
+          ],
+          "call": {
+            "text": "If your baby is moving less, the pattern changes, or your baby stops moving, contact your midwife or maternity unit straight away. Do not wait until the next day.",
+            "cite": [
+              "nhs-week-32",
+              "nhs-labour-signs",
+              "medline-labor"
+            ]
+          }
+        },
+        {
+          "title": "Sleeping on your side",
+          "text": "From 28 weeks, the NHS advises going to sleep on your side, and MedlinePlus says it is best not to sleep flat on your back. If you wake up on your back, just turn onto your side. Pillows between your knees or under your bump can help.",
+          "cite": [
+            "nhs-tiredness",
+            "medline-sleep"
+          ]
+        },
+        {
+          "title": "Vaccines",
+          "text": "In the UK, the whooping cough vaccine is offered from 16 weeks, usually at your 20-week scan, and works best before 32 weeks. The RSV vaccine is offered from 28 weeks. In the US, the CDC recommends Tdap (whooping cough) in each pregnancy, early in weeks 27 to 36, and either an RSV vaccine at weeks 32 to 36 (September to January in most areas) or an RSV antibody for your baby.",
+          "cite": [
+            "nhs-whooping-cough",
+            "nhs-rsv",
+            "cdc-vaccines"
+          ]
+        },
+        {
+          "title": "Getting ready for birth",
+          "text": "Talk with your midwife or doctor about where you would like to give birth, and write a birth plan if you would like one. Pack your bag ahead of time, think about how you will feed your baby, and plan the contraception you would like after birth.",
+          "cite": [
+            "nhs-week-27",
+            "nhs-week-36",
+            "medline-prenatal"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "nhs-week-4": {
+      "publisher": "NHS",
+      "title": "4 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/"
+    },
+    "nhs-week-12": {
+      "publisher": "NHS",
+      "title": "12 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/"
+    },
+    "nhs-week-13": {
+      "publisher": "NHS",
+      "title": "13 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-13/"
+    },
+    "nhs-week-16": {
+      "publisher": "NHS",
+      "title": "16 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/"
+    },
+    "nhs-week-20": {
+      "publisher": "NHS",
+      "title": "20 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/"
+    },
+    "nhs-week-27": {
+      "publisher": "NHS",
+      "title": "27 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-27/"
+    },
+    "nhs-week-32": {
+      "publisher": "NHS",
+      "title": "32 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/"
+    },
+    "nhs-week-36": {
+      "publisher": "NHS",
+      "title": "36 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/"
+    },
+    "nhs-signs-pregnant": {
+      "publisher": "NHS",
+      "title": "Signs and symptoms that might mean you're pregnant - NHS",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+    },
+    "nhs-get-help": {
+      "publisher": "NHS",
+      "title": "Pregnancy symptoms you need to get help for - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/"
+    },
+    "nhs-bleeding": {
+      "publisher": "NHS",
+      "title": "Vaginal bleeding in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/"
+    },
+    "nhs-tiredness": {
+      "publisher": "NHS",
+      "title": "Tiredness and sleep problems - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/"
+    },
+    "nhs-whooping-cough": {
+      "publisher": "NHS",
+      "title": "Whooping cough vaccine - NHS",
+      "url": "https://www.nhs.uk/vaccinations/whooping-cough-vaccine/"
+    },
+    "nhs-rsv": {
+      "publisher": "NHS",
+      "title": "RSV vaccine - NHS",
+      "url": "https://www.nhs.uk/vaccinations/rsv-vaccine/"
+    },
+    "cdc-folic-acid": {
+      "publisher": "CDC",
+      "title": "About Folic Acid | Folic Acid | CDC",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "cdc-vaccines": {
+      "publisher": "CDC",
+      "title": "Guidelines for Vaccinating Pregnant Women | Pregnancy & Vaccines | CDC",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+    },
+    "niddk-tips": {
+      "publisher": "NIH",
+      "title": "Health Tips for Pregnant Women",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-pregnant-women"
+    },
+    "medline-prenatal": {
+      "publisher": "NIH",
+      "title": "Pregnancy care: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/007214.htm"
+    },
+    "medline-sleep": {
+      "publisher": "NIH",
+      "title": "Problems sleeping during pregnancy: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000559.htm"
+    },
+    "medline-labor": {
+      "publisher": "NIH",
+      "title": "Am I in labor?: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000508.htm"
+    }
+  }
+}

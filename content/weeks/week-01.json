@@ -1,0 +1,104 @@
+{
+  "week": 1,
+  "title": "Your body is getting ready",
+  "highlight": {
+    "text": "Pregnancy is counted from the first day of your last period, so in week 1 there is no baby yet. Your body is at the start of a new cycle.",
+    "cite": [
+      "nhs-week-4",
+      "nhs-fertility"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your period marks day 1 of a new cycle. Pregnancy is dated from that day, even though conception happens about two weeks later in a typical 28-day cycle.",
+      "cite": [
+        "nhs-week-4",
+        "nhs-fertility",
+        "nichd-conception"
+      ]
+    },
+    {
+      "text": "You are born with all the eggs you will ever have, and usually one egg is released each cycle.",
+      "cite": [
+        "nichd-conception",
+        "nhs-fertility"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "A period is the bleeding part of the cycle and usually lasts about 2 to 7 days.",
+      "cite": [
+        "nhs-fertility"
+      ]
+    }
+  ],
+  "symptoms": [],
+  "food": [
+    {
+      "text": "In the US, the CDC advises anyone who could become pregnant to get 400 micrograms of folic acid a day, starting at least a month before conception.",
+      "cite": [
+        "cdc-folic"
+      ]
+    },
+    {
+      "text": "In the UK, the NHS advises a 400 microgram folic acid supplement every day from when you start trying for a baby until at least week 12 of pregnancy.",
+      "cite": [
+        "nhs-vitamins",
+        "nhs-week-4"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Start a 400 microgram folic acid supplement if you might get pregnant",
+    "Note the first day of your period; it dates your pregnancy",
+    "Ask your doctor or pharmacist before changing any regular medicine"
+  ],
+  "myth": {
+    "myth": "Prenatal vitamins make up for any diet",
+    "fact": {
+      "text": "It's best to get most of your vitamins and minerals from a varied diet. Supplements such as folic acid are taken on top of healthy eating, not instead of it.",
+      "cite": [
+        "nhs-diet",
+        "nhs-vitamins"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-folic": {
+      "publisher": "CDC",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-fertility": {
+      "publisher": "NHS",
+      "title": "Periods and fertility in the menstrual cycle",
+      "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/"
+    },
+    "nhs-vitamins": {
+      "publisher": "NHS",
+      "title": "Vitamins and supplements in pregnancy",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/vitamins-and-supplements-in-pregnancy/"
+    },
+    "nhs-week-4": {
+      "publisher": "NHS",
+      "title": "4 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-4/"
+    },
+    "nichd-conception": {
+      "publisher": "NIH",
+      "title": "Women's Health Infographic: Conception (Text Alternative)",
+      "url": "https://www.nichd.nih.gov/newsroom/digital-media/infographics/conception-textalt"
+    }
+  }
+}

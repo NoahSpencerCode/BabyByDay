@@ -1,0 +1,108 @@
+{
+  "week": 12,
+  "title": "A heartbeat on the scan",
+  "highlight": {
+    "text": "Your baby's organs and muscles are growing, and the heartbeat can be picked up on an ultrasound scan.",
+    "cite": [
+      "nhs-week-12"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The internal organs and muscles are growing, and the heartbeat can be picked up on an ultrasound scan.",
+      "cite": [
+        "nhs-week-12"
+      ]
+    },
+    {
+      "text": "The skeleton is gradually hardening from soft tissue into bone.",
+      "cite": [
+        "nhs-week-12"
+      ]
+    },
+    {
+      "text": "The sex organs have formed, though a scan usually can't show the sex until later in pregnancy.",
+      "cite": [
+        "nhs-week-12"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "The placenta has probably taken over from the yolk sac as your baby's food source, so your hormones may settle a little. As sickness eases, you may feel hungrier.",
+      "cite": [
+        "nhs-week-12"
+      ]
+    },
+    {
+      "text": "How much weight people gain varies. In the UK, the NHS says most gain 10 to 12.5 kg, mostly after week 20. In the US, the advice depends on your BMI before pregnancy.",
+      "cite": [
+        "nhs-week-12",
+        "cdc-weight"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Nausea",
+      "helps": {
+        "text": "For most people, morning sickness clears up by weeks 16 to 20. Call your midwife or doctor if you can't keep food or fluids down for 24 hours.",
+        "cite": [
+          "nhs-sickness"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need extra calories yet. In the US, the CDC suggests about 340 extra a day in the second trimester and 450 in the third. In the UK, the NHS suggests about 200 extra a day from week 28.",
+      "cite": [
+        "cdc-weight",
+        "nhs-week-12"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Eat regular, balanced meals as your appetite comes back",
+    "Ask your midwife or doctor what weight gain is healthy for you",
+    "Call your midwife or doctor if you can't keep fluids down for 24 hours"
+  ],
+  "myth": {
+    "myth": "You need to eat for two",
+    "fact": {
+      "text": "You don't need to eat for two. You may feel hungrier than usual, but you need no extra calories in the first trimester, and only a few hundred a day later on.",
+      "cite": [
+        "nhs-diet",
+        "nhs-week-12",
+        "cdc-weight"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-weight": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-sickness": {
+      "publisher": "NHS",
+      "title": "Vomiting and morning sickness",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+    },
+    "nhs-week-12": {
+      "publisher": "NHS",
+      "title": "12 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-12/"
+    }
+  }
+}

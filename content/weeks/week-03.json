@@ -1,0 +1,100 @@
+{
+  "week": 3,
+  "title": "Egg meets sperm",
+  "highlight": {
+    "text": "In a fallopian tube, one sperm fertilizes the egg. Over the next several days, the new embryo travels to your uterus and attaches to its lining.",
+    "cite": [
+      "nichd-conception"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Fertilization happens in a fallopian tube, when one sperm joins the egg to form an embryo.",
+      "cite": [
+        "nichd-conception"
+      ]
+    },
+    {
+      "text": "After several days, the embryo reaches your uterus and attaches to its lining, where the pregnancy can grow.",
+      "cite": [
+        "nichd-conception"
+      ]
+    },
+    {
+      "text": "Sperm can survive for several days, so fertilization can follow sex from several days before ovulation.",
+      "cite": [
+        "nichd-conception"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "It's normal to feel nothing yet. Pregnancy symptoms usually start around 4 to 6 weeks, and most home tests work from the first day of a missed period.",
+      "cite": [
+        "nhs-signs",
+        "nhs-test"
+      ]
+    }
+  ],
+  "symptoms": [],
+  "food": [
+    {
+      "text": "Eat a varied diet with plenty of fruit and vegetables, and keep up your folic acid supplement.",
+      "cite": [
+        "nhs-diet",
+        "nhs-vitamins"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Keep taking your folic acid every day",
+    "Wait until your period is late to take a home test",
+    "Eat a varied diet with plenty of fruit and vegetables"
+  ],
+  "myth": {
+    "myth": "You have to give up your cat",
+    "fact": {
+      "text": "Stroking a cat or having one as a pet doesn't give you toxoplasmosis. To lower the risk, avoid touching cat poop, wear gloves if you have to empty a litter box, and wash your hands afterward.",
+      "cite": [
+        "nhs-toxo"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    },
+    "nhs-signs": {
+      "publisher": "NHS",
+      "title": "Signs and symptoms that might mean you're pregnant",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+    },
+    "nhs-test": {
+      "publisher": "NHS",
+      "title": "Doing a pregnancy test",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
+    },
+    "nhs-toxo": {
+      "publisher": "NHS",
+      "title": "Toxoplasmosis",
+      "url": "https://www.nhs.uk/conditions/toxoplasmosis/"
+    },
+    "nhs-vitamins": {
+      "publisher": "NHS",
+      "title": "Vitamins and supplements in pregnancy",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/vitamins-and-supplements-in-pregnancy/"
+    },
+    "nichd-conception": {
+      "publisher": "NIH",
+      "title": "Women's Health Infographic: Conception (Text Alternative)",
+      "url": "https://www.nichd.nih.gov/newsroom/digital-media/infographics/conception-textalt"
+    }
+  }
+}

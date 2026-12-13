@@ -1,0 +1,119 @@
+{
+  "week": 37,
+  "title": "Your baby could arrive any day",
+  "highlight": {
+    "text": "From 37 weeks, birth isn't premature. The NHS calls this full term, while in the US full term starts at 39 weeks. Labor could start any day, or you may wait a few more weeks.",
+    "cite": [
+      "nhs-week-37",
+      "nichd-terms",
+      "cdc-preterm"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is probably big and mature enough to survive outside the womb.",
+      "cite": [
+        "nhs-week-37"
+      ]
+    },
+    {
+      "text": "They are practicing facial expressions such as frowning and smiling. These are random and don't show how they feel.",
+      "cite": [
+        "nhs-week-37"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Around 95% of babies are head down by now. When the head moves down into your pelvis, it's called engaged, and your bump may drop a little. If your baby is still bottom down (breech), there's still time for them to turn.",
+      "cite": [
+        "nhs-week-37"
+      ]
+    },
+    {
+      "text": "Signs that labor may be starting include contractions, a \"show\" (a sticky blob of mucus that may be yellow or bloody), backache, an urge to use the toilet, and your waters breaking. If your waters break or you're losing more blood than a show, call your midwife, doctor or maternity unit straight away.",
+      "cite": [
+        "nhs-week-37",
+        "nhs-labour-signs"
+      ]
+    },
+    {
+      "text": "You may notice more discharge, and Braxton Hicks contractions that can feel uncomfortable but shouldn't hurt. A sudden urge to clean, called nesting, is common, but try not to overdo it.",
+      "cite": [
+        "nhs-week-37"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Heartburn and frequent peeing",
+      "helps": {
+        "text": "These may ease as your baby moves down into your pelvis. Mention any worry to your midwife or doctor.",
+        "cite": [
+          "nhs-week-37"
+        ]
+      }
+    },
+    {
+      "name": "Nesting urge",
+      "helps": {
+        "text": "A burst of energy to clean and tidy is common. Rest as much as you can.",
+        "cite": [
+          "nhs-week-37"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Go easy on caffeine and avoid alcohol. If you smoke, your midwife or doctor can help you stop.",
+      "cite": [
+        "nhs-week-37"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Know the signs of labor and keep your midwife's or hospital's number handy.",
+    "Finish packing your hospital bag.",
+    "Save your energy; don't overdo the cleaning.",
+    "Make a plan for who will look after other children or pets."
+  ],
+  "myth": {
+    "myth": "Going into labor at 37 weeks is too early",
+    "fact": {
+      "text": "Labor that starts at 37 weeks isn't premature, because preterm means before 37 weeks. The NHS calls this full term. In the US, full term starts at 39 weeks, and planned births usually wait until then unless there's a medical reason.",
+      "cite": [
+        "cdc-preterm",
+        "nhs-week-37",
+        "nichd-terms"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-preterm": {
+      "publisher": "CDC",
+      "title": "Preterm Birth | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/preterm-birth/index.html"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-week-37": {
+      "publisher": "NHS",
+      "title": "37 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-37/"
+    },
+    "nichd-terms": {
+      "publisher": "NIH",
+      "title": "Know Your Terms: Moms-to-be - NCMHEP | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "url": "https://www.nichd.nih.gov/ncmhep/initiatives/know-your-terms/moms"
+    }
+  }
+}

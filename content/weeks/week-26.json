@@ -1,0 +1,112 @@
+{
+  "week": 26,
+  "title": "Eyelids parting and a busy bump",
+  "highlight": {
+    "text": "Your baby's eyelids are starting to part, getting ready for their eyes to open and learn to blink.",
+    "cite": [
+      "nhs-w26"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Around now your baby's eyelids begin to part. Soon they'll open their eyes for the first time and learn to blink.",
+      "cite": [
+        "nhs-w26"
+      ]
+    },
+    {
+      "text": "There is a lot of activity in your bump at this stage.",
+      "cite": [
+        "nhs-w26"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may feel more tired, clumsy or uncoordinated, because your growing bump shifts your center of gravity. Allow extra time for usual activities.",
+      "cite": [
+        "nhs-w26"
+      ]
+    },
+    {
+      "text": "Leg cramps may get more frequent, especially at night. Pulling your toes upward or rubbing the sore muscle can help.",
+      "cite": [
+        "nhs-w26"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Leg cramps",
+      "helps": {
+        "text": "Do foot and ankle exercises, pull your toes upward, or rub the sore muscle. If one leg is painful and swollen, red or darker, get help straight away, as this can be a sign of a blood clot.",
+        "cite": [
+          "nhs-w26",
+          "nhs-dvt",
+          "cdc-hearher"
+        ]
+      }
+    },
+    {
+      "name": "Baby moving less than usual",
+      "helps": {
+        "text": "If your baby's movements slow down, change or stop, call your midwife, doctor or maternity unit straight away, even at night. Don't wait until the next day.",
+        "cite": [
+          "nhs-w26",
+          "nhs-movements",
+          "cdc-hearher"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "A varied, balanced diet with plenty of fruit and vegetables is what you need. You don't need to eat for two.",
+      "cite": [
+        "nhs-w26"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Call at once if movements slow or stop",
+    "Allow extra time for daily tasks",
+    "Pull your toes up if a cramp hits",
+    "UK: check what maternity pay you can claim"
+  ],
+  "myth": {
+    "myth": "All babies are born with blue eyes",
+    "fact": {
+      "text": "Not true. Eye color depends on genetics, and brown is very common. Your baby's eye color can keep changing for a while, but it has usually settled by about age 3.",
+      "cite": [
+        "nhs-w26"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-dvt": {
+      "publisher": "NHS",
+      "title": "DVT (deep vein thrombosis) - NHS",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-w26": {
+      "publisher": "NHS",
+      "title": "26 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-26/"
+    }
+  }
+}

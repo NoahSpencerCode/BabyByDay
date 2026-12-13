@@ -1,0 +1,181 @@
+{
+  "id": "weight-gain",
+  "title": "Weight gain",
+  "summary": "Weight is one small part of a healthy pregnancy. Bodies differ, and so do pregnancies. Here is what US and UK guidance says, so you can talk it over with your care team.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "The big picture (US)",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "How much to gain depends on your BMI before pregnancy. Work with your provider to set goals that take into account your age, weight and health.",
+        "cite": ["niddk-tips", "cdc-weight"]
+      },
+      "items": [
+        {
+          "title": "Many people gain more or less than the range",
+          "text": "In 2015, only about 1 in 3 women in the US with a full-term single baby gained within the recommended range. About half gained more, and about 1 in 5 gained less. Your provider can help you set goals that fit you.",
+          "cite": ["cdc-mmwr-gwg", "cdc-weight"]
+        },
+        {
+          "title": "Please do not diet",
+          "text": "Don't try to lose weight while you're pregnant. Your baby needs healthy foods and drinks, especially water, to grow. Some people lose a little weight early on, so mention it to your provider if that happens.",
+          "cite": ["niddk-tips"]
+        },
+        {
+          "title": "Eating for two is a myth",
+          "text": "It's best to gain weight slowly. In the first 3 months, your baby doesn't need many extra calories.",
+          "cite": ["niddk-tips"]
+        }
+      ]
+    },
+    {
+      "heading": "Suggested total gain by starting weight (US)",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "These Institute of Medicine ranges are for one baby, and they depend on your BMI before pregnancy.",
+        "cite": ["niddk-tips", "cdc-weight"]
+      },
+      "items": [
+        {
+          "title": "Underweight (BMI under 18.5)",
+          "text": "The suggested total gain for one baby is 28 to 40 pounds.",
+          "cite": ["niddk-tips", "cdc-weight"]
+        },
+        {
+          "title": "Healthy weight (BMI 18.5 to 24.9)",
+          "text": "The suggested total gain for one baby is 25 to 35 pounds.",
+          "cite": ["niddk-tips", "cdc-weight"]
+        },
+        {
+          "title": "Overweight (BMI 25 to 29.9)",
+          "text": "The suggested total gain for one baby is 15 to 25 pounds.",
+          "cite": ["niddk-tips", "cdc-weight"]
+        },
+        {
+          "title": "Obesity (BMI 30 or more)",
+          "text": "The suggested total gain for one baby is 11 to 20 pounds.",
+          "cite": ["niddk-tips"]
+        },
+        {
+          "title": "Twins or more",
+          "text": "For twins, CDC lists 50 to 62 pounds if you were underweight, 37 to 54 at a healthy weight, 31 to 50 if overweight and 25 to 42 with obesity. With triplets or more, talk with your provider about your goals.",
+          "cite": ["cdc-weight"]
+        }
+      ]
+    },
+    {
+      "heading": "Extra calories (US)",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "These amounts are for people at a healthy weight. Your needs may be different, depending on your weight before pregnancy, your age, how quickly you are gaining and whether you have more than one baby.",
+        "cite": ["niddk-tips"]
+      },
+      "items": [
+        {
+          "title": "First trimester",
+          "text": "No extra calories are needed.",
+          "cite": ["niddk-tips"]
+        },
+        {
+          "title": "Second trimester",
+          "text": "About 340 extra calories a day.",
+          "cite": ["niddk-tips"]
+        },
+        {
+          "title": "Third trimester",
+          "text": "About 450 extra calories a day. You may not need extra calories in the final weeks.",
+          "cite": ["niddk-tips"]
+        }
+      ]
+    },
+    {
+      "heading": "The big picture (UK)",
+      "region": "uk",
+      "tone": "info",
+      "intro": {
+        "text": "Weight gain in pregnancy varies a lot. If you're worried about your weight or your health, ask your midwife or GP.",
+        "cite": ["nhs-weight"]
+      },
+      "items": [
+        {
+          "title": "What is typical",
+          "text": "Most pregnant women gain between 10 and 12.5 kg (22 to 28 lb), mostly after week 20. Much of that is your growing baby, and your body also stores fat, ready to make breast milk.",
+          "cite": ["nhs-weight"]
+        },
+        {
+          "title": "Please do not diet",
+          "text": "The NHS says pregnancy isn't the time to go on a diet, as it may harm your baby's health. Eat healthily, and keep up your normal daily activity or exercise unless your midwife or GP has advised you not to.",
+          "cite": ["nhs-weight"]
+        },
+        {
+          "title": "If your BMI is over 30 or under 18.5",
+          "text": "Your midwife or GP may have special advice for you.",
+          "cite": ["nhs-weight"]
+        },
+        {
+          "title": "Gaining more or less than usual",
+          "text": "Gaining too much can raise your blood pressure and your chance of gestational diabetes and pre-eclampsia. Gaining too little can lead to an early birth or a low birth weight, though some naturally slim women stay slim and have healthy babies.",
+          "cite": ["nhs-weight"]
+        }
+      ]
+    },
+    {
+      "heading": "Extra calories (UK)",
+      "region": "uk",
+      "tone": "info",
+      "items": [
+        {
+          "title": "Before the last 3 months",
+          "text": "You may feel hungrier than usual, but you don't need to eat for 2, even with twins or more. The NHS advises extra calories only in the final 3 months.",
+          "cite": ["nhs-best-start"]
+        },
+        {
+          "title": "The last 3 months",
+          "text": "About 200 extra calories a day. Half a cheese sandwich has around 200 calories.",
+          "cite": ["nhs-best-start"]
+        },
+        {
+          "title": "Balance over a week",
+          "text": "You don't need to get the balance right at every meal. Aim for a healthy balance over the week, and have foods high in fat and sugar less often and in small amounts.",
+          "cite": ["nhs-diet"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "niddk-tips": {
+      "publisher": "NIH",
+      "title": "Health Tips for Pregnant Women - NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-pregnant-women"
+    },
+    "cdc-weight": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "cdc-mmwr-gwg": {
+      "publisher": "CDC",
+      "title": "QuickStats: Gestational Weight Gain Among Women with Full-Term, Singleton Births, Compared with Recommendations - 48 States and the District of Columbia, 2015",
+      "url": "https://www.cdc.gov/mmwr/volumes/65/wr/mm6540a10.htm"
+    },
+    "nhs-weight": {
+      "publisher": "NHS",
+      "title": "Weight gain in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/weight-gain/"
+    },
+    "nhs-best-start": {
+      "publisher": "NHS",
+      "title": "Healthy eating in pregnancy - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/healthy-eating-in-pregnancy/"
+    },
+    "nhs-diet": {
+      "publisher": "NHS",
+      "title": "Have a healthy diet in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/"
+    }
+  }
+}

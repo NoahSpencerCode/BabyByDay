@@ -1,0 +1,137 @@
+{
+  "week": 24,
+  "title": "An important milestone",
+  "highlight": {
+    "text": "You've reached an important milestone: if your baby were born now, they would have a chance of surviving with the right support.",
+    "cite": [
+      "nhs-w24"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is now considered viable, which means there's a chance they could survive if born now and given the right support.",
+      "cite": [
+        "nhs-w24"
+      ]
+    },
+    {
+      "text": "A baby born this early would need care in a neonatal unit to help them breathe, feed, keep warm and fight infections.",
+      "cite": [
+        "nhs-w24"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may start to feel really hungry. The NHS says you don't need extra food until the third trimester, while the CDC suggests about 340 extra calories a day in the second trimester.",
+      "cite": [
+        "nhs-w24",
+        "cdc-weight"
+      ]
+    },
+    {
+      "text": "Don't worry if you can barely see your bump. Every pregnancy is different.",
+      "cite": [
+        "nhs-w24"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Feeling anxious or low",
+      "helps": {
+        "text": "Talk to your midwife or doctor, who can point you to the support you need, and share your worries with your partner, friends or family.",
+        "cite": [
+          "nhs-w24"
+        ]
+      }
+    },
+    {
+      "name": "Feeling very hungry",
+      "helps": {
+        "text": "Stick to a varied, balanced diet with plenty of fruit and vegetables. You don't need to eat for two.",
+        "cite": [
+          "nhs-w24"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Alcohol passes to your baby and raises the risk of problems such as miscarriage, premature birth and low birth weight, so it's best to give it up. Your midwife or doctor can help if you find that hard.",
+      "cite": [
+        "nhs-w24"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "Screening for gestational diabetes is recommended between 24 and 28 weeks, or earlier if you have risk factors. You drink a sweet liquid and have blood drawn an hour later, and if the result isn't normal you'll have a longer test.",
+        "cite": [
+          "mlp-gdm",
+          "mlp-2nd"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "If you have a higher chance of gestational diabetes, you'll be offered a glucose tolerance test between 24 and 28 weeks. It takes about 2 hours. If you had gestational diabetes before, you'll also be offered a test earlier on.",
+        "cite": [
+          "nhs-gdm",
+          "nhs-antenatal"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Ask about testing for gestational diabetes",
+    "Think about a birth plan",
+    "Start thinking about contraception after birth",
+    "Tell someone if you feel low"
+  ],
+  "myth": {
+    "myth": "A small bump means your baby isn't growing well",
+    "fact": {
+      "text": "Bumps vary a lot, so don't worry if yours barely shows. Every pregnancy is different. At your checkups, your midwife or doctor measures your bump to make sure your baby is growing as expected.",
+      "cite": [
+        "nhs-w24",
+        "nhs-antenatal",
+        "mlp-2nd"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-weight": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "mlp-2nd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your second trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000557.htm"
+    },
+    "mlp-gdm": {
+      "publisher": "NIH",
+      "title": "Gestational diabetes: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/000896.htm"
+    },
+    "nhs-antenatal": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-gdm": {
+      "publisher": "NHS",
+      "title": "Gestational diabetes - NHS",
+      "url": "https://www.nhs.uk/conditions/gestational-diabetes/"
+    },
+    "nhs-w24": {
+      "publisher": "NHS",
+      "title": "24 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-24/"
+    }
+  }
+}

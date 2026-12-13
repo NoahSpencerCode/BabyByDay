@@ -1,0 +1,354 @@
+{
+  "id": "appointments",
+  "title": "Appointments and vaccines",
+  "summary": "A timeline of the visits, tests, scans and vaccines most people are offered, for the US and the UK. Your own care may differ, so follow your provider or midwife.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "How often you will be seen (US)",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "If your pregnancy is healthy, your visits will probably follow a schedule like this, getting more frequent as your due date gets closer.",
+        "cite": ["nichd-visits"]
+      },
+      "items": [
+        {
+          "title": "Your first visit",
+          "text": "Schedule it as soon as you think you're pregnant. It will probably be sometime after your eighth week, and it's often one of the longest visits.",
+          "cite": ["nichd-visits"]
+        },
+        {
+          "title": "Before 28 weeks",
+          "text": "Visits are usually once a month.",
+          "cite": ["nichd-visits"]
+        },
+        {
+          "title": "28 to 36 weeks",
+          "text": "Visits are usually every 2 weeks.",
+          "cite": ["nichd-visits"]
+        },
+        {
+          "title": "36 weeks to birth",
+          "text": "Visits are usually every week.",
+          "cite": ["nichd-visits"]
+        },
+        {
+          "title": "At most visits",
+          "text": "Your provider checks your blood pressure and weight, measures your belly, checks your baby's heart rate and tests a urine sample.",
+          "cite": ["nichd-visits", "nichd-tests"]
+        }
+      ]
+    },
+    {
+      "heading": "Tests by window (US)",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "Some tests are routine, and others depend on your age, family history and health. Screening tests look at the chance of a problem. They don't diagnose one, so an unusual result means more information is needed.",
+        "cite": ["nichd-tests"]
+      },
+      "items": [
+        {
+          "title": "First visit",
+          "text": "Blood tests usually check your blood type and Rh factor and your blood count. They also test for hepatitis B, HIV, rubella and syphilis.",
+          "cite": ["nichd-visits"]
+        },
+        {
+          "title": "From 10 weeks",
+          "text": "Cell-free DNA screening, a blood test, can be done from about 10 weeks. Many providers recommend it for people at higher risk of a chromosome condition, and many offer it to others too. It is less accurate with twins or more, and it can't tell you for sure.",
+          "cite": ["medlineplus-cfdna"]
+        },
+        {
+          "title": "11 to 14 weeks",
+          "text": "A first trimester screen is a blood test, sometimes paired with a nuchal translucency ultrasound of the back of your baby's neck. It looks at the chance of Down syndrome and other chromosome conditions.",
+          "cite": ["nichd-tests"]
+        },
+        {
+          "title": "15 to 20 weeks",
+          "text": "A maternal serum screen, sometimes called the quad screen, is a blood test that looks at the chance of chromosome conditions and neural tube defects.",
+          "cite": ["nichd-tests"]
+        },
+        {
+          "title": "18 to 20 weeks",
+          "text": "You'll likely have an ultrasound exam to check for any problems as your baby develops.",
+          "cite": ["nichd-tests"]
+        },
+        {
+          "title": "24 to 28 weeks",
+          "text": "Glucose screening checks for gestational diabetes. You drink a sugary drink and have a blood test an hour later. If you have a higher chance, you may be tested earlier.",
+          "cite": ["nichd-tests"]
+        },
+        {
+          "title": "If you are Rh negative",
+          "text": "Rh immune globulin injections can keep your body from making Rh antibodies. If your baby is born Rh positive, you'll need another injection. Ask your provider when your injections are due.",
+          "cite": ["medlineplus-rh"]
+        },
+        {
+          "title": "36 to 37 weeks",
+          "text": "A swab of your vagina and rectum checks for group B strep bacteria, which can make newborns very sick. It's done in week 36 or 37 of each pregnancy. If you test positive, you get antibiotics during labor to help protect your baby.",
+          "cite": ["cdc-gbs-testing", "cdc-gbs"]
+        }
+      ]
+    },
+    {
+      "heading": "Vaccines in pregnancy (US)",
+      "region": "us",
+      "tone": "good",
+      "items": [
+        {
+          "title": "Flu shot",
+          "text": "CDC recommends a flu vaccine each flu season, ideally by the end of October. This timing helps protect you before flu activity starts to rise.",
+          "cite": ["cdc-vaccines-recommended", "cdc-vaccines-guidelines"]
+        },
+        {
+          "title": "27 to 36 weeks: whooping cough (Tdap)",
+          "text": "CDC recommends a whooping cough vaccine in every pregnancy, during weeks 27 through 36, preferably early in that window. It helps your body make antibodies that pass to your baby before birth.",
+          "cite": ["cdc-vaccines-recommended", "cdc-vaccines-guidelines"]
+        },
+        {
+          "title": "32 to 36 weeks: RSV, in season",
+          "text": "One way to protect your baby is an RSV vaccine at weeks 32 to 36, given from September to January in most of the continental US. The other is an RSV immunization for your baby, aged 8 months or younger, in their first RSV season.",
+          "cite": ["cdc-vaccines-recommended", "cdc-vaccines-guidelines"]
+        }
+      ]
+    },
+    {
+      "heading": "COVID-19 vaccine (US): talk it through",
+      "region": "us",
+      "tone": "info",
+      "intro": {
+        "text": "US advice on COVID-19 shots in pregnancy has changed in recent years, and federal pages don't all say the same thing. Talk it through with your provider.",
+        "cite": ["cdc-vaccines-recommended", "cdc-covid-considerations"]
+      },
+      "items": [
+        {
+          "title": "CDC's vaccine page for pregnancy",
+          "text": "It says a 2026-2027 COVID-19 vaccine is recommended for all adults 18 and older. It also says pregnant women are more likely to get severely ill with COVID-19, and that a shot in pregnancy can protect you and your baby from severe illness.",
+          "cite": ["cdc-vaccines-recommended"]
+        },
+        {
+          "title": "CDC's guidance for clinicians",
+          "text": "It says the vaccine labels describe the risks in pregnancy and breastfeeding as unknown. It strongly encourages providers to go over the known and unknown risks and benefits with you before you decide.",
+          "cite": ["cdc-covid-considerations"]
+        }
+      ]
+    },
+    {
+      "heading": "Your antenatal appointments (UK)",
+      "region": "uk",
+      "tone": "info",
+      "intro": {
+        "text": "The NHS offers at least 10 appointments if this is your first baby and at least 7 if you've given birth before. You're also offered 2 ultrasound scans.",
+        "cite": ["nhs-appointments"]
+      },
+      "items": [
+        {
+          "title": "Any time you're worried",
+          "text": "You can contact maternity services at any time if you're worried about your health or your baby's. You don't have to wait for your next appointment.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "8 to 12 weeks: booking appointment",
+          "text": "Your first midwife appointment takes around an hour. Your midwife asks about your health and home life, checks your blood pressure and pee, offers a blood test for your blood group and gives you your maternity notes.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "11 to 14 weeks: dating scan",
+          "text": "The scan checks your due date, how your baby is developing and whether you're expecting more than one baby. Screening for Down's, Edwards' and Patau's syndromes is offered, and it's your choice.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "16 weeks",
+          "text": "Your midwife goes over earlier screening results, tells you about your next scan and checks your blood pressure and pee.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "18 to 21 weeks: screening scan",
+          "text": "An ultrasound scan, sometimes called the 20-week screening scan, checks your baby's development.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "25 weeks: first baby only",
+          "text": "Your midwife checks your blood pressure and pee, measures your bump, and talks about your baby's movements, your mental health and your choices for the birth.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "28 weeks",
+          "text": "Your midwife talks about labor, birth and newborn screening, and offers a blood test to check your health, iron levels and blood group. If your baby is at risk of rhesus disease, you're offered an injection.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "31 weeks: first baby only",
+          "text": "The focus is on getting ready for the birth and knowing when you're in labor, plus your usual checks.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "34 weeks",
+          "text": "You talk about preparing for the birth and knowing when you're in labor, plus your usual checks.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "36 weeks",
+          "text": "Your midwife feels your bump to check your baby's position, measures your bump and helps you prepare for the birth.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "38 weeks",
+          "text": "You talk about your choices if you're still pregnant after 40 weeks, and your baby's position is checked.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "40 weeks",
+          "text": "Again, you talk about your choices if you're still pregnant after 40 weeks, and your baby's position is checked.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "41 weeks",
+          "text": "You talk about your choices if you're still pregnant after 41 weeks, and your baby's position is checked.",
+          "cite": ["nhs-appointments"]
+        }
+      ]
+    },
+    {
+      "heading": "Screening tests (UK)",
+      "region": "uk",
+      "tone": "info",
+      "intro": {
+        "text": "Screening is free and your choice. It can show a higher or lower chance of a condition but can't tell you for certain, so a higher-chance result leads to more information and further tests.",
+        "cite": ["nhs-screening"]
+      },
+      "items": [
+        {
+          "title": "Usually before 10 weeks",
+          "text": "Blood screening for sickle cell and thalassemia, which are inherited blood disorders.",
+          "cite": ["nhs-screening"]
+        },
+        {
+          "title": "Usually 8 to 12 weeks",
+          "text": "Blood tests screen for hepatitis B, HIV and syphilis.",
+          "cite": ["nhs-screening"]
+        },
+        {
+          "title": "Usually 11 to 14 weeks",
+          "text": "The 12-week scan looks for signs of some conditions, such as spina bifida. The combined test screens for Down's, Edwards' and Patau's syndromes.",
+          "cite": ["nhs-screening"]
+        },
+        {
+          "title": "Usually 14 to 20 weeks",
+          "text": "A quadruple blood test for Down's syndrome is offered if the combined test was not possible.",
+          "cite": ["nhs-screening"]
+        },
+        {
+          "title": "Usually 18 to 21 weeks",
+          "text": "The 20-week scan screens for 11 health conditions.",
+          "cite": ["nhs-screening"]
+        },
+        {
+          "title": "24 to 28 weeks: if you have a higher chance",
+          "text": "Testing for gestational diabetes is offered if you have a higher chance of it.",
+          "cite": ["nhs-appointments"]
+        },
+        {
+          "title": "28 weeks: if your baby is at risk of rhesus disease",
+          "text": "You're offered an injection at your 28-week appointment to protect your baby's health.",
+          "cite": ["nhs-appointments"]
+        }
+      ]
+    },
+    {
+      "heading": "Vaccines in pregnancy (UK)",
+      "region": "uk",
+      "tone": "good",
+      "items": [
+        {
+          "title": "Flu vaccine",
+          "text": "The NHS recommends the inactivated flu vaccine in pregnancy to protect you and your baby. Pregnant women are more likely to have flu complications, such as pneumonia, and to need hospital care.",
+          "cite": ["nhs-vaccines"]
+        },
+        {
+          "title": "From 16 weeks: whooping cough",
+          "text": "You usually have it at 20 weeks, but you can have it from 16 weeks. Before 32 weeks gives your baby the best protection, but you can still have it later. If you're 20 weeks and haven't been offered it, contact your midwife or GP surgery.",
+          "cite": ["nhs-vaccines"]
+        },
+        {
+          "title": "From 28 weeks: RSV",
+          "text": "You should be offered the RSV vaccine around your 28-week appointment. Having it as soon as possible from 28 weeks gives the best protection, but it can be given later, up until labor starts. If you haven't been offered it, ask your maternity service or GP surgery.",
+          "cite": ["nhs-vaccines"]
+        },
+        {
+          "title": "COVID-19 vaccine",
+          "text": "Pregnancy on its own isn't one of the groups the NHS offers it to now. Those groups are people aged 75 and over, people aged 6 months to 74 with a weakened immune system, and people living in care homes for older adults. If you're eligible, you can have it while pregnant.",
+          "cite": ["nhs-covid"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "nichd-visits": {
+      "publisher": "NIH",
+      "title": "What happens during prenatal visits? | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/prenatal-visits"
+    },
+    "nichd-tests": {
+      "publisher": "NIH",
+      "title": "What tests might I need during pregnancy? | NICHD - Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "url": "https://www.nichd.nih.gov/health/topics/preconceptioncare/conditioninfo/tests-needed"
+    },
+    "medlineplus-cfdna": {
+      "publisher": "NIH",
+      "title": "Prenatal Cell-Free DNA Screening: MedlinePlus Medical Test",
+      "url": "https://medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/"
+    },
+    "medlineplus-rh": {
+      "publisher": "NIH",
+      "title": "Erythroblastosis Fetalis | Rh Incompatibility | MedlinePlus",
+      "url": "https://medlineplus.gov/rhincompatibility.html"
+    },
+    "cdc-gbs": {
+      "publisher": "CDC",
+      "title": "About Group B Strep Disease | Group B Strep | CDC",
+      "url": "https://www.cdc.gov/group-b-strep/about/index.html"
+    },
+    "cdc-gbs-testing": {
+      "publisher": "CDC",
+      "title": "Screening for Group B Strep Bacteria | Group B Strep | CDC",
+      "url": "https://www.cdc.gov/group-b-strep/testing/index.html"
+    },
+    "cdc-vaccines-recommended": {
+      "publisher": "CDC",
+      "title": "Vaccine Recommendations Before, During, and After Pregnancy | Pregnancy & Vaccines | CDC",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/recommended-vaccines/index.html"
+    },
+    "cdc-vaccines-guidelines": {
+      "publisher": "CDC",
+      "title": "Guidelines for Vaccinating Pregnant Women | Pregnancy & Vaccines | CDC",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+    },
+    "cdc-covid-considerations": {
+      "publisher": "CDC",
+      "title": "Clinical Considerations for Special Situations and Populations | Covid | CDC",
+      "url": "https://www.cdc.gov/covid/hcp/vaccine-considerations/special-situations-and-populations.html"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-screening": {
+      "publisher": "NHS",
+      "title": "Screening tests in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-tests/"
+    },
+    "nhs-vaccines": {
+      "publisher": "NHS",
+      "title": "Vaccinations in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/vaccinations/"
+    },
+    "nhs-covid": {
+      "publisher": "NHS",
+      "title": "COVID-19 vaccine - NHS",
+      "url": "https://www.nhs.uk/vaccinations/covid-19-vaccine/"
+    }
+  }
+}

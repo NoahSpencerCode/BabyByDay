@@ -1,0 +1,111 @@
+{
+  "week": 21,
+  "title": "Hearing the world outside the womb",
+  "highlight": {
+    "text": "Your baby can now hear noises and voices from outside the womb, and is settling into their own pattern of waking and sleeping.",
+    "cite": [
+      "nhs-w21"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby can now hear noises and voices from outside the womb.",
+      "cite": [
+        "nhs-w21"
+      ]
+    },
+    {
+      "text": "They are moving a lot and settling into patterns of waking and sleeping, so they may be wide awake just when you're ready to sleep.",
+      "cite": [
+        "nhs-w21"
+      ]
+    },
+    {
+      "text": "Fine, downy hair called lanugo is developing. It probably helps keep your baby at the right temperature, and most of it is gone by the time they are born.",
+      "cite": [
+        "nhs-w21"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your center of gravity has shifted and your joints are looser, so you may feel unsteady as your bump grows.",
+      "cite": [
+        "nhs-w21"
+      ]
+    },
+    {
+      "text": "If you have a fall, try not to panic, because your baby is well protected. Tell your midwife or doctor as soon as you can.",
+      "cite": [
+        "nhs-w21"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Broken sleep and tiredness",
+      "helps": {
+        "text": "Nap when you can to make up for disrupted nights.",
+        "cite": [
+          "nhs-w21"
+        ]
+      }
+    },
+    {
+      "name": "Feeling unsteady",
+      "helps": {
+        "text": "Take extra care as your bump grows. After any fall, tell your midwife or doctor as soon as you can.",
+        "cite": [
+          "nhs-w21"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "The NHS suggests 5 portions of fruit and vegetables a day, and choosing whole-grain, low-fat and low-sugar options. Eating well makes conditions such as diabetes less likely for you and your baby.",
+      "cite": [
+        "nhs-w21"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Talk or sing to your baby",
+    "Nap when you can",
+    "Take care on stairs and wet floors",
+    "Tell your midwife or doctor after any fall"
+  ],
+  "myth": {
+    "myth": "If you take a fall, your baby will definitely be hurt",
+    "fact": {
+      "text": "Your baby is well protected, so try not to panic after a fall. Tell your midwife or doctor as soon as you can, and get help straight away if you have bleeding, leaking fluid, bad belly pain or your baby moves less.",
+      "cite": [
+        "nhs-w21",
+        "cdc-hearher",
+        "nhs-movements"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-w21": {
+      "publisher": "NHS",
+      "title": "21 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-21/"
+    }
+  }
+}

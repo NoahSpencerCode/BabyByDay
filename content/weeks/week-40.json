@@ -1,0 +1,142 @@
+{
+  "week": 40,
+  "title": "Labor tips and what to expect",
+  "highlight": {
+    "text": "Real labor contractions hurt as your bump tightens, then ease as the muscles relax. Practice contractions shouldn't hurt. Call your midwife, doctor or hospital any time you're worried.",
+    "cite": [
+      "nhs-week-40",
+      "nhs-labour-signs"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby is fairly squashed now, but they should keep moving in their usual pattern. If movements slow down, stop or change, call your midwife or maternity unit straight away, day or night.",
+      "cite": [
+        "nhs-week-40",
+        "nhs-movements"
+      ]
+    },
+    {
+      "text": "They may have a coating of waxy vernix when they are born, heavy or light.",
+      "cite": [
+        "nhs-week-39"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Labor has three stages. First your cervix opens to 10 cm, which takes 6 to 12 hours and is often shorter if you've had a baby before. Next your baby is born, and then the placenta comes out.",
+      "cite": [
+        "nhs-week-40"
+      ]
+    },
+    {
+      "text": "In the UK, call your midwife or maternity unit when contractions last at least a minute and come every 5 minutes. In the US, call for regular, painful contractions every 5 to 10 minutes for an hour. Call straight away if your waters break.",
+      "cite": [
+        "nhs-week-40",
+        "medlineplus-labor",
+        "nhs-labour-signs"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Early labor signs",
+      "helps": {
+        "text": "Feeling like you have PMS, or a lower backache, can be an early sign of labor. If it starts at night, try to sleep. By day, stay upright and active, and try a warm bath or shower and deep breathing.",
+        "cite": [
+          "nhs-week-40"
+        ]
+      }
+    },
+    {
+      "name": "Frustration at waiting",
+      "helps": {
+        "text": "This is common. Rest, and talk to your partner, friends, or your midwife or doctor if you feel anxious or low.",
+        "cite": [
+          "nhs-week-40"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Early in labor, eat something light and healthy such as a banana or low-fat yogurt. Avoid fatty and sugary foods.",
+      "cite": [
+        "nhs-week-40"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "If this is your first baby, you'll have an appointment this week. Your midwife will check your blood pressure, measure your bump and test your urine for signs of preeclampsia, and talk about your choices if you go past your due date.",
+        "cite": [
+          "nhs-week-40",
+          "nhs-appointments"
+        ]
+      },
+      {
+        "text": "At appointments after 39 weeks, you may be offered a membrane sweep to help labor start. Your midwife sweeps a finger around your cervix. It can be uncomfortable, and you may have some cramping and bleeding afterwards.",
+        "cite": [
+          "nhs-induction"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Keep your phone charged and your hospital's number saved.",
+    "Stock light snacks for early labor.",
+    "Decide how your birth partner can help, such as massage.",
+    "Call straight away if your baby's movements change."
+  ],
+  "myth": {
+    "myth": "Spicy food or pineapple will start labor",
+    "fact": {
+      "text": "Online tips range from sex to spicy food, but there are no proven ways to start labor yourself at home. Talk to your midwife or doctor before trying anything other than waiting.",
+      "cite": [
+        "nhs-week-40",
+        "nhs-induction"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medlineplus-labor": {
+      "publisher": "NIH",
+      "title": "Am I in labor?: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000508.htm"
+    },
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-induction": {
+      "publisher": "NHS",
+      "title": "Inducing labour - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/inducing-labour/"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-39": {
+      "publisher": "NHS",
+      "title": "39 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-39/"
+    },
+    "nhs-week-40": {
+      "publisher": "NHS",
+      "title": "40 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-40/"
+    }
+  }
+}

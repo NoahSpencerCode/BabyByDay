@@ -1,0 +1,128 @@
+{
+  "week": 6,
+  "title": "Tiny limbs, beating heart",
+  "highlight": {
+    "text": "Tiny limb buds that will become arms and legs are forming, and the heart has started to beat. Morning sickness often starts around now.",
+    "cite": [
+      "nhs-week-6",
+      "nhs-week-5",
+      "medline-sickness"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Small limb buds are appearing, and they will grow into arms and legs.",
+      "cite": [
+        "nhs-week-6"
+      ]
+    },
+    {
+      "text": "The liver, brain, muscles and bones are all developing.",
+      "cite": [
+        "nhs-week-6"
+      ]
+    },
+    {
+      "text": "The heartbeat usually can't be seen or heard on an ultrasound until at least 6 to 7 weeks.",
+      "cite": [
+        "medline-first"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Morning sickness can strike at any hour, but it's usually worst just after you wake up. A lot of people start to feel better after about 12 weeks.",
+      "cite": [
+        "nhs-week-6"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Nausea and vomiting",
+      "helps": {
+        "text": "Try small, frequent meals of plain food, sip fluids often, and rest. Foods or drinks with ginger may help. Call your midwife or doctor if you can't keep food or fluids down for 24 hours or are losing weight.",
+        "cite": [
+          "nhs-sickness",
+          "nhs-week-6",
+          "medline-sickness"
+        ]
+      }
+    },
+    {
+      "name": "Severe vomiting",
+      "helps": {
+        "text": "Very severe sickness (hyperemesis gravidarum) can lead to dehydration. Call your midwife or doctor if you vomit blood, have very dark pee or haven't peed in 8 hours, or feel very weak, dizzy or faint when you stand.",
+        "cite": [
+          "nhs-sickness",
+          "medline-sickness"
+        ]
+      }
+    },
+    {
+      "name": "Tiredness",
+      "helps": {
+        "text": "Rest as much as you can. If you're feeling anxious or low, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-6"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "For nausea, try eating 6 small meals a day and drinking plenty of fluids. Keep a snack by your bed for when you wake, and take prenatal vitamins at night with a little food.",
+      "cite": [
+        "nhs-week-6",
+        "medline-sickness"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Keep a snack by your bed to eat before you get up",
+    "Sip fluids often through the day",
+    "Call your midwife or doctor if you can't keep fluids down for 24 hours"
+  ],
+  "myth": {
+    "myth": "Morning sickness harms the baby",
+    "fact": {
+      "text": "Morning sickness that isn't severe doesn't hurt your baby. If you can't keep food or fluids down for 24 hours, call your midwife or doctor, because severe sickness can need treatment.",
+      "cite": [
+        "medline-sickness",
+        "nhs-sickness"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medline-first": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your first trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000544.htm"
+    },
+    "medline-sickness": {
+      "publisher": "NIH",
+      "title": "Morning sickness: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000604.htm"
+    },
+    "nhs-sickness": {
+      "publisher": "NHS",
+      "title": "Vomiting and morning sickness",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+    },
+    "nhs-week-5": {
+      "publisher": "NHS",
+      "title": "5 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-5/"
+    },
+    "nhs-week-6": {
+      "publisher": "NHS",
+      "title": "6 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-6/"
+    }
+  }
+}

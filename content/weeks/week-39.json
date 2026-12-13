@@ -1,0 +1,144 @@
+{
+  "week": 39,
+  "title": "Waters, shows and when to call",
+  "highlight": {
+    "text": "Labor could start any day. Call your midwife, doctor or hospital if your waters break, you're bleeding, your baby moves less, or contractions become regular and painful.",
+    "cite": [
+      "nhs-week-39",
+      "nhs-labour-signs",
+      "medlineplus-labor"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's skin is thicker and firmer now, which helps protect their organs and control their temperature.",
+      "cite": [
+        "nhs-week-39"
+      ]
+    },
+    {
+      "text": "A white, waxy coating called vernix protects the skin and eases the birth. Your baby may be heavily or lightly covered when born.",
+      "cite": [
+        "nhs-week-39"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "A \"show\" is a sticky blob of mucus that's yellow or bloody. It can be an early sign of labor, but you may still have days to wait. Back pain and pressure low in your bump are common as your baby moves down.",
+      "cite": [
+        "nhs-week-39"
+      ]
+    },
+    {
+      "text": "Your waters may break as a trickle rather than a gush. If you think they have, call your midwife, doctor or maternity unit straight away. If labor doesn't start, it may need to be induced, because your baby's risk of infection is higher.",
+      "cite": [
+        "nhs-week-39",
+        "nhs-labour-signs"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Contractions",
+      "helps": {
+        "text": "Practice contractions shouldn't hurt. NHS advice is to call when contractions last at least a minute and come every 5 minutes. In the US, call for regular, painful contractions every 5 to 10 minutes for an hour, or ones lasting 60 to 90 seconds.",
+        "cite": [
+          "nhs-week-39",
+          "medlineplus-labor"
+        ]
+      }
+    },
+    {
+      "name": "Signs to call about straight away",
+      "helps": {
+        "text": "Treat these as an emergency and call your midwife or doctor (or NHS 111 in the UK): vaginal bleeding, a bad headache that won't go away, vision problems, pain just below the ribs, extreme swelling, severe itching, belly pain that won't stop, a high temperature, or your baby moving less.",
+        "cite": [
+          "nhs-week-39",
+          "nhs-movements",
+          "cdc-warning-signs"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. Aim for a healthy, balanced diet with a variety of foods, including plenty of fruit and vegetables.",
+      "cite": [
+        "nhs-week-39"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "If you're having a planned birth, such as a cesarean, it shouldn't be scheduled before 39 weeks unless there's a medical need.",
+        "cite": [
+          "cdc-preterm"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "If you're having a planned cesarean, it will probably be booked for 39 weeks or later, to give your baby's lungs the best chance to develop fully.",
+        "cite": [
+          "nhs-week-38"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Learn the urgent signs: bleeding, severe headache, vision changes, pain under the ribs.",
+    "Keep your hospital number handy, and call if your waters break.",
+    "Use a period pad, not a tampon, if your waters break.",
+    "Rest, and take gentle walks."
+  ],
+  "myth": {
+    "myth": "Your water always breaks with a big gush",
+    "fact": {
+      "text": "Your waters may break as a slow trickle or a gush, and it can be hard to tell from pee. If you think they've broken, call your midwife, doctor or maternity unit straight away, and tell them if the fluid is smelly or colored instead of clear and pale.",
+      "cite": [
+        "nhs-week-39",
+        "nhs-labour-signs"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-preterm": {
+      "publisher": "CDC",
+      "title": "Preterm Birth | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/preterm-birth/index.html"
+    },
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "medlineplus-labor": {
+      "publisher": "NIH",
+      "title": "Am I in labor?: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000508.htm"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-week-38": {
+      "publisher": "NHS",
+      "title": "38 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/"
+    },
+    "nhs-week-39": {
+      "publisher": "NHS",
+      "title": "39 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-39/"
+    }
+  }
+}

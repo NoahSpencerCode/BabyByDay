@@ -7,14 +7,14 @@ import Animated, { runOnJS } from 'react-native-reanimated';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Chip } from '@/components/Chip';
-import { ComingSoon } from '@/components/ComingSoon';
 import { Icon } from '@/components/Icon';
 import { IconButton } from '@/components/IconButton';
 import { Reveal } from '@/components/motion/Reveal';
 import { PageHeader } from '@/components/PageHeader';
 import { Screen } from '@/components/Screen';
 import { Text } from '@/components/Text';
-import { useActivePregnancy } from '@/features/pregnancy/api';
+import { WeekDetails } from '@/features/content/WeekDetails';
+import { useActivePregnancy, type Region } from '@/features/pregnancy/api';
 import { pregnancyClock } from '@/features/pregnancy/dating';
 import { useArtMode } from '@/features/preferences/artMode';
 import { ArtModeSwitch, artCaption, artLabel } from '@/features/sizes/ArtModeSwitch';
@@ -95,18 +95,9 @@ export default function Weeks() {
           style={styles.center}
         />
       </Reveal>
-      <Reveal index={4}>
-        <ComingSoon
-          icon="weeks"
-          title="More for every week"
-          points={[
-            'How your baby is growing, and what your body is doing',
-            'Common symptoms and what helps',
-            'Foods to enjoy and foods to avoid, for the US or the UK',
-            'Appointments, tests and a myth-buster each week',
-          ]}
-        />
-      </Reveal>
+      <Animated.View key={`details-${week}`} entering={stepEnter(direction)}>
+        <WeekDetails week={week} region={(pregnancy?.region as Region) ?? 'other'} pregnancyId={pregnancy?.id} />
+      </Animated.View>
     </Screen>
   );
 }

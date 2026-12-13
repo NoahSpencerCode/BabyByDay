@@ -1,0 +1,102 @@
+{
+  "week": 38,
+  "title": "Almost there: planning your birth",
+  "highlight": {
+    "text": "Your baby could arrive any day. Ask your midwife or doctor what happens if you go past your due date.",
+    "cite": [
+      "nhs-week-38"
+    ]
+  },
+  "baby": [
+    {
+      "text": "The soft, downy lanugo hair has mostly gone, though some babies keep patches of it.",
+      "cite": [
+        "nhs-week-38"
+      ]
+    },
+    {
+      "text": "Your baby is storing meconium, a sticky green substance that usually comes out as their first poop after birth.",
+      "cite": [
+        "nhs-week-38"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "At this week's appointment, your midwife or doctor will measure your bump, check your blood pressure and test your urine for protein, which can be a sign of preeclampsia.",
+      "cite": [
+        "nhs-week-38"
+      ]
+    },
+    {
+      "text": "It's natural to feel frustrated or bored while you wait.",
+      "cite": [
+        "nhs-week-38"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Feeling bored or restless",
+      "helps": {
+        "text": "Short walks in the fresh air can help. Take your notes with you. If you feel anxious or low, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-38"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "In the UK, consider taking a daily 10 microgram vitamin D supplement from October to early March. Some people should take it all year round, so check whether that's you.",
+      "cite": [
+        "nhs-week-38"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": [
+      {
+        "text": "At your 38-week appointment, your midwife will check your baby's position and talk about your choices if you go past your due date, which may include induction.",
+        "cite": [
+          "nhs-appointments",
+          "nhs-week-38"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Keep your hospital bag and notes by the door.",
+    "Ask what happens if you go past your due date.",
+    "Planning a home birth? Gather towels, waterproof sheets and supplies.",
+    "Take short walks, and rest when you can."
+  ],
+  "myth": {
+    "myth": "Once you've had a C-section, you'll always need one",
+    "fact": {
+      "text": "Many people can have a vaginal birth after a cesarean, depending on why the first one was needed. If there's no medical reason against it, your chances are very good. Talk through the pros and cons with your midwife or doctor.",
+      "cite": [
+        "nhs-week-36"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-appointments": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-week-36": {
+      "publisher": "NHS",
+      "title": "36 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-36/"
+    },
+    "nhs-week-38": {
+      "publisher": "NHS",
+      "title": "38 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-38/"
+    }
+  }
+}

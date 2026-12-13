@@ -105,12 +105,17 @@ function RootNavigator({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="settings" options={{ animation: 'slide_from_right' }} />
           <Stack.Screen name="fruits" options={{ animation: 'slide_from_right' }} />
+          <Stack.Screen name="predictor/[id]" options={{ animation: 'slide_from_right' }} />
+          <Stack.Screen name="parents" options={{ animation: 'slide_from_right' }} />
         </Stack.Protected>
         <Stack.Protected guard={!hasPregnancy} redirectTo="/">
           <Stack.Screen name="welcome" />
           <Stack.Screen name="sign-in" options={{ animation: 'slide_from_right' }} />
         </Stack.Protected>
         <Stack.Screen name="confirm" />
+        <Stack.Screen name="guide/[id]" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="privacy" options={{ animation: 'slide_from_right' }} />
+        <Stack.Screen name="sources" options={{ animation: 'slide_from_right' }} />
       </Stack>
     );
   }

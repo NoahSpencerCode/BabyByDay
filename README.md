@@ -26,6 +26,10 @@ npx expo start --web
 
 The size art (the hand, the fruits, and the embryo and fetus) is painted with Grok Build and placed at true size in code (see AGENTS.md and `art/grok/README.md`). Preview with `npm run art:preview -- "mango"` or `npm run art:preview -- --baby 12 20 40`; previews land in `art/.preview/`.
 
+The 3D baby (`src/features/baby3d`) is ray-marched in the browser from a per-day anatomy rig; render a contact sheet of any days with `node scripts/baby3d-sheet.mjs out.png 1 6 22 40 70 266` (needs Google Chrome).
+
+Health content lives in `content/weeks` and `content/care`, written and checked to `docs/health-content.md`; `npm test` checks every file for sources, structure and American spelling.
+
 Checks: `npm run lint`, `npm run typecheck`, `npm test`, `npm run db:test`.
 
 ## Deploy

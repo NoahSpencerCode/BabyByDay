@@ -1,0 +1,485 @@
+{
+  "id": "warning-signs",
+  "title": "When to call",
+  "summary": "Signs that need care quickly, in pregnancy and for a while after birth. You know your body best. If something feels wrong, reach out, even if it is not on this list.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "Get medical care right away (US)",
+      "region": "us",
+      "tone": "urgent",
+      "intro": {
+        "text": "The CDC lists these urgent warning signs for pregnancy and the year after birth. They can be signs of a life-threatening condition. If you have any of them, get medical care right away, and tell the team you are pregnant or were pregnant in the last year.",
+        "cite": ["cdc-hearher"]
+      },
+      "items": [
+        {
+          "title": "A headache that won't go away or gets worse over time",
+          "text": "It may feel like the worst headache of your life, start suddenly like a clap of thunder, or throb on one side of your head above your ear. It may last even after medicine and fluids, or come with blurry vision or dizziness.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Dizziness or fainting",
+          "text": "You faint or pass out, feel dizzy or lightheaded in a way that doesn't stop or comes and goes over many days, or lose a stretch of time you can't remember.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Changes in your vision",
+          "text": "You see flashes of light or bright spots, have blind spots, or can't see at all for a short time. Your vision may be blurry or doubled, or you can't focus.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Fever of 100.4°F (38°C) or higher",
+          "text": "A temperature of 100.4°F (38°C) or higher is an urgent warning sign.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Extreme swelling of your hands or face",
+          "text": "This is not the usual mild swelling of pregnancy. Your fingers may be too swollen to bend or to wear rings, your face so puffy it's hard to open your eyes all the way, or your lips and mouth may feel swollen or numb.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Thoughts about harming yourself or your baby",
+          "text": "You may feel very sad, hopeless or not good enough, out of control, or extremely worried all the time. You may think about hurting your baby, or have scary thoughts that come when you don't want them or are hard to shake. You can call or text 988 at any hour. In a life-threatening situation, call 911.",
+          "cite": ["cdc-hearher", "nimh-help"]
+        },
+        {
+          "title": "Trouble breathing",
+          "text": "You feel short of breath, suddenly or over time, as if you can't get enough air. Your throat or chest may feel tight, or it may be hard to breathe lying flat, so you need pillows to prop your head up to sleep.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Chest pain or a fast-beating heart",
+          "text": "You have tightness or pressure in the center of your chest, or pain that spreads to your back, neck or arm. Your heart may race, pound, skip beats or beat unevenly. You may feel dizzy, faint or confused, or find it hard to catch your breath or talk.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Severe nausea and throwing up",
+          "text": "This is much worse than usual morning sickness. You can't keep water or other fluids down, or can't drink for more than 8 hours or eat for more than 24 hours. Or you have a dry mouth, headaches, confusion, fever, or dizziness or lightheadedness.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Severe belly pain that doesn't go away",
+          "text": "You have sharp, stabbing or cramping belly pain that doesn't go away, or pain that starts suddenly and is severe or gets worse over time. Severe pain in your chest, shoulder or back is also a warning sign.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Your baby moving less, or stopping, during pregnancy",
+          "text": "You feel your baby has stopped moving or is moving less than before. There is no set number of movements that is normal. A change in your baby's movement is what matters.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Vaginal bleeding or fluid leaking during pregnancy",
+          "text": "Any bleeding from your vagina that is more than spotting, like a period, needs care right away. So does fluid leaking from your vagina, or discharge that smells bad.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Vaginal bleeding or discharge after pregnancy",
+          "text": "Heavy bleeding that soaks one or more pads in an hour, passing clots bigger than an egg or passing tissue, or discharge that smells bad needs care right away.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Severe swelling, redness or pain in a leg or arm",
+          "text": "Watch for this any time in pregnancy and up to 6 weeks after birth. You may have swelling, pain or tenderness in your leg, usually the calf or just one leg, and it may hurt when you flex your foot. The area may be red, swollen and warm. Pain, tenderness or swelling in one arm counts too.",
+          "cite": ["cdc-hearher"]
+        },
+        {
+          "title": "Overwhelming tiredness",
+          "text": "You suddenly feel very tired and weak, not like ongoing tiredness, and don't have the energy to get through your day. Sleep doesn't refresh you, or you're too tired to get up to care for your baby. You may also feel sad after having your baby.",
+          "cite": ["cdc-hearher"]
+        }
+      ]
+    },
+    {
+      "heading": "Emergency numbers (US)",
+      "region": "us",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Life-threatening emergency",
+          "text": "Call 911 or go to the nearest emergency room. Tell them you are pregnant or were pregnant in the last year.",
+          "cite": ["nimh-help", "cdc-hearher"]
+        },
+        {
+          "title": "Suicidal thoughts or emotional crisis",
+          "text": "Call or text 988, or chat online, to reach a trained crisis counselor through the 988 Suicide & Crisis Lifeline. Support is available 24 hours a day and is confidential.",
+          "cite": ["nimh-help"]
+        },
+        {
+          "title": "Not sure if it is serious",
+          "text": "This list doesn't cover every symptom. If something just doesn't feel right, or you're not sure if it's serious, talk to your provider. Tell them you are pregnant or were pregnant in the last year.",
+          "cite": ["cdc-hearher"]
+        }
+      ]
+    },
+    {
+      "heading": "Call 999 now (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "intro": {
+        "text": "Always call 999 if you think it's a life-threatening emergency, at any stage of pregnancy.",
+        "cite": ["nhs-symptoms-help"]
+      },
+      "items": [
+        {
+          "title": "Bleeding with severe tummy pain",
+          "text": "Call 999 if you're pregnant and bleeding, and the pain in your tummy is so bad you can't focus on TV, read a book or do daily tasks.",
+          "cite": ["nhs-bleeding"]
+        },
+        {
+          "title": "Bleeding with pain in your shoulder",
+          "text": "Call 999 if you're pregnant and bleeding and have pain in your shoulder.",
+          "cite": ["nhs-bleeding"]
+        },
+        {
+          "title": "Bleeding and feeling sick, faint or dizzy",
+          "text": "Call 999 if you're pregnant and bleeding and you feel sick, faint or dizzy, or you pass out.",
+          "cite": ["nhs-bleeding"]
+        },
+        {
+          "title": "Heavy bleeding",
+          "text": "Call 999 if you're pregnant and the bleeding is heavy, such as soaking a period pad soon after putting it on.",
+          "cite": ["nhs-bleeding"]
+        },
+        {
+          "title": "Severe tummy pain or severe bleeding",
+          "text": "If tummy pain or bleeding is severe, call 999 and ask for an ambulance. It can be a sign of the placenta coming away from the wall of the uterus (womb).",
+          "cite": ["nhs-stomach-pain"]
+        },
+        {
+          "title": "Sudden, sharp tummy pain with dizziness or fainting",
+          "text": "Call 999 or go to A&E straight away if you have a mix of sudden, sharp and intense tummy pain, feeling very dizzy or fainting, feeling sick, and looking very pale. In early pregnancy, these can mean an ectopic pregnancy has made a fallopian tube split open.",
+          "cite": ["nhs-ectopic"]
+        },
+        {
+          "title": "Your baby is coming now",
+          "text": "Call 999 and ask for an ambulance if you think your baby is coming now and you have a strong urge to push.",
+          "cite": ["nhs-labour"]
+        },
+        {
+          "title": "Sudden, very heavy bleeding after the birth",
+          "text": "Call 999 if bleeding after the birth is sudden and very heavy, or you feel faint or dizzy or have a pounding heart. This can be a very heavy bleed that needs emergency treatment.",
+          "cite": ["nhs-early-days"]
+        },
+        {
+          "title": "Severe trouble breathing or a tight chest",
+          "text": "Call 999 or go to A&E if you're gasping, choking or can't get words out, your chest feels tight or heavy, or pain spreads to your arms, back, neck and jaw. The same goes if your lips or skin turn very pale, blue or gray (on brown or black skin, check the palms), or you suddenly feel confused.",
+          "cite": ["nhs-breathless"]
+        },
+        {
+          "title": "Sudden breathing trouble, or chest or upper back pain",
+          "text": "Call 999 or go to A&E if breathing suddenly becomes hard, you have pain in your chest or upper back, your heart is beating very fast, or someone has passed out. These can be signs of a blood clot in the lungs. Leg pain and swelling with shortness of breath or chest pain needs 999 too.",
+          "cite": ["nhs-pe", "nhs-dvt"]
+        },
+        {
+          "title": "Signs of sepsis",
+          "text": "Call 999 or go to A&E if you're breathing very fast, are confused, slurring or not making sense, have blue, pale or blotchy skin, feel very hot or cold or shivery, or have a rash that doesn't fade when you press it. Sepsis is more likely in pregnancy and in the 6 weeks after giving birth, a miscarriage or an abortion.",
+          "cite": ["nhs-sepsis"]
+        },
+        {
+          "title": "Back pain with numbness",
+          "text": "Call 999 or go to A&E if you have back pain and lose feeling in one or both legs, your bottom or your genitals.",
+          "cite": ["nhs-back-pain"]
+        },
+        {
+          "title": "You've seriously harmed yourself, or may be about to",
+          "text": "Call 999 for an ambulance or go straight to A&E. Or ask someone else to call 999 or take you to A&E.",
+          "cite": ["nhs-suicidal"]
+        }
+      ]
+    },
+    {
+      "heading": "Call your midwife or maternity unit straight away (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "intro": {
+        "text": "In the first 12 weeks, call your GP or early pregnancy unit. From 12 to 19 weeks, call your midwife or early pregnancy unit, and from 20 weeks, your midwife or maternity unit. If they're closed or you're not sure what to do, call NHS 111.",
+        "cite": ["nhs-symptoms-help"]
+      },
+      "items": [
+        {
+          "title": "Your baby is moving less, has stopped, or the pattern has changed",
+          "text": "Call immediately. Don't wait until the next day, even if it's the middle of the night. There's no set number of movements to count. Don't use a home doppler to check the heartbeat yourself.",
+          "cite": ["nhs-movements"]
+        },
+        {
+          "title": "Your waters break, or fluid leaks",
+          "text": "Call urgently, even at night. Use a period pad, not a tampon, so your midwife can check the color. Tell them straight away if the fluid smells or is colored, or if you're bleeding.",
+          "cite": ["nhs-labour"]
+        },
+        {
+          "title": "Any bleeding or spotting",
+          "text": "Get urgent help for light bleeding or spotting, even with no pain or only mild pain, or with diarrhea, or pain or pressure when you pee or poop. Call your maternity unit. Before 20 weeks, an early pregnancy unit may help. If you can't reach either, call NHS 111.",
+          "cite": ["nhs-bleeding", "nhs-labour"]
+        },
+        {
+          "title": "Signs of labor before 37 weeks",
+          "text": "If you're less than 37 weeks pregnant and think you might be in labor, or you have regular cramps or tightenings, call your maternity unit immediately. It could be early labor.",
+          "cite": ["nhs-labour", "nhs-stomach-pain"]
+        },
+        {
+          "title": "Very long or very frequent contractions",
+          "text": "Call urgently if any contraction lasts longer than 2 minutes, or you have 6 or more contractions every 10 minutes.",
+          "cite": ["nhs-labour"]
+        },
+        {
+          "title": "Tummy pain with other symptoms",
+          "text": "Call your maternity unit immediately if you have tummy pain with bleeding or spotting, regular cramps or tightenings, lower back pain, unusual discharge or fluid leaking, pain when you pee, needing to pee suddenly or more often, or pee that looks cloudy, pink, red or brown.",
+          "cite": ["nhs-stomach-pain"]
+        },
+        {
+          "title": "Tummy pain that is severe or won't settle",
+          "text": "Call your maternity unit immediately if the pain is severe, or doesn't go away after you've rested for 30 to 60 minutes. If it's not available, call 111.",
+          "cite": ["nhs-stomach-pain"]
+        },
+        {
+          "title": "A severe headache",
+          "text": "A severe headache, including one that doesn't go away with simple painkillers, can be a sign of pre-eclampsia. Call your maternity unit, GP or NHS 111 to get checked straight away.",
+          "cite": ["nhs-headaches", "nhs-preeclampsia"]
+        },
+        {
+          "title": "Vision problems",
+          "text": "Blurred vision or seeing flashing lights can be a sign of pre-eclampsia and needs to be checked immediately.",
+          "cite": ["nhs-headaches", "nhs-preeclampsia", "nhs-symptoms-help"]
+        },
+        {
+          "title": "Sudden swelling of your face, hands, legs or feet",
+          "text": "A sudden increase in swelling needs to be checked immediately. It can be a sign of pre-eclampsia or a blood clot in a vein (DVT).",
+          "cite": ["nhs-symptoms-help", "nhs-headaches"]
+        },
+        {
+          "title": "Pain below your ribs, vomiting, heartburn, or feeling very unwell",
+          "text": "Pain just below your ribs, being sick, heartburn that doesn't go away with heartburn medicine, or feeling very unwell can also be signs of pre-eclampsia. Get checked straight away.",
+          "cite": ["nhs-preeclampsia", "nhs-headaches"]
+        },
+        {
+          "title": "Pain, swelling or redness in one leg",
+          "text": "Throbbing pain or swelling in one leg, usually in the calf or thigh, or red, blue or darker skin around a painful area, can be a blood clot (DVT). Ask for an urgent GP appointment or call NHS 111. You can also call your maternity unit, or an early pregnancy unit before 20 weeks.",
+          "cite": ["nhs-dvt"]
+        },
+        {
+          "title": "Very itchy skin, or itchy palms or soles",
+          "text": "Get urgent help if your skin is very itchy (for example, it keeps you awake), the itching is worse at night, or the palms of your hands or soles of your feet itch. These can be signs of intrahepatic cholestasis of pregnancy (ICP), a liver condition that needs urgent treatment. Call your maternity unit, or 111 if you can't reach them.",
+          "cite": ["nhs-itching", "nhs-symptoms-help"]
+        },
+        {
+          "title": "A high temperature",
+          "text": "Feeling hotter than usual, shivering, or a temperature of 38°C or above can be a sign of infection, so get it checked.",
+          "cite": ["nhs-symptoms-help"]
+        },
+        {
+          "title": "Shortness of breath",
+          "text": "Get checked immediately if breathlessness comes on suddenly, you're out of breath when lying down, or you also have chest pain or dizziness.",
+          "cite": ["nhs-symptoms-help"]
+        },
+        {
+          "title": "Back pain in the second or third trimester",
+          "text": "Contact your midwife or GP urgently, as it could be a sign of early labor. The same goes for back pain with a fever, bleeding from your vagina or pain when you pee, or pain in your side under your ribs.",
+          "cite": ["nhs-back-pain"]
+        },
+        {
+          "title": "Any other pain that worries you",
+          "text": "Get help straight away for any other pain you're worried about.",
+          "cite": ["nhs-symptoms-help"]
+        }
+      ]
+    },
+    {
+      "heading": "After the birth (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "intro": {
+        "text": "Tell your midwife, health visitor or GP straight away if you have any of these after giving birth.",
+        "cite": ["nhs-after-birth"]
+      },
+      "items": [
+        {
+          "title": "Pain, swelling or redness in one calf",
+          "text": "This can be a blood clot in your leg (DVT). Redness can be harder to see on brown and black skin.",
+          "cite": ["nhs-after-birth"]
+        },
+        {
+          "title": "Chest pain or trouble breathing",
+          "text": "This can be a blood clot in your lungs. If breathing suddenly becomes hard, or you have pain in your chest or upper back, call 999 or go to A&E.",
+          "cite": ["nhs-after-birth", "nhs-pe"]
+        },
+        {
+          "title": "Sudden or very heavy bleeding",
+          "text": "Sudden or very heavy blood loss from your vagina, maybe with feeling faint or a fast heartbeat, can be a serious bleed. If it's sudden and very heavy, or you feel faint, dizzy or have a pounding heart, call 999.",
+          "cite": ["nhs-after-birth", "nhs-early-days"]
+        },
+        {
+          "title": "A high temperature with a sore, tender tummy",
+          "text": "This can be a sign of an infection, so tell them straight away.",
+          "cite": ["nhs-after-birth"]
+        },
+        {
+          "title": "Headache, vision changes or vomiting",
+          "text": "These can be signs of pre-eclampsia, which sometimes starts in the days or weeks after birth. Get help straight away from your midwife, health visitor or GP, or call 111.",
+          "cite": ["nhs-after-birth", "nhs-preeclampsia"]
+        },
+        {
+          "title": "Bleeding that smells, has clots or gets heavier",
+          "text": "Speak to your GP, midwife or health visitor if bleeding after the birth smells unusual, gets heavier or doesn't ease, or has clots. The same goes for a temperature over 38°C, tummy pain that gets worse, or worsening pain between your vagina and anus. It could be an infection.",
+          "cite": ["nhs-early-days", "nhs-after-birth"]
+        },
+        {
+          "title": "Sudden confusion, hallucinations or extreme moods",
+          "text": "Seeing or hearing things that aren't there, strange fears or beliefs, feeling very high or very low, or feeling very confused, usually in the first 2 weeks, can be postpartum psychosis. It's a medical emergency: see a GP right away for a same-day assessment, or call 111. If anyone may be in danger, call 999 or go to A&E.",
+          "cite": ["nhs-psychosis"]
+        }
+      ]
+    },
+    {
+      "heading": "Your mental health (UK)",
+      "region": "uk",
+      "tone": "urgent",
+      "items": [
+        {
+          "title": "Thinking about ending your life",
+          "text": "Tell someone now. Call Samaritans on 116 123 or text SHOUT to 85258, any time of day or night. You can also call NHS 111 or ask your GP for an emergency appointment.",
+          "cite": ["nhs-suicidal"]
+        },
+        {
+          "title": "Stress, anxiety or low mood affecting daily life",
+          "text": "Tell your midwife, maternity unit or GP how you really feel. Support is available, and there are things that can help.",
+          "cite": ["nhs-symptoms-help", "nhs-mental-health"]
+        }
+      ]
+    },
+    {
+      "heading": "Call your midwife, GP or NHS 111 (UK)",
+      "region": "uk",
+      "tone": "caution",
+      "items": [
+        {
+          "title": "Vomiting with other symptoms",
+          "text": "Very severe vomiting can be serious. Call if you're vomiting and have very dark pee or haven't peed in more than 8 hours, can't keep food or fluids down for 24 hours, feel very weak, dizzy or faint when standing, have tummy pain or a high temperature, vomit blood, or have lost weight.",
+          "cite": ["nhs-vomiting", "nhs-symptoms-help"]
+        },
+        {
+          "title": "Discharge that smells, is green or yellow, or itches",
+          "text": "Call your midwife if your discharge smells unpleasant or strange, is green or yellow, or you feel itchy or sore around your vagina or have pain when you pee. These can be signs of an infection.",
+          "cite": ["nhs-discharge"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "cdc-hearher": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nimh-help": {
+      "publisher": "NIH",
+      "title": "Help for Mental Illnesses - National Institute of Mental Health (NIMH)",
+      "url": "https://www.nimh.nih.gov/health/find-help"
+    },
+    "nhs-symptoms-help": {
+      "publisher": "NHS",
+      "title": "Pregnancy symptoms you need to get help for - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/"
+    },
+    "nhs-bleeding": {
+      "publisher": "NHS",
+      "title": "Vaginal bleeding in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+    },
+    "nhs-stomach-pain": {
+      "publisher": "NHS",
+      "title": "Stomach pain in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/"
+    },
+    "nhs-ectopic": {
+      "publisher": "NHS",
+      "title": "Ectopic pregnancy - NHS",
+      "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+    },
+    "nhs-labour": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-early-days": {
+      "publisher": "NHS",
+      "title": "Early days - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/early-days/"
+    },
+    "nhs-after-birth": {
+      "publisher": "NHS",
+      "title": "Your body after the birth - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/your-body/"
+    },
+    "nhs-breathless": {
+      "publisher": "NHS",
+      "title": "Shortness of breath - NHS",
+      "url": "https://www.nhs.uk/symptoms/shortness-of-breath/"
+    },
+    "nhs-pe": {
+      "publisher": "NHS",
+      "title": "Pulmonary embolism - NHS",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/"
+    },
+    "nhs-dvt": {
+      "publisher": "NHS",
+      "title": "DVT (deep vein thrombosis) - NHS",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    },
+    "nhs-sepsis": {
+      "publisher": "NHS",
+      "title": "Sepsis - NHS",
+      "url": "https://www.nhs.uk/conditions/sepsis/"
+    },
+    "nhs-back-pain": {
+      "publisher": "NHS",
+      "title": "Back pain in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/back-pain/"
+    },
+    "nhs-suicidal": {
+      "publisher": "NHS",
+      "title": "Help for suicidal thoughts - NHS",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/"
+    },
+    "nhs-movements": {
+      "publisher": "NHS",
+      "title": "Your baby's movements - NHS",
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    "nhs-headaches": {
+      "publisher": "NHS",
+      "title": "Headaches in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/headaches/"
+    },
+    "nhs-preeclampsia": {
+      "publisher": "NHS",
+      "title": "Pre-eclampsia - NHS",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+    },
+    "nhs-itching": {
+      "publisher": "NHS",
+      "title": "Itching in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/complications/itching-and-intrahepatic-cholestasis/"
+    },
+    "nhs-psychosis": {
+      "publisher": "NHS",
+      "title": "Postpartum psychosis - NHS",
+      "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/"
+    },
+    "nhs-mental-health": {
+      "publisher": "NHS",
+      "title": "Mental health in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/mental-health/"
+    },
+    "nhs-vomiting": {
+      "publisher": "NHS",
+      "title": "Vomiting and morning sickness - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+    },
+    "nhs-discharge": {
+      "publisher": "NHS",
+      "title": "Vaginal discharge - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-discharge/"
+    }
+  }
+}

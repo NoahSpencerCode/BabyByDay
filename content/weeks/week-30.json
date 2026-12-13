@@ -1,0 +1,93 @@
+{
+  "week": 30,
+  "title": "Eyes that can focus",
+  "highlight": {
+    "text": "Your baby's eyes can now focus, and you are about three-quarters of the way through pregnancy.",
+    "cite": [
+      "nhs-week-30"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's eyes can now focus, and their vision keeps developing in the womb and after birth.",
+      "cite": [
+        "nhs-week-30"
+      ]
+    },
+    {
+      "text": "After birth, your baby will be able to focus on your face from about 8 to 10 inches (20 to 25 cm) away. They won't follow moving objects with their eyes until about 3 months old.",
+      "cite": [
+        "nhs-week-30"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You may have trouble sleeping, and disturbing dreams when you do. If you're feeling under stress, talk to your midwife or doctor.",
+      "cite": [
+        "nhs-week-30"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Vivid dreams",
+      "helps": {
+        "text": "Remember that dreams aren't real. Talking about them with your partner, a friend or your midwife can help you put them in perspective.",
+        "cite": [
+          "nhs-week-30"
+        ]
+      }
+    },
+    {
+      "name": "Breathlessness",
+      "helps": {
+        "text": "Climbing stairs may leave you out of breath, because your baby is pushing against your lungs. If breathing suddenly gets hard, or you have chest pain, get medical care right away.",
+        "cite": [
+          "nhs-week-30",
+          "cdc-warning-signs"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "In the UK, consider taking a daily 10 microgram vitamin D supplement from October to early March. Some people should take it all year round, and you may be able to get free vitamins.",
+      "cite": [
+        "nhs-week-30"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Buy just a few baby clothes; babies outgrow them fast.",
+    "Read up on what happens in labor and birth.",
+    "Practice pelvic floor exercises a little each day.",
+    "Tell your midwife or doctor if stress or low mood builds up."
+  ],
+  "myth": {
+    "myth": "Vivid, upsetting dreams mean something is wrong",
+    "fact": {
+      "text": "These dreams aren't real. The NHS says they're fueled by your hormones and the worry you may feel about the big changes ahead. Talking about them can help you put them in perspective.",
+      "cite": [
+        "nhs-week-30"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-week-30": {
+      "publisher": "NHS",
+      "title": "30 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-30/"
+    }
+  }
+}

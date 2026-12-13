@@ -21,13 +21,23 @@ import { StepDots } from '@/components/motion/StepDots';
 import { Screen } from '@/components/Screen';
 import { Text } from '@/components/Text';
 import { TextField } from '@/components/TextField';
+import { AfterPregnancy } from '@/features/pregnancy/AfterPregnancy';
 import { startAnonymousSession, useAuth } from '@/features/auth/AuthProvider';
-import { createPregnancy, defaultUnits, guessRegion, type Region, type Role, type Units } from '@/features/pregnancy/api';
+import { createPregnancy, defaultUnits, guessRegion, useLatestEnded, type Region, type Role, type Units } from '@/features/pregnancy/api';
 import { DateStep, MethodStep, dateQuestion, datingResult, emptyDating, type DatingDraft } from '@/features/setup/DatingSteps';
 import { friendlyError } from '@/lib/errors';
 import { haptics } from '@/lib/haptics';
 import { useToday } from '@/lib/useToday';
 import { spacing, stepEnter, useCalmMotion } from '@/theme';
+
+/** After a birth or a loss, a gentle page comes first; setup is one tap away when you're ready. */
+export default function Welcome() {
+  const { session } = useAuth();
+  const ended = useLatestEnded();
+  const [startOver, setStartOver] = useState(false);
+  if (session && ended.data && !startOver) return <AfterPregnancy pregnancy={ended.data} onStartAgain={() => setStartOver(true)} />;
+  return <WelcomeSetup />;
+}
 
 const NAME_IDEAS = ['Little Mango', 'Coconut', 'Peanut', 'Sprout', 'Bean', 'Kiwi'];
 const ROLES: { label: string; value: Role | 'none' }[] = [
@@ -38,7 +48,7 @@ const ROLES: { label: string; value: Role | 'none' }[] = [
 ];
 const STEPS = 4;
 
-export default function Welcome() {
+function WelcomeSetup() {
   const today = useToday();
   const { session, isAnonymous, notice, clearNotice } = useAuth();
   const [step, setStep] = useState(0);

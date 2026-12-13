@@ -1,0 +1,192 @@
+{
+  "id": "exercise",
+  "title": "Staying active",
+  "summary": "Gentle, regular movement is good for most pregnancies. Here is why it helps, how much to aim for, what to enjoy, what to skip, and when to stop and call.",
+  "reviewed": "2026-12-13",
+  "sections": [
+    {
+      "heading": "Why moving helps",
+      "tone": "good",
+      "items": [
+        {
+          "title": "For you and your baby",
+          "text": "Being active keeps you fit, helps prepare your body for birth, and helps your recovery afterward. It may also lower your risk of gestational diabetes and preeclampsia, and help your sleep and mood.",
+          "cite": ["nhs-exercise", "cdc-activity"]
+        },
+        {
+          "title": "For everyday aches",
+          "text": "Regular activity may ease backaches, leg cramps, and bloating. The NIH says almost all women can and should be physically active during pregnancy.",
+          "cite": ["niddk-tips"]
+        },
+        {
+          "title": "After the birth",
+          "text": "Being active keeps your heart and lungs healthy during and after pregnancy, and in the year after birth it can ease symptoms of postpartum depression.",
+          "cite": ["cdc-activity"]
+        }
+      ]
+    },
+    {
+      "heading": "How much to do",
+      "tone": "info",
+      "items": [
+        {
+          "title": "The weekly goal",
+          "text": "Aim for at least 150 minutes a week of moderate activity, for example 30 minutes on 5 days. You can break it into shorter sessions. The NHS also suggests 2 sessions of muscle-strengthening exercise a week.",
+          "cite": ["cdc-activity", "niddk-tips", "nhs-exercise"]
+        },
+        {
+          "title": "The talk test",
+          "text": "At a moderate level, you should be able to talk but not sing. Listen to your body and do not push yourself too hard.",
+          "cite": ["nhs-exercise", "niddk-tips"]
+        },
+        {
+          "title": "If you are new to exercise",
+          "text": "Start slowly, with something like 10 minutes a day. If you cannot reach 150 minutes, do what you can, because any activity is better than none.",
+          "cite": ["nhs-exercise", "cdc-activity"]
+        },
+        {
+          "title": "If you were already active",
+          "text": "The CDC says that if you already do vigorous exercise such as running, you can keep doing it, while the NHS advises against starting a new vigorous activity in pregnancy. Ask your midwife or doctor what is right for you, especially if you have a health condition such as high blood pressure or diabetes.",
+          "cite": ["cdc-activity", "nhs-exercise", "niddk-tips"]
+        }
+      ]
+    },
+    {
+      "heading": "Good ways to move",
+      "tone": "good",
+      "items": [
+        {
+          "title": "Walking, swimming, and yoga",
+          "text": "These all count toward your weekly goal. Exercising in water can relieve pressure on your muscles and joints.",
+          "cite": ["nhs-exercise"]
+        },
+        {
+          "title": "Other gentle options",
+          "text": "Brisk walking, water aerobics, chair aerobics, bike riding, and prenatal yoga are all suggested. Prenatal yoga may help with backaches.",
+          "cite": ["cdc-activity", "niddk-tips"]
+        },
+        {
+          "title": "Strength work",
+          "text": "Muscle-strengthening can include carrying shopping or children, or gym strength training if you already do it. As your bump grows, you may find other exercise more comfortable, such as brisk walking instead of running.",
+          "cite": ["nhs-exercise"]
+        }
+      ]
+    },
+    {
+      "heading": "What to avoid",
+      "tone": "caution",
+      "items": [
+        {
+          "title": "Contact sports and falls",
+          "text": "Skip sports where you could fall or bump your belly, such as hockey, rugby, soccer, basketball, or mountain biking.",
+          "cite": ["nhs-exercise", "niddk-tips"]
+        },
+        {
+          "title": "Scuba diving",
+          "text": "The NHS says scuba diving may be unsafe for your baby.",
+          "cite": ["nhs-exercise"]
+        },
+        {
+          "title": "Overheating",
+          "text": "Try to keep cool, wear the right clothing, and drink water to stay hydrated. Avoid steam rooms, hot tubs, and saunas, and brisk exercise outside in very hot weather.",
+          "cite": ["nhs-exercise", "niddk-tips"]
+        },
+        {
+          "title": "Lying flat on your back",
+          "text": "In the UK, the NHS says to avoid lying flat on your back for more than a few minutes in later pregnancy, as it can make you feel dizzy. In the US, the CDC and NIH advise avoiding exercises that need you to lie flat on your back after the first trimester (week 12).",
+          "cite": ["nhs-exercise", "cdc-activity", "niddk-tips"]
+        },
+        {
+          "title": "Exercising on an empty stomach",
+          "text": "The NHS advises against it, as it could make you faint.",
+          "cite": ["nhs-exercise"]
+        }
+      ]
+    },
+    {
+      "heading": "Pelvic floor exercises",
+      "tone": "good",
+      "intro": {
+        "text": "Pelvic floor exercises in pregnancy may help prevent leaks when you laugh, sneeze, or cough.",
+        "cite": ["nhs-week-16", "medline-kegel"]
+      },
+      "items": [
+        {
+          "title": "How to do them",
+          "text": "Squeeze and draw in the muscles around your bottom, as if holding in gas, and around your vagina, as if stopping the flow of pee. Do long squeezes, holding for up to 10 seconds, and quick squeezes. Keep breathing, and keep your belly, thighs, and buttocks relaxed.",
+          "cite": ["nhs-post-pregnancy-body", "medline-kegel"]
+        },
+        {
+          "title": "How often",
+          "text": "The NHS suggests building up to 10 repeats of each exercise at least 3 times a day. MedlinePlus suggests squeezing for 3 to 5 seconds, then relaxing for 3 to 5 seconds, 10 times, 3 times a day.",
+          "cite": ["nhs-post-pregnancy-body", "medline-kegel"]
+        },
+        {
+          "title": "Getting it right",
+          "text": "Do the exercises when you are not peeing. Doing them while you pee more than twice a month can weaken the muscles over time.",
+          "cite": ["medline-kegel"],
+          "call": {
+            "text": "Ask your midwife or doctor to check you are doing them right if you are unsure, or for help if leaking or other problems bother you. They may refer you to a physical therapist who specializes in the pelvic floor.",
+            "cite": ["medline-kegel", "nhs-post-pregnancy-body"]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Stop and call",
+      "tone": "urgent",
+      "intro": {
+        "text": "Stop if you feel uncomfortable, too hot, unwell, dizzy, short of breath, tired, or sick to your stomach. Call your midwife or doctor about any of the signs below.",
+        "cite": ["nhs-exercise", "niddk-tips"]
+      },
+      "items": [
+        {
+          "title": "Bleeding or fluid leaking",
+          "text": "Any vaginal bleeding, or fluid leaking from your vagina, needs to be checked. Call your midwife, doctor, or maternity unit straight away.",
+          "cite": ["nhs-bleeding", "nhs-labour-signs", "medline-labor"]
+        },
+        {
+          "title": "Regular or painful cramps",
+          "text": "Regular cramps or tightenings, or belly pain that is severe or does not ease after 30 to 60 minutes of rest, need a call straight away. Before 37 weeks, call your maternity unit about regular cramps or tightenings immediately.",
+          "cite": ["nhs-stomach-pain", "medline-labor"]
+        },
+        {
+          "title": "Chest pain or trouble breathing",
+          "text": "Breathlessness that comes on suddenly, or comes with chest pain or dizziness, needs checking right away. For severe chest pain or breathlessness that does not go away, call 911 in the US. In the UK, call 999 if you think it is life-threatening.",
+          "cite": ["nhs-get-help", "medline-common"]
+        },
+        {
+          "title": "Pain in one leg",
+          "text": "Pain and swelling in one leg but not the other can be a sign of a blood clot. Tell your midwife or doctor right away.",
+          "cite": ["medline-aches", "nhs-get-help"]
+        },
+        {
+          "title": "Severe headache or vision changes",
+          "text": "A severe headache, blurred vision, or flashing lights can be signs of preeclampsia and need checking right away.",
+          "cite": ["nhs-headaches", "nhs-get-help"]
+        },
+        {
+          "title": "Less baby movement",
+          "text": "Call your midwife or maternity unit straight away if your baby is moving less than usual or you notice any change in their movements. Do not wait until the next day.",
+          "cite": ["nhs-labour-signs", "nhs-get-help", "medline-labor"]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "nhs-exercise": { "publisher": "NHS", "title": "Exercise in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/keeping-well/exercise/" },
+    "cdc-activity": { "publisher": "CDC", "title": "Pregnant & Postpartum Activity: An Overview", "url": "https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html" },
+    "niddk-tips": { "publisher": "NIH", "title": "Health Tips for Pregnant Women", "url": "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-pregnant-women" },
+    "nhs-week-16": { "publisher": "NHS", "title": "16 weeks pregnant guide - Best Start in Life - NHS", "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-16/" },
+    "nhs-post-pregnancy-body": { "publisher": "NHS", "title": "Your post-pregnancy body - NHS", "url": "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/" },
+    "medline-kegel": { "publisher": "NIH", "title": "Kegel exercises - self-care: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000141.htm" },
+    "nhs-get-help": { "publisher": "NHS", "title": "Pregnancy symptoms you need to get help for - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/" },
+    "nhs-bleeding": { "publisher": "NHS", "title": "Vaginal bleeding in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/" },
+    "nhs-labour-signs": { "publisher": "NHS", "title": "Signs that labour has begun - NHS", "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/" },
+    "nhs-stomach-pain": { "publisher": "NHS", "title": "Stomach pain in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/" },
+    "nhs-headaches": { "publisher": "NHS", "title": "Headaches in pregnancy - NHS", "url": "https://www.nhs.uk/pregnancy/common-symptoms/headaches/" },
+    "medline-labor": { "publisher": "NIH", "title": "Am I in labor?: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000508.htm" },
+    "medline-common": { "publisher": "NIH", "title": "Common symptoms during pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000583.htm" },
+    "medline-aches": { "publisher": "NIH", "title": "Aches and pains during pregnancy: MedlinePlus Medical Encyclopedia", "url": "https://medlineplus.gov/ency/patientinstructions/000580.htm" }
+  }
+}

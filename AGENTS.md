@@ -64,3 +64,21 @@ Docs: https://docs.expo.dev/eas/index.md
 - Sizes and fruit choices come from `content/sizes/weeks.json`, with a source for every number (see `docs/fruit-sizes.md`). No bananas: the owner ruled them out as a comparison.
 - What the baby looks like each week comes from `content/development/appearance.json`, with its sources and the places they disagree in `docs/baby-drawings.md`.
 - In the app, a fruit drops into the palm and rocks; the baby fades in and breathes. Keep the baby's motion calm.
+
+## Health content
+
+- Week-by-week content is in `content/weeks/week-NN.json` (1–42); the Care guides are in `content/care/<id>.json`. Their shape is `src/features/content/types.ts`, and `docs/health-content.md` is the brief for writing and checking them (sources, voice, US/UK splits, contested topics).
+- `npm test` validates every file (`src/features/content/validate.ts`): each claim cites sources in the same file, every source is from a permitted publisher's domain, American spelling, no "impossible", no repeated myths. Run one file with `npx jest src/features/content -t "week-05.json"`.
+- Content is drafted, then checked line by line against each cited page by a separate reviewer. Set `reviewed` to the date it was checked. ACOG and Mayo Clinic pages refuse automated fetches, so US claims usually cite the CDC, the FDA and NIH/MedlinePlus.
+- Week to-dos and "About the parents" answers stay on the device (`AsyncStorage`); "Delete everything" clears them along with the account.
+
+## Predictors
+
+- Models are pure TypeScript in `src/features/predict` with tests: a small single-gene inheritance engine (`inherit.ts`) for eye color, red hair, blood type, bitter taste and milk; X-linked color vision; handedness and mid-parental height tables; birthday odds (`birthday.ts`); twins, birth size and the folk charts (`fun.ts`).
+- Every predictor's confidence (0 just for fun to 4 real genetics), explanation and sources are in `catalog.ts`. Never show 0% or 100% (the app says "under 1%"), and keep folklore labeled as folklore with what studies found.
+
+## The 3D baby
+
+- `src/features/baby3d`: `rig.ts` builds each day's shapes (cells, implantation and the embryonic disc as cutaways, the curled embryo on a spine curve, then a posed body from `appearance.json`'s proportions); `shaders.ts` compiles them into a ray-marching shader with flat tones, ink lines and paper grain; `renderer.ts` draws with WebGL2 and no libraries; `timeline.ts` has the day notes, milestones, heart rate and skin colors.
+- Days are days after conception (day 1 = 2 weeks 0 days; day 267 = the due date). Anatomy follows the Carnegie stages and `content/development/appearance.json`; don't invent features.
+- Check changes by eye with `node scripts/baby3d-sheet.mjs out.png <days…>` (or a JSON list with `yaw`, `pitch`, `zoom`). Native apps show the week's painted baby until they get a renderer.

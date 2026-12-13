@@ -29,6 +29,22 @@ export function useActivePregnancy() {
   });
 }
 
+/** The most recent pregnancy that has ended (a birth or a loss), or null. */
+export async function fetchLatestEnded(): Promise<Pregnancy | null> {
+  const { data, error } = await supabase.from('pregnancies').select('*').neq('status', 'active').order('updated_at', { ascending: false }).limit(1).maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+export function useLatestEnded() {
+  const { user } = useAuth();
+  return useQuery({
+    queryKey: ['pregnancy-ended', user?.id ?? 'signed-out'],
+    queryFn: fetchLatestEnded,
+    enabled: Boolean(user),
+  });
+}
+
 /** Puts a freshly saved pregnancy in the cache, so screens switch to it straight away. */
 async function remember(userId: string, pregnancy: Pregnancy | null) {
   const key = queryKeys.pregnancy(userId);
@@ -54,6 +70,7 @@ export function useUpdatePregnancy() {
     },
     onSuccess: async (data) => {
       if (user) await remember(user.id, data.status === 'active' ? data : null);
+      await queryClient.invalidateQueries({ queryKey: ['pregnancy-ended'] });
     },
   });
 }

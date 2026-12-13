@@ -1,0 +1,104 @@
+{
+  "week": 17,
+  "title": "A bigger bump and busy eyes",
+  "highlight": {
+    "text": "Your baby can move their eyes behind closed lids, react to loud noises and open and close their mouth.",
+    "cite": [
+      "nhs-w17"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby can move their eyes, though the eyelids stay closed for now. They can react to loud noises and open and close their mouth.",
+      "cite": [
+        "nhs-w17"
+      ]
+    },
+    {
+      "text": "Tiny fingernails are growing, and your baby will have their own unique fingerprints. Even identical twins have different ones.",
+      "cite": [
+        "nhs-w17"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your womb is rising out of your pelvis, so your waist starts to disappear and you look more obviously pregnant.",
+      "cite": [
+        "nhs-w17"
+      ]
+    },
+    {
+      "text": "Many people first notice movement between 18 and 24 weeks. It can feel like bubbling, fluttering or rolling.",
+      "cite": [
+        "nhs-w17"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Stretch marks",
+      "helps": {
+        "text": "They aren't harmful, and they often fade to paler lines after birth, though they may not go away completely. Severe itching, or itching on your palms or soles, needs urgent help.",
+        "cite": [
+          "nhs-stretch",
+          "nhs-itching"
+        ]
+      }
+    },
+    {
+      "name": "Feeling stressed or anxious",
+      "helps": {
+        "text": "About 1 in 5 people feel this in pregnancy. Talk to your doctor or midwife if you feel sad or worried, because support is available.",
+        "cite": [
+          "nhs-w17"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "You don't need to eat for two. A varied, balanced diet with plenty of fruit and vegetables is enough, and it is worth cutting back on caffeine.",
+      "cite": [
+        "nhs-w17"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Think about where you'd like to give birth",
+    "Look into childbirth classes, online or near you",
+    "Notice any early flutters",
+    "Ask your midwife or doctor about support if you feel low"
+  ],
+  "myth": {
+    "myth": "Creams can prevent stretch marks",
+    "fact": {
+      "text": "There is only limited evidence about whether creams or oils prevent stretch marks. Around 8 in 10 pregnant people get them, and they often fade and become less noticeable after birth.",
+      "cite": [
+        "nhs-stretch"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "nhs-itching": {
+      "publisher": "NHS",
+      "title": "Itching in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/complications/itching-and-intrahepatic-cholestasis/"
+    },
+    "nhs-stretch": {
+      "publisher": "NHS",
+      "title": "Stretch marks in pregnancy - NHS",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/stretch-marks/"
+    },
+    "nhs-w17": {
+      "publisher": "NHS",
+      "title": "17 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-17/"
+    }
+  }
+}

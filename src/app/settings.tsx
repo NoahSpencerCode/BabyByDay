@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -14,8 +15,10 @@ import { Text } from '@/components/Text';
 import { TextField } from '@/components/TextField';
 import { DrawnBox } from '@/components/drawn/DrawnBox';
 import { deleteAccount, linkEmail, signOut, useAuth } from '@/features/auth/AuthProvider';
+import { clearChecklist } from '@/features/content/checklist';
 import { HAND_TONE_SWATCH, HAND_TONES, setHandTone, useHandTone, type HandTone } from '@/features/preferences/handTone';
 import { useActivePregnancy, useUpdatePregnancy, type Region, type Units } from '@/features/pregnancy/api';
+import { clearFamily } from '@/features/predict/family';
 import { DATING_METHODS, type DatingMethod } from '@/features/pregnancy/dating';
 import { DateStep, datingResult, type DatingDraft } from '@/features/setup/DatingSteps';
 import { formatDay } from '@/lib/dates';
@@ -122,6 +125,20 @@ export default function Settings() {
       </Reveal>
 
       <Reveal index={5}>
+        <PregnancyEnded onChoose={(status) => save({ status })} />
+      </Reveal>
+
+      <Reveal index={5}>
+        <Section icon="shield" title="Privacy and sources">
+          <Text variant="body">How we look after your details, and where every health fact comes from.</Text>
+          <View style={styles.buttons}>
+            <Button title="Privacy" variant="secondary" size="sm" onPress={() => router.push('/privacy')} />
+            <Button title="Sources and reviews" variant="secondary" size="sm" onPress={() => router.push('/sources')} />
+          </View>
+        </Section>
+      </Reveal>
+
+      <Reveal index={6}>
         <DeleteEverything />
       </Reveal>
 
@@ -372,6 +389,37 @@ function KeepMyData() {
   );
 }
 
+/**
+ * Gently ends the pregnancy in the app: no more baby content, with support (after a loss) or
+ * congratulations (after a birth) in its place. Confirmed in place, never in a pop-up.
+ */
+function PregnancyEnded({ onChoose }: { onChoose: (status: 'born' | 'loss') => void }) {
+  const [choice, setChoice] = useState<'born' | 'loss' | null>(null);
+  return (
+    <Section icon="heart" title="If your pregnancy has ended">
+      <Text variant="body">
+        Whether your baby has arrived or you’ve had a loss, you can stop the week-by-week content here. Nothing is deleted unless you choose to.
+      </Text>
+      {choice ? (
+        <Animated.View entering={enterFade()} layout={glide} style={styles.sectionBody}>
+          <Text variant="bodyStrong">
+            {choice === 'born' ? 'Mark your baby as born and stop the pregnancy content?' : 'We’re so sorry. Stop all pregnancy content now?'}
+          </Text>
+          <View style={styles.buttons}>
+            <Button title="Not now" variant="secondary" size="sm" onPress={() => setChoice(null)} />
+            <Button title={choice === 'born' ? 'Yes, our baby is here' : 'Yes, stop it'} size="sm" onPress={() => onChoose(choice)} />
+          </View>
+        </Animated.View>
+      ) : (
+        <View style={styles.buttons}>
+          <Button title="Our baby has arrived" variant="secondary" size="sm" onPress={() => setChoice('born')} />
+          <Button title="We had a loss" variant="secondary" size="sm" onPress={() => setChoice('loss')} />
+        </View>
+      )}
+    </Section>
+  );
+}
+
 function DeleteEverything() {
   const { colors } = useTheme();
   const [confirming, setConfirming] = useState(false);
@@ -382,6 +430,7 @@ function DeleteEverything() {
     setBusy(true);
     setError(null);
     try {
+      await Promise.all([clearFamily(), clearChecklist()]);
       await deleteAccount();
     } catch (e) {
       setError(friendlyError(e));

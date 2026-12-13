@@ -1,0 +1,201 @@
+{
+  "week": 28,
+  "title": "Welcome to the third trimester",
+  "highlight": {
+    "text": "You have reached the third trimester. Your baby's heart is beating at about 140 beats a minute, faster than yours.",
+    "cite": [
+      "nhs-w28"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's heart rate is about 140 beats per minute now, and it is faster than yours. Small hearts can't pump much blood per beat, so they beat faster.",
+      "cite": [
+        "nhs-w28"
+      ]
+    },
+    {
+      "text": "Their heartbeat can be heard with a stethoscope. Someone may hear it with an ear on your bump, but finding the right spot is tricky.",
+      "cite": [
+        "nhs-w28"
+      ]
+    },
+    {
+      "text": "Your baby keeps gaining fat, which fills out their skin folds as their organs mature.",
+      "cite": [
+        "nhs-w27"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Heartburn, back strain and looser joints are common now, because of your growing baby and your hormones. Rest helps with many symptoms.",
+      "cite": [
+        "nhs-w28"
+      ]
+    },
+    {
+      "text": "Swelling in your ankles, feet and face is probably water retention, but get it checked in case it's pre-eclampsia. Blood pressure can rise dangerously fast even if you feel well.",
+      "cite": [
+        "nhs-w28"
+      ]
+    },
+    {
+      "text": "The NHS advises going to sleep on your side from 28 weeks. Research suggests going to sleep on your back after 28 weeks can raise the risk of stillbirth.",
+      "cite": [
+        "nhs-stillbirth"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Swollen ankles, feet and face",
+      "helps": {
+        "text": "Rest when you can, and get any swelling checked in case it's pre-eclampsia. Get help straight away if it comes on suddenly or with a bad headache or vision problems.",
+        "cite": [
+          "nhs-w28",
+          "nhs-preeclampsia"
+        ]
+      }
+    },
+    {
+      "name": "Nosebleeds",
+      "helps": {
+        "text": "Sit or stand up, lean forward and pinch your nose just above the nostrils for 10 to 15 minutes, breathing through your mouth. Get urgent help if it lasts longer than that or is very heavy.",
+        "cite": [
+          "nhs-w28",
+          "nhs-nosebleed"
+        ]
+      }
+    },
+    {
+      "name": "Back strain",
+      "helps": {
+        "text": "Extra weight and looser joints put strain on your back. Resting helps.",
+        "cite": [
+          "nhs-w28"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "The NHS suggests about 200 extra calories a day in the third trimester, roughly two slices of whole-wheat toast with spread, while the CDC suggests about 450. Either way, you don't need to eat for two.",
+      "cite": [
+        "nhs-w28",
+        "cdc-weight"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [
+      {
+        "text": "If your blood type is Rh negative, you may need an injection of Rh immune globulin (RhoGAM) around 28 weeks.",
+        "cite": [
+          "mlp-2nd"
+        ]
+      },
+      {
+        "text": "Prenatal visits usually happen every 2 weeks from now until 36 weeks. Your provider weighs you, checks your blood pressure and measures your belly to see how your baby is growing.",
+        "cite": [
+          "mlp-3rd"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "text": "At your 28-week appointment you're offered a blood test to check your health, iron levels and blood group. Your midwife also measures your bump and talks about labor, birth and newborn screening.",
+        "cite": [
+          "nhs-antenatal"
+        ]
+      },
+      {
+        "text": "If your blood type is D (rhesus) negative and a test shows your baby's is D positive, you'll be offered an anti-D injection to protect your baby.",
+        "cite": [
+          "nhs-rhesus",
+          "nhs-antenatal"
+        ]
+      },
+      {
+        "text": "The RSV vaccine is free and recommended in every pregnancy. It's best to have it as soon as you can from 28 weeks, but it can be given up until labor. It helps protect your baby from serious RSV illness in their first 6 months.",
+        "cite": [
+          "nhs-rsv",
+          "nhs-w28"
+        ]
+      }
+    ]
+  },
+  "todo": [
+    "Go to sleep on your side",
+    "UK: ask about the RSV vaccine",
+    "Plan where your baby will sleep",
+    "Ask if you need an anti-D (Rh) injection"
+  ],
+  "myth": {
+    "myth": "If you wake up on your back you've harmed your baby",
+    "fact": {
+      "text": "Research links going to sleep on your back after 28 weeks with a higher risk of stillbirth, but if you wake up on your back, don't worry. Just turn onto your side before going back to sleep.",
+      "cite": [
+        "nhs-stillbirth"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-weight": {
+      "publisher": "CDC",
+      "title": "Weight Gain During Pregnancy | Maternal Infant Health | CDC",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html"
+    },
+    "mlp-2nd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your second trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000557.htm"
+    },
+    "mlp-3rd": {
+      "publisher": "NIH",
+      "title": "Prenatal care in your third trimester: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000558.htm"
+    },
+    "nhs-antenatal": {
+      "publisher": "NHS",
+      "title": "Your antenatal care and appointments - NHS",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/"
+    },
+    "nhs-nosebleed": {
+      "publisher": "NHS",
+      "title": "Nosebleed - NHS",
+      "url": "https://www.nhs.uk/conditions/nosebleed/"
+    },
+    "nhs-preeclampsia": {
+      "publisher": "NHS",
+      "title": "Pre-eclampsia - NHS",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+    },
+    "nhs-rhesus": {
+      "publisher": "NHS",
+      "title": "Haemolytic disease of the fetus and newborn (HDFN) - NHS",
+      "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/"
+    },
+    "nhs-rsv": {
+      "publisher": "NHS",
+      "title": "RSV vaccine - NHS",
+      "url": "https://www.nhs.uk/vaccinations/rsv-vaccine/"
+    },
+    "nhs-stillbirth": {
+      "publisher": "NHS",
+      "title": "Stillbirth - Preventing stillbirth - NHS",
+      "url": "https://www.nhs.uk/conditions/stillbirth/prevention/"
+    },
+    "nhs-w27": {
+      "publisher": "NHS",
+      "title": "27 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-27/"
+    },
+    "nhs-w28": {
+      "publisher": "NHS",
+      "title": "28 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-28/"
+    }
+  }
+}

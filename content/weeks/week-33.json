@@ -1,0 +1,116 @@
+{
+  "week": 33,
+  "title": "A soft skull and a packed bag",
+  "highlight": {
+    "text": "Your baby's bones are hardening, but the skull bones stay soft and apart to make birth easier. Only about 1 in 20 babies arrive on their due date, so a packed bag is a good idea.",
+    "cite": [
+      "nhs-week-33"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's bones are hardening, apart from the skull bones. These stay soft and slightly apart until your baby is about 12 to 18 months old, which helps their head through the birth canal.",
+      "cite": [
+        "nhs-week-33"
+      ]
+    },
+    {
+      "text": "They are still putting on fat, which will help them stay at the right temperature after birth.",
+      "cite": [
+        "nhs-week-32"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "Your uterus may practice for birth with Braxton Hicks tightenings. You may also feel heaviness in your pelvis, which can mean your baby is head down.",
+      "cite": [
+        "nhs-week-33"
+      ]
+    },
+    {
+      "text": "Up to 2 in 5 people have group B strep bacteria living in their body. If you carry it while pregnant, there's a small risk it could make your baby seriously ill, but most newborn infections are preventable. Ask your midwife or doctor about it.",
+      "cite": [
+        "nhs-week-33"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Braxton Hicks contractions",
+      "helps": {
+        "text": "A painless tightening for 20 to 30 seconds is normal. If contractions become painful or regular, call your midwife, doctor or maternity unit straight away, in case you're in labor.",
+        "cite": [
+          "nhs-week-33",
+          "nhs-premature"
+        ]
+      }
+    },
+    {
+      "name": "Vaginal discharge",
+      "helps": {
+        "text": "A white, milky discharge is common. If you have any bleeding from your vagina, call your midwife, doctor or maternity unit straight away.",
+        "cite": [
+          "nhs-week-33",
+          "nhs-labour-signs",
+          "cdc-warning-signs"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Pack some healthy snacks in your hospital bag. They're on the NHS list of things to bring.",
+      "cite": [
+        "nhs-week-33"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Pack your hospital bag: notes, birth plan, comfy clothes, baby clothes, snacks.",
+    "Save your hospital and birth partner numbers, and plan a ride so you don't drive yourself.",
+    "Buy a new car seat if you can, and practice fitting it.",
+    "Write key numbers on paper in case your phone dies."
+  ],
+  "myth": {
+    "myth": "Most babies arrive on their due date",
+    "fact": {
+      "text": "Only about 1 in 20 babies are born on their due date, which is why NHS advice is to pack your hospital bag early.",
+      "cite": [
+        "nhs-week-33"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "cdc-warning-signs": {
+      "publisher": "CDC",
+      "title": "Urgent Maternal Warning Signs and Symptoms | HEAR HER Campaign | CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    "nhs-labour-signs": {
+      "publisher": "NHS",
+      "title": "Signs that labour has begun - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/"
+    },
+    "nhs-premature": {
+      "publisher": "NHS",
+      "title": "Premature labour and birth - NHS",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/"
+    },
+    "nhs-week-32": {
+      "publisher": "NHS",
+      "title": "32 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-32/"
+    },
+    "nhs-week-33": {
+      "publisher": "NHS",
+      "title": "33 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/3rd-trimester/week-33/"
+    }
+  }
+}

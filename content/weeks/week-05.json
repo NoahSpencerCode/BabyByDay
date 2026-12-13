@@ -1,0 +1,129 @@
+{
+  "week": 5,
+  "title": "The heart and brain begin",
+  "highlight": {
+    "text": "Your baby's brain, spinal cord and heart are starting to form. Many people find out they're pregnant around now.",
+    "cite": [
+      "nhs-week-5"
+    ]
+  },
+  "baby": [
+    {
+      "text": "Your baby's brain and spinal cord are forming rapidly.",
+      "cite": [
+        "nhs-week-5"
+      ]
+    },
+    {
+      "text": "The heart is beginning to form, and its very first beats should come around now.",
+      "cite": [
+        "nhs-week-5"
+      ]
+    },
+    {
+      "text": "The placenta is starting to develop. It will give your baby nutrients and oxygen and carry away waste.",
+      "cite": [
+        "nhs-week-5"
+      ]
+    }
+  ],
+  "body": [
+    {
+      "text": "You might notice your period is late, though not everyone has regular cycles. You may also feel a bit under the weather.",
+      "cite": [
+        "nhs-week-5"
+      ]
+    },
+    {
+      "text": "Light bleeding can be mistaken for a period. Any bleeding in pregnancy should be checked, so contact your midwife or doctor.",
+      "cite": [
+        "nhs-week-5",
+        "nhs-week-6"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Tiredness",
+      "helps": {
+        "text": "Many people feel extremely tired in the first trimester. Rest when you can, and gentle exercise such as walking may help. If any symptom worries you, talk to your midwife or doctor.",
+        "cite": [
+          "nhs-week-5",
+          "nhs-week-6",
+          "nhs-week-11",
+          "nhs-week-10"
+        ]
+      }
+    },
+    {
+      "name": "Worry and low mood",
+      "helps": {
+        "text": "About 1 in 5 people feel anxious or stressed during pregnancy. Talk to your midwife or doctor, and share your worries with your partner, friends or family. Relaxing breathing exercises are worth a try.",
+        "cite": [
+          "nhs-week-5"
+        ]
+      }
+    }
+  ],
+  "food": [
+    {
+      "text": "Cravings come from hormone changes that affect taste and smell. If you crave things that aren't food, such as dirt, tell your midwife or doctor, because it can be linked to low iron.",
+      "cite": [
+        "nhs-week-5"
+      ]
+    }
+  ],
+  "appointments": {
+    "us": [],
+    "uk": []
+  },
+  "todo": [
+    "Tell someone how you feel if you are anxious or low",
+    "Rest when you can",
+    "Aim for a balanced diet with fruit and vegetables",
+    "Keep taking folic acid"
+  ],
+  "myth": {
+    "myth": "Morning sickness only happens in the morning",
+    "fact": {
+      "text": "Despite the name, pregnancy sickness can happen at any time of the day or night. It often starts 4 to 6 weeks after conception.",
+      "cite": [
+        "nhs-sickness",
+        "medline-sickness"
+      ]
+    }
+  },
+  "reviewed": "2026-12-13",
+  "sources": {
+    "medline-sickness": {
+      "publisher": "NIH",
+      "title": "Morning sickness: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000604.htm"
+    },
+    "nhs-sickness": {
+      "publisher": "NHS",
+      "title": "Vomiting and morning sickness",
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/"
+    },
+    "nhs-week-10": {
+      "publisher": "NHS",
+      "title": "10 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-10/"
+    },
+    "nhs-week-11": {
+      "publisher": "NHS",
+      "title": "11 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-11/"
+    },
+    "nhs-week-5": {
+      "publisher": "NHS",
+      "title": "5 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-5/"
+    },
+    "nhs-week-6": {
+      "publisher": "NHS",
+      "title": "6 weeks pregnant guide - Best Start in Life - NHS",
+      "url": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/1st-trimester/week-6/"
+    }
+  }
+}
